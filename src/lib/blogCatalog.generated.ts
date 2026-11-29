@@ -137,6 +137,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "lightning-network-whitepaper-2016",
+    "date": "2026-11-29",
+    "draft": false
+  },
+  {
     "slug": "patoshi-pattern-satoshi-coins",
     "date": "2026-11-20",
     "draft": false

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 860" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the Lightning Network paper and launch: 23 February 2015 SF Bitcoin Devs slides, 28 February 2015 draft 0.5 (22 pages), 17 July 2015 draft 0.5.9, 20 November 2015 draft 0.5.9.1, 14 January 2016 draft 0.5.9.2 (59 pages), 4 July 2016 CSV soft fork active, 24 August 2017 SegWit active, 6 December 2017 first mainnet multi-hop payments, 15 March 2018 lnd 0.4-beta</title>
+  <desc id="tl-desc">Timeline of the Lightning Network paper and launch: 23 February 2015 SF Bitcoin Devs slides, 28 February 2015 draft 0.5 (22 pages), 17 July 2015 draft 0.5.9, 20 November 2015 draft 0.5.9.1, 14 January 2016 draft 0.5.9.2 (59 pages), 4 July 2016 CSV soft fork active, 24 August 2017 SegWit active, 6 December 2017 first mainnet multi-hop payments, 15 March 2018 lnd 0.4-beta</desc>
+  <rect width="860" height="860" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of the Lightning Network paper and launch</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">23 February 2015 SF Bitcoin Devs slides, 28 February 2015 draft 0.5 (22 pages), 17 July 2015 draft 0.5.9</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">20 November 2015 draft 0.5.9.1, 14 January 2016 draft 0.5.9.2 (59 pages), 4 July 2016 CSV soft fork active</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">24 August 2017 SegWit active, 6 December 2017 first mainnet multi-hop payments, 15 March 2018 lnd 0.4-beta</text>
+
+  <line x1="196" y1="108" x2="196" y2="828" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="140" r="8" fill="#9658F9"/>
+  <text x="24" y="136" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">23 Feb</text>
+  <text x="24" y="154" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2015</text>
+  <text x="220" y="136" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">SF Bitcoin Devs slides</text>
+  <text x="220" y="154" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">23 February 2015</text>
+
+  <circle cx="196" cy="220" r="8" fill="#9658F9"/>
+  <text x="24" y="216" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">28 Feb</text>
+  <text x="24" y="234" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2015</text>
+  <text x="220" y="216" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">draft 0.5 (22 pages)</text>
+  <text x="220" y="234" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">28 February 2015</text>
+
+  <circle cx="196" cy="300" r="8" fill="#9658F9"/>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">17 Jul</text>
+  <text x="24" y="314" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2015</text>
+  <text x="220" y="296" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">draft 0.5.9</text>
+  <text x="220" y="314" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">17 July 2015</text>
+
+  <circle cx="196" cy="380" r="8" fill="#9658F9"/>
+  <text x="24" y="376" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20 Nov</text>
+  <text x="24" y="394" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2015</text>
+  <text x="220" y="376" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">draft 0.5.9.1</text>
+  <text x="220" y="394" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">20 November 2015</text>
+
+  <circle cx="196" cy="460" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="456" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14 Jan</text>
+  <text x="24" y="474" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="220" y="456" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">draft 0.5.9.2 (59 pages)</text>
+  <text x="220" y="474" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">14 January 2016</text>
+
+  <circle cx="196" cy="540" r="8" fill="#5C7515"/>
+  <text x="24" y="536" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">4 Jul</text>
+  <text x="24" y="554" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="220" y="536" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">CSV soft fork active</text>
+  <text x="220" y="554" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">4 July 2016</text>
+
+  <circle cx="196" cy="620" r="8" fill="#5C7515"/>
+  <text x="24" y="616" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Aug</text>
+  <text x="24" y="634" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="616" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">SegWit active</text>
+  <text x="220" y="634" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">24 August 2017</text>
+
+  <circle cx="196" cy="700" r="8" fill="#9658F9"/>
+  <text x="24" y="696" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">6 Dec</text>
+  <text x="24" y="714" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="696" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">first mainnet multi-hop payments</text>
+  <text x="220" y="714" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">6 December 2017</text>
+
+  <circle cx="196" cy="780" r="8" fill="#9658F9"/>
+  <text x="24" y="776" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">15 Mar</text>
+  <text x="24" y="794" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2018</text>
+  <text x="220" y="776" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">lnd 0.4-beta</text>
+  <text x="220" y="794" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">15 March 2018</text>
+</svg>
