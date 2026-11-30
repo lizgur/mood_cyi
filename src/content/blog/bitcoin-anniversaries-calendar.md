@@ -58,6 +58,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 10 January | Spot bitcoin ETFs approved | 2024 |
 | 12 January | First Bitcoin transaction, Satoshi to Hal Finney | 2009 |
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
+| 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
 | 28 February | Lightning Network paper draft 0.5 posted | 2015 |
 | 11–12 March | 2013 chain fork | 2013 |
 | 17 March | Bitcoin Market starts trading | 2010 |
@@ -167,6 +168,10 @@ This is not an annual holiday. On Wednesday 10 January 2024, the SEC approved 11
 ### 14 January: Lightning Network whitepaper draft 0.5.9.2 (2016)
 
 This is not an annual holiday. On 14 January 2016, Joseph Poon and Thaddeus Dryja dated the Lightning Network paper "DRAFT Version 0.5.9.2," the 59-page version almost everyone cites. The first public draft, 0.5, had been posted on 28 February 2015. The versions, what the paper needed from Bitcoin, and the first mainnet payments are in [when the Lightning Network whitepaper was published](/blog/lightning-network-whitepaper-2016).
+
+### 9 February: bitcoin first hits $1 on Mt. Gox (2011)
+
+This is not an annual holiday. On 9 February 2011 at 19:54 UTC, bitcoin first traded at $1.00 on Mt. Gox. The Parity Party thread, the Slashdot story the next day, and the slide back under $1 are in [when bitcoin first hit $1](/blog/bitcoin-dollar-parity-2011).
 
 ### 28 February: Lightning Network paper draft 0.5 posted (2015)
 

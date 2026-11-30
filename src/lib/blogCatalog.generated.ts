@@ -22,6 +22,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-dollar-parity-2011",
+    "date": "2026-11-30",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-gift-ideas",
     "date": "2026-10-30",
     "draft": false
