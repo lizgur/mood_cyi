@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="kd-title kd-desc">
+  <title id="kd-title">Key dates around the $1.00 line marking 9 February 2011 (first trade at $1.00), 18 February (back under $1, low $0.78) and 16 April (last trade under $1, $0.99)</title>
+  <desc id="kd-desc">Key dates around the $1.00 line marking 9 February 2011 (first trade at $1.00), 18 February (back under $1, low $0.78) and 16 April (last trade under $1, $0.99)</desc>
+  <rect width="860" height="420" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Key dates around the $1.00 line</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">9 February 2011 (first trade at $1.00), 18 February (back under $1, low $0.78)</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">and 16 April (last trade under $1, $0.99)</text>
+
+  <text x="36" y="168" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">$1.00</text>
+  <line x1="88" y1="164" x2="824" y2="164" stroke="#5C7515" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <line x1="180" y1="164" x2="180" y2="214" stroke="#eaeaea" stroke-width="2"/>
+  <circle cx="180" cy="164" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="180" y="236" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">9 Feb 2011</text>
+  <text x="180" y="254" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">first trade at $1.00</text>
+
+  <line x1="430" y1="164" x2="430" y2="214" stroke="#eaeaea" stroke-width="2"/>
+  <circle cx="430" cy="196" r="8" fill="#9658F9"/>
+  <text x="430" y="236" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">18 Feb 2011</text>
+  <text x="430" y="254" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">back under $1</text>
+  <text x="430" y="272" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">low $0.78</text>
+
+  <line x1="700" y1="164" x2="700" y2="214" stroke="#eaeaea" stroke-width="2"/>
+  <circle cx="700" cy="188" r="8" fill="#5C7515"/>
+  <text x="700" y="236" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">16 Apr 2011</text>
+  <text x="700" y="254" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">last trade under $1</text>
+  <text x="700" y="272" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">$0.99</text>
+</svg>
