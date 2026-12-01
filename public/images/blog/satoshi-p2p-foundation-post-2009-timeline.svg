@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline from the whitepaper email (31 October 2008) to the genesis block (3 January 2009), the v0.1 email (8 January 2009), the P2P Foundation post (11 February 2009, 22:27 UTC, around block 3,928), and Satoshi's supply reply (18 February 2009)</title>
+  <desc id="tl-desc">Timeline from the whitepaper email (31 October 2008) to the genesis block (3 January 2009), the v0.1 email (8 January 2009), the P2P Foundation post (11 February 2009, 22:27 UTC, around block 3,928), and Satoshi's supply reply (18 February 2009)</desc>
+  <rect width="860" height="540" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">From the whitepaper email to the P2P Foundation post</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">31 October 2008 whitepaper email, 3 January 2009 genesis, 8 January 2009 v0.1 email</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">11 February 2009, 22:27 UTC P2P Foundation post around block 3,928, 18 February 2009 supply reply</text>
+
+  <line x1="196" y1="92" x2="196" y2="516" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="124" r="8" fill="#9658F9"/>
+  <text x="24" y="120" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">31 Oct</text>
+  <text x="24" y="138" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2008</text>
+  <text x="220" y="120" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">whitepaper email</text>
+  <text x="220" y="138" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">31 October 2008</text>
+
+  <circle cx="196" cy="216" r="8" fill="#9658F9"/>
+  <text x="24" y="212" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">3 Jan</text>
+  <text x="24" y="230" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2009</text>
+  <text x="220" y="212" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">genesis block</text>
+  <text x="220" y="230" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">3 January 2009</text>
+
+  <circle cx="196" cy="308" r="8" fill="#9658F9"/>
+  <text x="24" y="304" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">8 Jan</text>
+  <text x="24" y="322" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2009</text>
+  <text x="220" y="304" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">v0.1 email</text>
+  <text x="220" y="322" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">8 January 2009</text>
+
+  <circle cx="196" cy="400" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="396" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">11 Feb</text>
+  <text x="24" y="414" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2009</text>
+  <text x="220" y="396" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">P2P Foundation post, 22:27 UTC, around block 3,928</text>
+  <text x="220" y="414" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">11 February 2009</text>
+
+  <circle cx="196" cy="492" r="8" fill="#9658F9"/>
+  <text x="24" y="488" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">18 Feb</text>
+  <text x="24" y="506" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2009</text>
+  <text x="220" y="488" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">supply reply</text>
+  <text x="220" y="506" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">18 February 2009</text>
+</svg>

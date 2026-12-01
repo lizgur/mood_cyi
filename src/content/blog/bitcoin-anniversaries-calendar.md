@@ -59,6 +59,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 12 January | First Bitcoin transaction, Satoshi to Hal Finney | 2009 |
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
 | 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
+| 11 February | [Satoshi's P2P Foundation post](/blog/satoshi-p2p-foundation-post-2009) | 2009 |
 | 28 February | Lightning Network paper draft 0.5 posted | 2015 |
 | 11–12 March | 2013 chain fork | 2013 |
 | 17 March | Bitcoin Market starts trading | 2010 |
@@ -120,6 +121,10 @@ Satoshi announced Bitcoin v0.1 on the cryptography mailing list on 8 January 200
 ### 12 January: the first transaction
 
 Satoshi sent 10 BTC to Hal Finney, the first transaction from one person to another. It sits in block 170, timestamped 03:30 UTC on 12 January 2009. A day earlier, Finney had posted "Running bitcoin" on Twitter. The 50 BTC spent in that payment came from block 9, which later [Patoshi pattern](/blog/patoshi-pattern-satoshi-coins) work places on the dominant early miner's ExtraNonce slopes.
+
+### 11 February: Satoshi's P2P Foundation post (2009)
+
+This is not an annual holiday. On 11 February 2009 at 22:27 UTC, Satoshi Nakamoto posted "Bitcoin open source implementation of P2P currency" on the P2P Foundation forum. The trust paragraph, the 18 February supply reply, and the profile fields are in [Satoshi's P2P Foundation post](/blog/satoshi-p2p-foundation-post-2009).
 
 ### 5 October: the first dollar rate
 
