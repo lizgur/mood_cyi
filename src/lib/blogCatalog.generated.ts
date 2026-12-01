@@ -157,6 +157,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "satoshi-p2p-foundation-post-2009",
+    "date": "2026-12-01",
+    "draft": false
+  },
+  {
     "slug": "satoshi-wikileaks-hornets-nest-2010",
     "date": "2026-11-13",
     "draft": false
