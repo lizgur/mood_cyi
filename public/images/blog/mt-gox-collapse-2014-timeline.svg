@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 900" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the Mt. Gox collapse: 7 February 2014 withdrawals paused, 10 February transaction malleability statement, 17 February Blockchain.info workaround, 20 February office move, 24 February trading halted and joint exchange statement, 25 February site closed at noon JST, 28 February civil rehabilitation filing, 20 March about 200,000 BTC found, 24 April bankruptcy proceedings</title>
+  <desc id="tl-desc">Timeline of the Mt. Gox collapse: 7 February 2014 withdrawals paused, 10 February transaction malleability statement, 17 February Blockchain.info workaround, 20 February office move, 24 February trading halted and joint exchange statement, 25 February site closed at noon JST, 28 February civil rehabilitation filing, 20 March about 200,000 BTC found (confirmed 7 March 2014, announced 20 March), 24 April bankruptcy proceedings</desc>
+  <rect width="860" height="900" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of the Mt. Gox collapse</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">7 February 2014 withdrawals paused, 10 February transaction malleability statement</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">17 February Blockchain.info workaround, 20 February office move, 24 February trading halted</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">25 February site closed at noon JST, 28 February civil rehabilitation filing</text>
+  <text x="430" y="100" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">20 March about 200,000 BTC found, 24 April bankruptcy proceedings</text>
+
+  <line x1="196" y1="120" x2="196" y2="868" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="148" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="144" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">7 Feb</text>
+  <text x="24" y="162" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="144" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">withdrawals paused</text>
+  <text x="220" y="162" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">7 February 2014</text>
+
+  <circle cx="196" cy="228" r="8" fill="#9658F9"/>
+  <text x="24" y="224" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">10 Feb</text>
+  <text x="24" y="242" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="224" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">transaction malleability statement</text>
+  <text x="220" y="242" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">10 February 2014</text>
+
+  <circle cx="196" cy="308" r="8" fill="#9658F9"/>
+  <text x="24" y="304" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">17 Feb</text>
+  <text x="24" y="322" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="304" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Blockchain.info workaround</text>
+  <text x="220" y="322" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">17 February 2014</text>
+
+  <circle cx="196" cy="388" r="8" fill="#9658F9"/>
+  <text x="24" y="384" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20 Feb</text>
+  <text x="24" y="402" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="384" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">office move</text>
+  <text x="220" y="402" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">20 February 2014</text>
+
+  <circle cx="196" cy="468" r="8" fill="#5C7515"/>
+  <text x="24" y="464" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Feb</text>
+  <text x="24" y="482" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="464" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">trading halted and joint exchange statement</text>
+  <text x="220" y="482" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">24 February 2014</text>
+
+  <circle cx="196" cy="548" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="544" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">25 Feb</text>
+  <text x="24" y="562" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="544" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">site closed at noon JST</text>
+  <text x="220" y="562" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">25 February 2014</text>
+
+  <circle cx="196" cy="628" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="624" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">28 Feb</text>
+  <text x="24" y="642" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="624" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">civil rehabilitation filing</text>
+  <text x="220" y="642" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">28 February 2014</text>
+
+  <circle cx="196" cy="724" r="8" fill="#9658F9"/>
+  <text x="24" y="712" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20 Mar</text>
+  <text x="24" y="730" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="712" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">about 200,000 BTC found</text>
+  <text x="220" y="730" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">confirmed 7 March 2014, announced 20 March</text>
+
+  <circle cx="196" cy="820" r="8" fill="#5C7515"/>
+  <text x="24" y="816" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Apr</text>
+  <text x="24" y="834" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="816" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">bankruptcy proceedings</text>
+  <text x="220" y="834" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">24 April 2014</text>
+</svg>
