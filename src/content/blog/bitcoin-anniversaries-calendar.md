@@ -58,9 +58,12 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 10 January | Spot bitcoin ETFs approved | 2024 |
 | 12 January | First Bitcoin transaction, Satoshi to Hal Finney | 2009 |
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
+| 7 February | [Mt. Gox pauses bitcoin withdrawals](/blog/mt-gox-collapse-2014) | 2014 |
 | 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
 | 11 February | [Satoshi's P2P Foundation post](/blog/satoshi-p2p-foundation-post-2009) | 2009 |
+| 25 February | [Mt. Gox website closed](/blog/mt-gox-collapse-2014) | 2014 |
 | 28 February | Lightning Network paper draft 0.5 posted | 2015 |
+| 28 February | [Mt. Gox files for civil rehabilitation](/blog/mt-gox-collapse-2014) | 2014 |
 | 11–12 March | 2013 chain fork | 2013 |
 | 17 March | Bitcoin Market starts trading | 2010 |
 | 23–26 April | Satoshi's last known emails | 2011 |
@@ -174,13 +177,25 @@ This is not an annual holiday. On Wednesday 10 January 2024, the SEC approved 11
 
 This is not an annual holiday. On 14 January 2016, Joseph Poon and Thaddeus Dryja dated the Lightning Network paper "DRAFT Version 0.5.9.2," the 59-page version almost everyone cites. The first public draft, 0.5, had been posted on 28 February 2015. The versions, what the paper needed from Bitcoin, and the first mainnet payments are in [when the Lightning Network whitepaper was published](/blog/lightning-network-whitepaper-2016).
 
+### 7 February: Mt. Gox pauses bitcoin withdrawals (2014)
+
+This is not an annual holiday. On 7 February 2014, Mt. Gox paused all bitcoin withdrawals: "All bitcoin withdrawal requests will be on pause." It said the trading platform would "perform as usual." The collapse that followed is in [the Mt. Gox collapse of 2014](/blog/mt-gox-collapse-2014).
+
 ### 9 February: bitcoin first hits $1 on Mt. Gox (2011)
 
 This is not an annual holiday. On 9 February 2011 at 19:54 UTC, bitcoin first traded at $1.00 on Mt. Gox. The Parity Party thread, the Slashdot story the next day, and the slide back under $1 are in [when bitcoin first hit $1](/blog/bitcoin-dollar-parity-2011).
 
+### 25 February: Mt. Gox website closed (2014)
+
+This is not an annual holiday. Mt. Gox closed its website at noon on 25 February 2014 (Japan time). Trading had halted the evening of 24 February (US time). The day-by-day account is in [the Mt. Gox collapse of 2014](/blog/mt-gox-collapse-2014).
+
 ### 28 February: Lightning Network paper draft 0.5 posted (2015)
 
 This is not an annual holiday. On 28 February 2015, Poon and Dryja posted a 22-page "Paper Version 0.5" on lightning.network, five days after presenting at SF Bitcoin Devs. The later 14 January 2016 draft is the version people cite. Both dates are in [when the Lightning Network whitepaper was published](/blog/lightning-network-whitepaper-2016).
+
+### 28 February: Mt. Gox files for civil rehabilitation (2014)
+
+This is not an annual holiday. On 28 February 2014, MtGox Co., Ltd. applied for civil rehabilitation at the Tokyo District Court, which accepted the application the same day. In that filing it said about 850,000 BTC had disappeared (750,000 customer, 100,000 company). The filing and what followed are in [the Mt. Gox collapse of 2014](/blog/mt-gox-collapse-2014).
 
 ### 11–12 March: the 2013 chain fork
 
