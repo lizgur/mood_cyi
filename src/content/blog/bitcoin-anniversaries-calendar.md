@@ -64,6 +64,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 25 February | [Mt. Gox website closed](/blog/mt-gox-collapse-2014) | 2014 |
 | 28 February | Lightning Network paper draft 0.5 posted | 2015 |
 | 28 February | [Mt. Gox files for civil rehabilitation](/blog/mt-gox-collapse-2014) | 2014 |
+| 6 March | [Newsweek names Dorian Nakamoto](/blog/dorian-nakamoto-newsweek-2014) | 2014 |
 | 11–12 March | 2013 chain fork | 2013 |
 | 17 March | Bitcoin Market starts trading | 2010 |
 | 23–26 April | Satoshi's last known emails | 2011 |
@@ -196,6 +197,10 @@ This is not an annual holiday. On 28 February 2015, Poon and Dryja posted a 22-p
 ### 28 February: Mt. Gox files for civil rehabilitation (2014)
 
 This is not an annual holiday. On 28 February 2014, MtGox Co., Ltd. applied for civil rehabilitation at the Tokyo District Court, which accepted the application the same day. In that filing it said about 850,000 BTC had disappeared (750,000 customer, 100,000 company). The filing and what followed are in [the Mt. Gox collapse of 2014](/blog/mt-gox-collapse-2014).
+
+### 6 March: Newsweek's Dorian Nakamoto story (2014)
+
+This is not an annual holiday. Dorian Nakamoto is the California man Newsweek named as Bitcoin's creator on 6 March 2014. He has denied it ever since. The timeline is in [Newsweek's Dorian Nakamoto story](/blog/dorian-nakamoto-newsweek-2014).
 
 ### 11–12 March: the 2013 chain fork
 

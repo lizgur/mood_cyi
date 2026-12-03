@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 920" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the Dorian Nakamoto story: 6 March 2014 Newsweek publishes 'The Face Behind Bitcoin'; the same day Dorian Nakamoto tells reporters 'I'm not involved in bitcoin' and gives the AP a two-hour interview; 7 March 01:17 UTC the Satoshi Nakamoto P2P Foundation account posts 'I am not Dorian Nakamoto.'; 7 March Newsweek says it 'stands strongly behind' the story and a fundraiser opens; 16 to 17 March Dorian's lawyer releases a written denial; 19 March Newsweek appends it; 23 April 2014 the fundraiser closes at 47.92501973 BTC</title>
+  <desc id="tl-desc">Timeline of the Dorian Nakamoto story: 6 March 2014 Newsweek publishes 'The Face Behind Bitcoin'; the same day Dorian Nakamoto tells reporters 'I'm not involved in bitcoin' and gives the AP a two-hour interview; 7 March 01:17 UTC the Satoshi Nakamoto P2P Foundation account posts 'I am not Dorian Nakamoto.' (the account's post; authenticity disputed); 7 March Newsweek says it 'stands strongly behind' the story and a fundraiser opens; 16 to 17 March Dorian's lawyer releases a written denial; 19 March Newsweek appends it; 23 April 2014 the fundraiser closes at 47.92501973 BTC</desc>
+  <rect width="860" height="920" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of the Dorian Nakamoto story</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">6 March 2014 Newsweek publishes 'The Face Behind Bitcoin'</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">same day: 'I'm not involved in bitcoin' and a two-hour AP interview</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">7 March 01:17 UTC Satoshi Nakamoto account posts 'I am not Dorian Nakamoto.' (disputed)</text>
+  <text x="430" y="100" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">7 March stands strongly behind / fundraiser opens; 16–19 March denial; 23 April 47.92501973 BTC</text>
+
+  <line x1="196" y1="120" x2="196" y2="888" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="148" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="144" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">6 Mar</text>
+  <text x="24" y="162" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="144" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Newsweek publishes 'The Face Behind Bitcoin'</text>
+  <text x="220" y="162" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">6 March 2014</text>
+
+  <circle cx="196" cy="248" r="8" fill="#9658F9"/>
+  <text x="24" y="236" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">6 Mar</text>
+  <text x="24" y="254" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="232" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Dorian Nakamoto tells reporters</text>
+  <text x="220" y="250" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">'I'm not involved in bitcoin'</text>
+  <text x="220" y="268" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">same day; gives the AP a two-hour interview</text>
+
+  <circle cx="196" cy="368" r="8" fill="#5C7515"/>
+  <text x="24" y="352" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">7 Mar</text>
+  <text x="24" y="370" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="348" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Satoshi Nakamoto P2P Foundation account posts</text>
+  <text x="220" y="366" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">'I am not Dorian Nakamoto.'</text>
+  <text x="220" y="384" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">01:17 UTC; the account's post; authenticity disputed</text>
+
+  <circle cx="196" cy="488" r="8" fill="#9658F9"/>
+  <text x="24" y="476" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">7 Mar</text>
+  <text x="24" y="494" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="472" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Newsweek says it 'stands strongly behind' the story</text>
+  <text x="220" y="490" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">and a fundraiser opens</text>
+  <text x="220" y="508" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">7 March 2014</text>
+
+  <circle cx="196" cy="608" r="8" fill="#9658F9"/>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">16–17</text>
+  <text x="24" y="614" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Mar</text>
+  <text x="220" y="600" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Dorian's lawyer releases a written denial</text>
+  <text x="220" y="618" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">16 to 17 March 2014</text>
+
+  <circle cx="196" cy="708" r="8" fill="#9658F9"/>
+  <text x="24" y="704" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19 Mar</text>
+  <text x="24" y="722" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="704" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Newsweek appends it</text>
+  <text x="220" y="722" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">19 March 2014</text>
+
+  <circle cx="196" cy="820" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="816" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">23 Apr</text>
+  <text x="24" y="834" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="220" y="816" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">fundraiser closes at 47.92501973 BTC</text>
+  <text x="220" y="834" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">23 April 2014</text>
+</svg>
