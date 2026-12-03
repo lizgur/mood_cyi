@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="q-title q-desc">
+  <title id="q-title">Side-by-side text graphic comparing two readings of one quote: Newsweek's 'I am no longer involved in that and I cannot discuss it' next to Dorian Nakamoto's explanation to the AP, 'I'm saying I'm no longer in engineering. That's it.'</title>
+  <desc id="q-desc">Side-by-side text graphic comparing two readings of one quote: Newsweek's 'I am no longer involved in that and I cannot discuss it' next to Dorian Nakamoto's explanation to the AP, 'I'm saying I'm no longer in engineering. That's it.' Each quote attributed. Typography only.</desc>
+  <rect width="860" height="420" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Two readings of one quote</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Newsweek's quote next to Dorian Nakamoto's explanation to the AP</text>
+
+  <rect x="24" y="76" width="396" height="312" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="222" y="112" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">Newsweek</text>
+  <text x="222" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">"I am no longer involved</text>
+  <text x="222" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">in that and I cannot</text>
+  <text x="222" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">discuss it"</text>
+  <text x="222" y="280" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">as quoted by Newsweek</text>
+  <text x="222" y="300" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666" text-anchor="middle">'The Face Behind Bitcoin'</text>
+
+  <rect x="440" y="76" width="396" height="312" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="638" y="112" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">Dorian Nakamoto to the AP</text>
+  <text x="638" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">"I'm saying I'm no longer</text>
+  <text x="638" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">in engineering.</text>
+  <text x="638" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">That's it."</text>
+  <text x="638" y="280" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Dorian Nakamoto's explanation</text>
+  <text x="638" y="300" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">to the Associated Press</text>
+</svg>
