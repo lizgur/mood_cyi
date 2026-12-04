@@ -157,6 +157,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "ordinals-inscriptions-2023",
+    "date": "2026-12-04",
+    "draft": false
+  },
+  {
     "slug": "patoshi-pattern-satoshi-coins",
     "date": "2026-11-20",
     "draft": false

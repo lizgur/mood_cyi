@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 780" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the Ordinals launch: 12 Dec 2021 first commit to bitcoin-atoms; 22 Feb 2022 draft ordinals BIP posted to bitcoin-dev; 14 Nov 2021 Taproot active at block 709,632; 14 Dec 2022 inscription 0 in block 767,430; 9 Jan 2023 mainnet restrictions removed from ord; 20 Jan 2023 ord 0.4.0 released, 'Inscribing Mainnet' post, BIP pull request opened; 1 Feb 2023 Taproot Wizard in block 774,628; 4 Mar 2026 BIP pull request closed</title>
+  <desc id="tl-desc">Timeline of the Ordinals launch: 12 Dec 2021 first commit to bitcoin-atoms; 22 Feb 2022 draft ordinals BIP posted to bitcoin-dev; 14 Nov 2021 Taproot active at block 709,632; 14 Dec 2022 inscription 0 in block 767,430; 9 Jan 2023 mainnet restrictions removed from ord; 20 Jan 2023 ord 0.4.0 released, 'Inscribing Mainnet' post, BIP pull request opened; 1 Feb 2023 Taproot Wizard in block 774,628; 4 Mar 2026 BIP pull request closed</desc>
+  <rect width="860" height="780" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of the Ordinals launch</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">14 Nov 2021 Taproot active at block 709,632; 12 Dec 2021 first commit to bitcoin-atoms</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">22 Feb 2022 draft ordinals BIP posted to bitcoin-dev; 14 Dec 2022 inscription 0 in block 767,430</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">9 Jan 2023 mainnet restrictions removed; 20 Jan 2023 ord 0.4.0; 1 Feb 2023 Taproot Wizard in block 774,628</text>
+
+  <line x1="196" y1="108" x2="196" y2="748" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="140" r="8" fill="#5C7515"/>
+  <text x="24" y="136" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14 Nov</text>
+  <text x="24" y="154" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="136" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Taproot active at block 709,632</text>
+  <text x="220" y="154" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">14 November 2021</text>
+
+  <circle cx="196" cy="230" r="8" fill="#9658F9"/>
+  <text x="24" y="226" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12 Dec</text>
+  <text x="24" y="244" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="226" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">first commit to bitcoin-atoms</text>
+  <text x="220" y="244" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">12 December 2021</text>
+
+  <circle cx="196" cy="320" r="8" fill="#9658F9"/>
+  <text x="24" y="316" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">22 Feb</text>
+  <text x="24" y="334" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2022</text>
+  <text x="220" y="316" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">draft ordinals BIP posted to bitcoin-dev</text>
+  <text x="220" y="334" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">22 February 2022</text>
+
+  <circle cx="196" cy="410" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="406" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14 Dec</text>
+  <text x="24" y="424" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2022</text>
+  <text x="220" y="406" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">inscription 0 in block 767,430</text>
+  <text x="220" y="424" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">14 December 2022</text>
+
+  <circle cx="196" cy="500" r="8" fill="#9658F9"/>
+  <text x="24" y="496" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">9 Jan</text>
+  <text x="24" y="514" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2023</text>
+  <text x="220" y="496" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">mainnet restrictions removed from ord</text>
+  <text x="220" y="514" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">9 January 2023</text>
+
+  <circle cx="196" cy="600" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="588" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20 Jan</text>
+  <text x="24" y="606" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2023</text>
+  <text x="220" y="588" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">ord 0.4.0 released, 'Inscribing Mainnet' post,</text>
+  <text x="220" y="606" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP pull request opened</text>
+  <text x="220" y="624" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">20 January 2023</text>
+
+  <circle cx="196" cy="710" r="8" fill="#9658F9"/>
+  <text x="24" y="706" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">1 Feb</text>
+  <text x="24" y="724" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2023</text>
+  <text x="220" y="706" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Taproot Wizard in block 774,628</text>
+  <text x="220" y="724" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 February 2023</text>
+</svg>

@@ -58,6 +58,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 10 January | Spot bitcoin ETFs approved | 2024 |
 | 12 January | First Bitcoin transaction, Satoshi to Hal Finney | 2009 |
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
+| 20 January | [ord 0.4.0 opens inscriptions on mainnet](/blog/ordinals-inscriptions-2023) | 2023 |
 | 7 February | [Mt. Gox pauses bitcoin withdrawals](/blog/mt-gox-collapse-2014) | 2014 |
 | 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
 | 11 February | [Satoshi's P2P Foundation post](/blog/satoshi-p2p-foundation-post-2009) | 2009 |
@@ -81,6 +82,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 5–12 December | Satoshi, WikiLeaks, last public forum post | 2010 |
 | 5 December | China's first bitcoin ban (PBoC bars banks) | 2013 |
 | 10 December | Cboe launches first bitcoin futures | 2017 |
+| 14 December | [Ordinals inscription 0 mined](/blog/ordinals-inscriptions-2023) | 2022 |
 | 16 December | Bitcoin v0.2 released | 2009 |
 | 16 December | First pool-mined block (Slush Pool) | 2010 |
 | 17 December | CME launches bitcoin futures | 2017 |
@@ -178,6 +180,10 @@ This is not an annual holiday. On Wednesday 10 January 2024, the SEC approved 11
 
 This is not an annual holiday. On 14 January 2016, Joseph Poon and Thaddeus Dryja dated the Lightning Network paper "DRAFT Version 0.5.9.2," the 59-page version almost everyone cites. The first public draft, 0.5, had been posted on 28 February 2015. The versions, what the paper needed from Bitcoin, and the first mainnet payments are in [when the Lightning Network whitepaper was published](/blog/lightning-network-whitepaper-2016).
 
+### 20 January: ord 0.4.0 (2023)
+
+This is not an annual holiday. On 20 January 2023, Casey Rodarmor released ord 0.4.0 and wrote: "Inscriptions are finally ready for Bitcoin mainnet." The tag, the CHANGELOG's 2023-01-19 date, and what followed are in [when Bitcoin Ordinals launched](/blog/ordinals-inscriptions-2023).
+
 ### 7 February: Mt. Gox pauses bitcoin withdrawals (2014)
 
 This is not an annual holiday. On 7 February 2014, Mt. Gox paused all bitcoin withdrawals: "All bitcoin withdrawal requests will be on pause." It said the trading platform would "perform as usual." The collapse that followed is in [the Mt. Gox collapse of 2014](/blog/mt-gox-collapse-2014).
@@ -233,6 +239,10 @@ This is not an annual holiday. On 5 December 2013, the People's Bank of China an
 ### 10 and 17 December: first bitcoin futures (2017)
 
 This is not an annual holiday. On 10 December 2017, Cboe's XBT futures began trading at 5:00 p.m. CT — the first bitcoin futures on a major U.S. exchange. CME listed its BTC contract a week later, on 17 December. Both launches, the first day, and Cboe's later exit are in [when bitcoin futures started](/blog/first-bitcoin-futures-cboe-cme-2017).
+
+### 14 December: inscription 0 (2022)
+
+This is not an annual holiday. On 14 December 2022, inscription 0 was mined in block 767,430 at 20:32:00 UTC (block timestamp). Casey Rodarmor says he made it himself. The record, and why 14 December is not the launch date, are in [when Bitcoin Ordinals launched](/blog/ordinals-inscriptions-2023).
 
 ### 18 December: HODL / "I AM HODLING" posted (2013)
 
