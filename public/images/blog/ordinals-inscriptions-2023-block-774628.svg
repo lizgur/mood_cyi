@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" role="img" aria-labelledby="bar-title bar-desc">
+  <title id="bar-title">Bar graphic, block 774,628: 3,955,272 bytes in total, of which 3,915,537 bytes are one JPEG inscription (about 99%)</title>
+  <desc id="bar-desc">Bar graphic, block 774,628: 3,955,272 bytes in total, of which 3,915,537 bytes are one JPEG inscription (about 99%)</desc>
+  <rect width="860" height="360" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Block 774,628</text>
+  <text x="430" y="56" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">3,955,272 bytes in total, of which 3,915,537 bytes are one JPEG inscription (about 99%)</text>
+
+  <text x="30" y="108" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">3,955,272 bytes total</text>
+  <rect x="30" y="118" width="800" height="44" rx="6" fill="#9658F9"/>
+  <text x="430" y="146" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#ffffff">3,955,272</text>
+
+  <text x="30" y="210" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">3,915,537 bytes, one JPEG inscription</text>
+  <rect x="30" y="220" width="792" height="44" rx="6" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="426" y="248" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">3,915,537</text>
+
+  <text x="430" y="310" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">bars proportional to 3,955,272 and 3,915,537 (about 99%)</text>
+</svg>
