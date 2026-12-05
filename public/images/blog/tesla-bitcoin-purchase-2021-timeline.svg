@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 780" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of Tesla and bitcoin: January 2021 investment policy updated; 8 Feb 2021 Form 10-K filed disclosing $1.50 billion in bitcoin; 24 Mar 2021 'You can now buy a Tesla with Bitcoin'; late March 2021 a portion sold, $272 million in proceeds; 26 Apr 2021 Q1 results, net gain $101 million; 12 May 2021 vehicle purchases using bitcoin suspended; 20 Jul 2022 about 75% of purchases converted to fiat</title>
+  <desc id="tl-desc">Timeline of Tesla and bitcoin: January 2021 investment policy updated; 8 Feb 2021 Form 10-K filed disclosing $1.50 billion in bitcoin; 24 Mar 2021 'You can now buy a Tesla with Bitcoin'; late March 2021 a portion sold, $272 million in proceeds; 26 Apr 2021 Q1 results, net gain $101 million; 12 May 2021 vehicle purchases using bitcoin suspended; 20 Jul 2022 about 75% of purchases converted to fiat</desc>
+  <rect width="860" height="780" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of Tesla and bitcoin</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">January 2021 investment policy updated; 8 Feb 2021 Form 10-K filed disclosing $1.50 billion in bitcoin</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">24 Mar 2021 'You can now buy a Tesla with Bitcoin'; late March 2021 a portion sold, $272 million in proceeds</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">26 Apr 2021 Q1 results, net gain $101 million; 12 May 2021 vehicle purchases using bitcoin suspended</text>
+  <text x="430" y="100" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">20 Jul 2022 about 75% of purchases converted to fiat</text>
+
+  <line x1="196" y1="118" x2="196" y2="748" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="140" r="8" fill="#9658F9"/>
+  <text x="24" y="136" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">January</text>
+  <text x="24" y="154" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="136" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">investment policy updated</text>
+  <text x="220" y="154" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">January 2021</text>
+
+  <circle cx="196" cy="230" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="226" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">8 Feb</text>
+  <text x="24" y="244" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="226" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Form 10-K filed disclosing $1.50 billion</text>
+  <text x="220" y="244" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">in bitcoin</text>
+  <text x="220" y="262" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">8 February 2021</text>
+
+  <circle cx="196" cy="330" r="8" fill="#9658F9"/>
+  <text x="24" y="326" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Mar</text>
+  <text x="24" y="344" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="326" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">'You can now buy a Tesla with Bitcoin'</text>
+  <text x="220" y="344" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">24 March 2021</text>
+
+  <circle cx="196" cy="420" r="8" fill="#5C7515"/>
+  <text x="24" y="408" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">late</text>
+  <text x="24" y="424" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">March</text>
+  <text x="24" y="442" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="416" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">a portion sold, $272 million in proceeds</text>
+  <text x="220" y="434" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">late March 2021</text>
+
+  <circle cx="196" cy="510" r="8" fill="#9658F9"/>
+  <text x="24" y="506" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">26 Apr</text>
+  <text x="24" y="524" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="506" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Q1 results, net gain $101 million</text>
+  <text x="220" y="524" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">26 April 2021</text>
+
+  <circle cx="196" cy="600" r="8" fill="#9658F9"/>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12 May</text>
+  <text x="24" y="614" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2021</text>
+  <text x="220" y="596" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">vehicle purchases using bitcoin suspended</text>
+  <text x="220" y="614" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">12 May 2021</text>
+
+  <circle cx="196" cy="700" r="8" fill="#300B6A"/>
+  <text x="24" y="696" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20 Jul</text>
+  <text x="24" y="714" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2022</text>
+  <text x="220" y="696" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">about 75% of purchases converted to fiat</text>
+  <text x="220" y="714" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">20 July 2022</text>
+</svg>

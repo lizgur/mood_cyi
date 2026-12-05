@@ -60,6 +60,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
 | 20 January | [ord 0.4.0 opens inscriptions on mainnet](/blog/ordinals-inscriptions-2023) | 2023 |
 | 7 February | [Mt. Gox pauses bitcoin withdrawals](/blog/mt-gox-collapse-2014) | 2014 |
+| 8 February | [Tesla 10-K discloses $1.50 billion in bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
 | 11 February | [Satoshi's P2P Foundation post](/blog/satoshi-p2p-foundation-post-2009) | 2009 |
 | 25 February | [Mt. Gox website closed](/blog/mt-gox-collapse-2014) | 2014 |
@@ -68,7 +69,9 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 6 March | [Newsweek names Dorian Nakamoto](/blog/dorian-nakamoto-newsweek-2014) | 2014 |
 | 11–12 March | 2013 chain fork | 2013 |
 | 17 March | Bitcoin Market starts trading | 2010 |
+| 24 March | [Musk post: buy a Tesla with bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 23–26 April | Satoshi's last known emails | 2011 |
+| 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 22 May | Bitcoin Pizza Day | 2010 |
 | 18 July | Mt. Gox opens | 2010 |
 | 18 August | bitcoin.org registered | 2008 |
@@ -188,6 +191,10 @@ This is not an annual holiday. On 20 January 2023, Casey Rodarmor released ord 0
 
 This is not an annual holiday. On 7 February 2014, Mt. Gox paused all bitcoin withdrawals: "All bitcoin withdrawal requests will be on pause." It said the trading platform would "perform as usual." The collapse that followed is in [the Mt. Gox collapse of 2014](/blog/mt-gox-collapse-2014).
 
+### 8 February: Tesla 10-K discloses $1.50 billion in bitcoin (2021)
+
+This is not an annual holiday. On 8 February 2021, Tesla's Form 10-K said it had "invested an aggregate $1.50 billion in bitcoin" after a January 2021 investment-policy update. The filing, the purchase window, and what followed are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
+
 ### 9 February: bitcoin first hits $1 on Mt. Gox (2011)
 
 This is not an annual holiday. On 9 February 2011 at 19:54 UTC, bitcoin first traded at $1.00 on Mt. Gox. The Parity Party thread, the Slashdot story the next day, and the slide back under $1 are in [when bitcoin first hit $1](/blog/bitcoin-dollar-parity-2011).
@@ -212,9 +219,17 @@ This is not an annual holiday. Dorian Nakamoto is the California man Newsweek na
 
 This is not an annual holiday. On 11–12 March 2013, block 225,430 split Bitcoin into two chains for several hours: Bitcoin 0.8 accepted the block, many 0.7 and older nodes rejected it. The old chain overtook at block 225,455 on 12 March. The night, the rollback, BIP 50 and the OKPay double spend are in [the Bitcoin 2013 fork](/blog/bitcoin-chain-fork-march-2013).
 
+### 24 March: Musk post: buy a Tesla with bitcoin (2021)
+
+This is not an annual holiday. On 24 March 2021 at 07:02:40 UTC, Elon Musk posted "You can now buy a Tesla with Bitcoin." Tesla's first-quarter 10-Q later said it began accepting bitcoin as payment in specified regions. The post, and the 12 May suspension, are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
+
 ### 23–26 April: Satoshi's last known emails (2011)
 
 This is not an annual holiday. On 23 April 2011 Satoshi told Mike Hearn he had "moved on to other things"; on 26 April he emailed Gavin Andresen the network alert key. His last public Bitcointalk post was earlier, on [12 December 2010](/blog/satoshi-wikileaks-hornets-nest-2010), and a mailing-list 0.3.19 note followed the next day — so the forum post is not the end of all public communication. The emails, and that distinction, are in [Satoshi's last message](/blog/satoshi-last-message-2011).
+
+### 12 May: vehicle purchases using bitcoin suspended (2021)
+
+This is not an annual holiday. On 12 May 2021 at 22:06:14 UTC, Elon Musk posted that "Tesla has suspended vehicle purchases using Bitcoin," citing fossil fuels used in mining. Tesla's 2021 10-K later said it "briefly accepted bitcoin." The dates are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
 
 ### 24 August: SegWit activates (2017)
 

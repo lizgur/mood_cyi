@@ -185,5 +185,10 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "slug": "spot-bitcoin-etf-approval-2024",
     "date": "2026-11-28",
     "draft": false
+  },
+  {
+    "slug": "tesla-bitcoin-purchase-2021",
+    "date": "2026-12-05",
+    "draft": false
   }
 ];

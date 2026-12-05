@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="bar-title bar-desc">
+  <title id="bar-title">Bar graphic of the first-quarter 2021 arithmetic from Tesla's 10-Q: $128 million realized gains minus $27 million impairment equals $101 million net, with $272 million in sale proceeds and $1.50 billion purchased</title>
+  <desc id="bar-desc">Bar graphic of the first-quarter 2021 arithmetic from Tesla's 10-Q: $128 million realized gains minus $27 million impairment equals $101 million net, with $272 million in sale proceeds and $1.50 billion purchased</desc>
+  <rect width="860" height="420" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">First-quarter 2021 arithmetic</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">from Tesla's 10-Q: $128 million realized gains minus $27 million impairment equals $101 million net</text>
+  <text x="430" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">with $272 million in sale proceeds and $1.50 billion purchased</text>
+
+  <rect x="24" y="96" width="240" height="148" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="144" y="132" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#9658F9">realized gains</text>
+  <text x="144" y="172" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">$128 million</text>
+  <text x="144" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Q1 2021</text>
+
+  <text x="286" y="178" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="28" fill="#300B6A">−</text>
+
+  <rect x="310" y="96" width="240" height="148" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="430" y="132" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">impairment</text>
+  <text x="430" y="172" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">$27 million</text>
+  <text x="430" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Q1 2021</text>
+
+  <text x="572" y="178" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="28" fill="#300B6A">=</text>
+
+  <rect x="596" y="96" width="240" height="148" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="716" y="132" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">net</text>
+  <text x="716" y="172" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">$101 million</text>
+  <text x="716" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">our arithmetic: 128 − 27</text>
+
+  <rect x="24" y="268" width="396" height="124" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="222" y="308" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">sale proceeds</text>
+  <text x="222" y="348" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">$272 million</text>
+  <text x="222" y="372" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Q1 2021</text>
+
+  <rect x="440" y="268" width="396" height="124" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="638" y="308" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#9658F9">purchased</text>
+  <text x="638" y="348" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">$1.50 billion</text>
+  <text x="638" y="372" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Q1 2021</text>
+</svg>
