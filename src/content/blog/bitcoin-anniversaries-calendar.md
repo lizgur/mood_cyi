@@ -69,6 +69,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 6 March | [Newsweek names Dorian Nakamoto](/blog/dorian-nakamoto-newsweek-2014) | 2014 |
 | 11–12 March | 2013 chain fork | 2013 |
 | 17 March | Bitcoin Market starts trading | 2010 |
+| 19 March | [Bitcoin-Qt renamed Bitcoin Core with v0.9.0](/blog/bitcoin-core-name-v0-9-2014) | 2014 |
 | 24 March | [Musk post: buy a Tesla with bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 23–26 April | Satoshi's last known emails | 2011 |
 | 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
@@ -88,6 +89,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 14 December | [Ordinals inscription 0 mined](/blog/ordinals-inscriptions-2023) | 2022 |
 | 16 December | Bitcoin v0.2 released | 2009 |
 | 16 December | First pool-mined block (Slush Pool) | 2010 |
+| 16 December | [Bitcoin-Qt rename merged, PR #3408](/blog/bitcoin-core-name-v0-9-2014) | 2013 |
 | 17 December | CME launches bitcoin futures | 2017 |
 | 18 December | HODL / "I AM HODLING" posted | 2013 |
 | 30 December | First difficulty adjustment | 2009 |
@@ -219,6 +221,10 @@ This is not an annual holiday. Dorian Nakamoto is the California man Newsweek na
 
 This is not an annual holiday. On 11–12 March 2013, block 225,430 split Bitcoin into two chains for several hours: Bitcoin 0.8 accepted the block, many 0.7 and older nodes rejected it. The old chain overtook at block 225,455 on 12 March. The night, the rollback, BIP 50 and the OKPay double spend are in [the Bitcoin 2013 fork](/blog/bitcoin-chain-fork-march-2013).
 
+### 19 March: Bitcoin-Qt renamed Bitcoin Core with v0.9.0 (2014)
+
+This is not an annual holiday. On 19 March 2014, Bitcoin Core version 0.9.0 was announced: Bitcoin-Qt was renamed Bitcoin Core "to reduce confusion between Bitcoin-the-network and Bitcoin-the-software." The v0.9.0 tag had been signed the day before, 18 March 2014 at 17:00:23 UTC. The dates are in [when Bitcoin Core got its name](/blog/bitcoin-core-name-v0-9-2014).
+
 ### 24 March: Musk post: buy a Tesla with bitcoin (2021)
 
 This is not an annual holiday. On 24 March 2021 at 07:02:40 UTC, Elon Musk posted "You can now buy a Tesla with Bitcoin." Tesla's first-quarter 10-Q later said it began accepting bitcoin as payment in specified regions. The post, and the 12 May suspension, are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
@@ -258,6 +264,10 @@ This is not an annual holiday. On 10 December 2017, Cboe's XBT futures began tra
 ### 14 December: inscription 0 (2022)
 
 This is not an annual holiday. On 14 December 2022, inscription 0 was mined in block 767,430 at 20:32:00 UTC (block timestamp). Casey Rodarmor says he made it himself. The record, and why 14 December is not the launch date, are in [when Bitcoin Ordinals launched](/blog/ordinals-inscriptions-2023).
+
+### 16 December: Bitcoin-Qt rename merged, PR #3408 (2013)
+
+This is not an annual holiday. On 16 December 2013, pull request #3408, "Rebrand to `Bitcoin Core`," was merged. It changed only messages and documentation, not executable names. The story is in [when Bitcoin Core got its name](/blog/bitcoin-core-name-v0-9-2014).
 
 ### 18 December: HODL / "I AM HODLING" posted (2013)
 

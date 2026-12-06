@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-labelledby="card-title card-desc">
+  <title id="card-title">Card listing what else shipped in 0.9.0: bitcoin-cli split out, autotools build, 40-byte OP_RETURN, payment requests (BIP 70), Windows 64-bit installer, lower relay fee, malleability fixes</title>
+  <desc id="card-desc">Card listing what else shipped in 0.9.0: bitcoin-cli split out, autotools build, 40-byte OP_RETURN, payment requests (BIP 70), Windows 64-bit installer, lower relay fee, malleability fixes</desc>
+  <rect width="860" height="420" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">What else shipped in 0.9.0</text>
+  <text x="430" y="56" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">bitcoin-cli split out, autotools build, 40-byte OP_RETURN, payment requests (BIP 70)</text>
+  <text x="430" y="74" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Windows 64-bit installer, lower relay fee, malleability fixes</text>
+
+  <rect x="24" y="96" width="396" height="292" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="222" y="140" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">bitcoin-cli split out</text>
+  <text x="222" y="196" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">autotools build</text>
+  <text x="222" y="252" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">40-byte OP_RETURN</text>
+  <text x="222" y="308" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">payment requests (BIP 70)</text>
+
+  <rect x="440" y="96" width="396" height="292" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="638" y="156" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">Windows 64-bit installer</text>
+  <text x="638" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">lower relay fee</text>
+  <text x="638" y="300" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">malleability fixes</text>
+</svg>
