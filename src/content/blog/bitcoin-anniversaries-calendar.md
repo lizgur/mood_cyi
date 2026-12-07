@@ -74,12 +74,13 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 23–26 April | Satoshi's last known emails | 2011 |
 | 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 22 May | Bitcoin Pizza Day | 2010 |
+| 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
 | 18 July | Mt. Gox opens | 2010 |
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | SegWit activated | 2017 |
 | 5 October | First dollar rate posted (NewLibertyStandard) | 2009 |
 | 29 October | First public bitcoin ATM, Vancouver | 2013 |
-| 14 November | Taproot activated | 2021 |
+| 14 November | [Taproot activates at block 709,632](/blog/taproot-activation-2021) | 2021 |
 | 22 November | BitcoinTalk founded | 2009 |
 | 27 November | Slush Pool proposed | 2010 |
 | 27 November | Bitcoin first hits $1,000 on Mt. Gox | 2013 |
@@ -237,6 +238,10 @@ This is not an annual holiday. On 23 April 2011 Satoshi told Mike Hearn he had "
 
 This is not an annual holiday. On 12 May 2021 at 22:06:14 UTC, Elon Musk posted that "Tesla has suspended vehicle purchases using Bitcoin," citing fossil fuels used in mining. Tesla's 2021 10-K later said it "briefly accepted bitcoin." The dates are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
 
+### 12 June: Taproot signalling threshold reached, block 687,284 by our count (2021)
+
+This is not an annual holiday. On 12 June 2021, block 687,284, mined by F2Pool at 12:04:00 UTC, was the 1,815th of 2,016 blocks in the period to signal version bit 2 (our count). Formally, the LOCKED_IN state began with the next period at block 687,456 on 13 June 2021. The count, and why some reports give 687,285, are in [when Taproot activated](/blog/taproot-activation-2021).
+
 ### 24 August: SegWit activates (2017)
 
 Segregated Witness, a soft-fork upgrade that changed how transaction signatures are stored and paved the way for second-layer tools like the Lightning Network, activated on 24 August 2017 at block 481,824.
@@ -245,9 +250,9 @@ Segregated Witness, a soft-fork upgrade that changed how transaction signatures 
 
 This is not an annual holiday. On 29 October 2013, the first public bitcoin ATM opened at Waves Coffee House in Vancouver. It was a two-way Robocoin machine run by Bitcoiniacs. How it worked, the first customer, and what came next are in [the first bitcoin ATM](/blog/first-bitcoin-atm-2013).
 
-### 14 November: Taproot activates (2021)
+### 14 November: Taproot activates at block 709,632 (2021)
 
-Taproot, the upgrade that added Schnorr signatures and more flexible, more private spending conditions, activated at block 709,632. That block is timestamped 05:15 UTC on 14 November 2021.
+This is not an annual holiday. On 14 November 2021 at 05:15:27 UTC, Taproot activated at Bitcoin block 709,632, mined by F2Pool. BIP 341 had fixed 709,632 as the earliest possible activation height. The lock-in, the first spends, and the dates are in [when Taproot activated](/blog/taproot-activation-2021).
 
 ### 27 November: bitcoin first hits $1,000 on Mt. Gox (2013)
 

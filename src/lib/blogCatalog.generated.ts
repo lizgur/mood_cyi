@@ -192,6 +192,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "taproot-activation-2021",
+    "date": "2026-12-07",
+    "draft": false
+  },
+  {
     "slug": "tesla-bitcoin-purchase-2021",
     "date": "2026-12-05",
     "draft": false
