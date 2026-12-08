@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" role="img" aria-labelledby="bar-title bar-desc">
+  <title id="bar-title">Bar graphic of SegWit signalling by retarget period: 1,440 of 2,016 blocks (71.43%) in 475,776–477,791, then 2,016 of 2,016 (100%) in 477,792–479,807, against a threshold of 1,916, recreated as typography</title>
+  <desc id="bar-desc">Bar graphic of SegWit signalling by retarget period: 1,440 of 2,016 blocks (71.43%) in 475,776–477,791, then 2,016 of 2,016 (100%) in 477,792–479,807, against a threshold of 1,916, recreated as typography</desc>
+  <rect width="860" height="620" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">SegWit signalling by retarget period</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1,440 of 2,016 blocks (71.43%) in 475,776–477,791</text>
+  <text x="430" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">then 2,016 of 2,016 (100%) in 477,792–479,807, against a threshold of 1,916</text>
+
+  <rect x="24" y="96" width="260" height="124" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="154" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#9658F9">475,776–477,791</text>
+  <text x="154" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">1,440 of 2,016</text>
+  <text x="154" y="192" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">71.43%</text>
+
+  <rect x="300" y="96" width="260" height="124" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="430" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#9658F9">477,792–479,807</text>
+  <text x="430" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">2,016 of 2,016</text>
+  <text x="430" y="192" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">100%</text>
+
+  <rect x="576" y="96" width="260" height="124" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="706" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">threshold</text>
+  <text x="706" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">1,916</text>
+  <text x="706" y="192" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">of 2,016</text>
+
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">475,776–477,791</text>
+  <rect x="24" y="264" width="812" height="48" rx="8" fill="#f5f5f5" stroke="#eaeaea"/>
+  <rect x="24" y="264" width="580" height="48" rx="8" fill="#9658F9"/>
+  <line x1="796" y1="256" x2="796" y2="320" stroke="#5C7515" stroke-width="3"/>
+  <text x="314" y="294" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#ffffff">1,440 of 2,016 (71.43%)</text>
+  <text x="796" y="344" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">1,916</text>
+  <text x="24" y="368" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">475,776</text>
+  <text x="836" y="368" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">477,791</text>
+
+  <text x="24" y="408" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">477,792–479,807</text>
+  <rect x="24" y="420" width="812" height="48" rx="8" fill="#f5f5f5" stroke="#eaeaea"/>
+  <rect x="24" y="420" width="812" height="48" rx="8" fill="#9658F9"/>
+  <line x1="796" y1="412" x2="796" y2="476" stroke="#5C7515" stroke-width="3"/>
+  <text x="430" y="450" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#ffffff">2,016 of 2,016 (100%)</text>
+  <text x="796" y="500" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">1,916</text>
+  <text x="24" y="524" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">477,792</text>
+  <text x="836" y="524" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">479,807</text>
+  <text x="430" y="568" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">2,016 blocks per retarget period; threshold 1,916</text>
+  <text x="430" y="592" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

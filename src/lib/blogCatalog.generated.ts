@@ -187,6 +187,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "segwit-activation-2017",
+    "date": "2026-12-08",
+    "draft": false
+  },
+  {
     "slug": "spot-bitcoin-etf-approval-2024",
     "date": "2026-11-28",
     "draft": false

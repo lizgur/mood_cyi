@@ -77,7 +77,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
 | 18 July | Mt. Gox opens | 2010 |
 | 18 August | bitcoin.org registered | 2008 |
-| 24 August | SegWit activated | 2017 |
+| 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
 | 5 October | First dollar rate posted (NewLibertyStandard) | 2009 |
 | 29 October | First public bitcoin ATM, Vancouver | 2013 |
 | 14 November | [Taproot activates at block 709,632](/blog/taproot-activation-2021) | 2021 |
@@ -242,9 +242,9 @@ This is not an annual holiday. On 12 May 2021 at 22:06:14 UTC, Elon Musk posted 
 
 This is not an annual holiday. On 12 June 2021, block 687,284, mined by F2Pool at 12:04:00 UTC, was the 1,815th of 2,016 blocks in the period to signal version bit 2 (our count). Formally, the LOCKED_IN state began with the next period at block 687,456 on 13 June 2021. The count, and why some reports give 687,285, are in [when Taproot activated](/blog/taproot-activation-2021).
 
-### 24 August: SegWit activates (2017)
+### 24 August: SegWit activates at block 481,824 (2017)
 
-Segregated Witness, a soft-fork upgrade that changed how transaction signatures are stored and paved the way for second-layer tools like the Lightning Network, activated on 24 August 2017 at block 481,824.
+This is not an annual holiday. On 24 August 2017 at 01:57:37 UTC, SegWit activated at Bitcoin block 481,824, mined by BTCC. Miners had locked it in from block 479,808 on 9 August 2017. The lock-in, the first spends, and the dates are in [when SegWit activated](/blog/segwit-activation-2017).
 
 ### 29 October: the first public bitcoin ATM (2013)
 
