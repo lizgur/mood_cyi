@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1060" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of SegWit: 21 Dec 2015 BIP 141 assigned; 24 Jun 2016 code merged into Bitcoin Core; 27 Oct 2016 Bitcoin Core 0.13.1; 15 Nov 2016 signalling opens; 23 May 2017 New York Agreement; 21 Jul 2017 BIP 91 threshold reached (block 476,768); 23 Jul 2017 BIP 91 enforced (block 477,120); 1 Aug 2017 BIP 148 date and Bitcoin Cash split; 9 Aug 2017 lock-in period begins (block 479,808); 24 Aug 2017 activation at block 481,824</title>
+  <desc id="tl-desc">Timeline of SegWit: 21 Dec 2015 BIP 141 assigned; 24 Jun 2016 code merged into Bitcoin Core; 27 Oct 2016 Bitcoin Core 0.13.1; 15 Nov 2016 signalling opens; 23 May 2017 New York Agreement; 21 Jul 2017 BIP 91 threshold reached (block 476,768); 23 Jul 2017 BIP 91 enforced (block 477,120); 1 Aug 2017 BIP 148 date and Bitcoin Cash split; 9 Aug 2017 lock-in period begins (block 479,808); 24 Aug 2017 activation at block 481,824</desc>
+  <rect width="860" height="1060" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of SegWit</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">21 Dec 2015 BIP 141 assigned; 24 Jun 2016 code merged into Bitcoin Core</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">27 Oct 2016 Bitcoin Core 0.13.1; 15 Nov 2016 signalling opens</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">23 May 2017 New York Agreement; 21 Jul 2017 BIP 91 threshold reached (block 476,768)</text>
+  <text x="430" y="100" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">23 Jul 2017 BIP 91 enforced (block 477,120); 1 Aug 2017 BIP 148 date and Bitcoin Cash split</text>
+  <text x="430" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">9 Aug 2017 lock-in period begins (block 479,808); 24 Aug 2017 activation at block 481,824</text>
+
+  <line x1="196" y1="136" x2="196" y2="1028" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="166" r="8" fill="#9658F9"/>
+  <text x="24" y="162" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">21 Dec</text>
+  <text x="24" y="180" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2015</text>
+  <text x="220" y="162" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 141 assigned</text>
+  <text x="220" y="180" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">21 December 2015</text>
+
+  <circle cx="196" cy="254" r="8" fill="#5C7515"/>
+  <text x="24" y="250" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Jun</text>
+  <text x="24" y="268" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="220" y="250" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">code merged into Bitcoin Core</text>
+  <text x="220" y="268" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">24 June 2016</text>
+
+  <circle cx="196" cy="342" r="8" fill="#9658F9"/>
+  <text x="24" y="338" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">27 Oct</text>
+  <text x="24" y="356" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="220" y="338" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Bitcoin Core 0.13.1</text>
+  <text x="220" y="356" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">27 October 2016</text>
+
+  <circle cx="196" cy="430" r="8" fill="#9658F9"/>
+  <text x="24" y="426" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">15 Nov</text>
+  <text x="24" y="444" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="220" y="426" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">signalling opens</text>
+  <text x="220" y="444" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">15 November 2016</text>
+
+  <circle cx="196" cy="518" r="8" fill="#9658F9"/>
+  <text x="24" y="514" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">23 May</text>
+  <text x="24" y="532" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="514" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">New York Agreement</text>
+  <text x="220" y="532" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">23 May 2017</text>
+
+  <circle cx="196" cy="606" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="602" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">21 Jul</text>
+  <text x="24" y="620" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="602" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 91 threshold reached (block 476,768)</text>
+  <text x="220" y="620" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">21 July 2017</text>
+
+  <circle cx="196" cy="694" r="8" fill="#9658F9"/>
+  <text x="24" y="690" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">23 Jul</text>
+  <text x="24" y="708" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="690" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 91 enforced (block 477,120)</text>
+  <text x="220" y="708" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">23 July 2017</text>
+
+  <circle cx="196" cy="782" r="8" fill="#9658F9"/>
+  <text x="24" y="778" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">1 Aug</text>
+  <text x="24" y="796" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="778" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 148 date and Bitcoin Cash split</text>
+  <text x="220" y="796" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 August 2017</text>
+
+  <circle cx="196" cy="870" r="8" fill="#9658F9"/>
+  <text x="24" y="866" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">9 Aug</text>
+  <text x="24" y="884" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="866" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">lock-in period begins (block 479,808)</text>
+  <text x="220" y="884" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">9 August 2017</text>
+
+  <circle cx="196" cy="958" r="8" fill="#300B6A"/>
+  <text x="24" y="954" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Aug</text>
+  <text x="24" y="972" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2017</text>
+  <text x="220" y="954" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">activation at block 481,824</text>
+  <text x="220" y="972" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">24 August 2017</text>
+</svg>
