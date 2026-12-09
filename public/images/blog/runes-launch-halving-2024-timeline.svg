@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 940" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the Runes launch: 25 Sep 2023 Casey Rodarmor's 'Runes' blog post; 7 Mar 2024 ord merges 'Enable indexing runes on mainnet'; 11 Mar 2024 ord 0.16.0; 31 Mar 2024 ord 0.17.0 seeds the genesis rune; 11 Apr 2024 ord 0.18.0; 19 Apr 2024 ord 0.18.3; 20 Apr 2024 00:09:27 UTC block 840,000, the fourth halving, Runes active; next halving and end of the UNCOMMON•GOODS mint at block 1,050,000</title>
+  <desc id="tl-desc">Timeline of the Runes launch: 25 Sep 2023 Casey Rodarmor's 'Runes' blog post; 7 Mar 2024 ord merges 'Enable indexing runes on mainnet'; 11 Mar 2024 ord 0.16.0; 31 Mar 2024 ord 0.17.0 seeds the genesis rune; 11 Apr 2024 ord 0.18.0; 19 Apr 2024 ord 0.18.3; 20 Apr 2024 00:09:27 UTC block 840,000, the fourth halving, Runes active; next halving and end of the UNCOMMON•GOODS mint at block 1,050,000</desc>
+  <rect width="860" height="940" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of the Runes launch</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">25 Sep 2023 Casey Rodarmor's 'Runes' blog post; 7 Mar 2024 ord merges 'Enable indexing runes on mainnet'</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">11 Mar 2024 ord 0.16.0; 31 Mar 2024 ord 0.17.0 seeds the genesis rune; 11 Apr 2024 ord 0.18.0</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">19 Apr 2024 ord 0.18.3; 20 Apr 2024 00:09:27 UTC block 840,000, the fourth halving, Runes active</text>
+  <text x="430" y="100" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">next halving and end of the UNCOMMON•GOODS mint at block 1,050,000</text>
+
+  <line x1="196" y1="120" x2="196" y2="908" stroke="#eaeaea" stroke-width="3"/>
+
+  <circle cx="196" cy="150" r="8" fill="#9658F9"/>
+  <text x="24" y="146" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">25 Sep</text>
+  <text x="24" y="164" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2023</text>
+  <text x="220" y="146" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Casey Rodarmor's 'Runes' blog post</text>
+  <text x="220" y="164" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">25 September 2023</text>
+
+  <circle cx="196" cy="238" r="8" fill="#9658F9"/>
+  <text x="24" y="234" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">7 Mar</text>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2024</text>
+  <text x="220" y="234" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">ord merges 'Enable indexing runes on mainnet'</text>
+  <text x="220" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">7 March 2024</text>
+
+  <circle cx="196" cy="326" r="8" fill="#9658F9"/>
+  <text x="24" y="322" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">11 Mar</text>
+  <text x="24" y="340" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2024</text>
+  <text x="220" y="322" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">ord 0.16.0</text>
+  <text x="220" y="340" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">11 March 2024</text>
+
+  <circle cx="196" cy="414" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="410" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">31 Mar</text>
+  <text x="24" y="428" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2024</text>
+  <text x="220" y="410" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">ord 0.17.0 seeds the genesis rune</text>
+  <text x="220" y="428" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">31 March 2024</text>
+
+  <circle cx="196" cy="502" r="8" fill="#9658F9"/>
+  <text x="24" y="498" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">11 Apr</text>
+  <text x="24" y="516" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2024</text>
+  <text x="220" y="498" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">ord 0.18.0</text>
+  <text x="220" y="516" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">11 April 2024</text>
+
+  <circle cx="196" cy="590" r="8" fill="#9658F9"/>
+  <text x="24" y="586" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19 Apr</text>
+  <text x="24" y="604" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2024</text>
+  <text x="220" y="586" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">ord 0.18.3</text>
+  <text x="220" y="604" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">19 April 2024</text>
+
+  <circle cx="196" cy="678" r="8" fill="#300B6A"/>
+  <text x="24" y="674" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20 Apr</text>
+  <text x="24" y="692" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2024</text>
+  <text x="220" y="674" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">block 840,000, the fourth halving, Runes active</text>
+  <text x="220" y="692" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">20 April 2024, 00:09:27 UTC</text>
+
+  <circle cx="196" cy="790" r="8" fill="#5C7515"/>
+  <text x="24" y="778" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">block</text>
+  <text x="24" y="796" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">1,050,000</text>
+  <text x="220" y="778" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">next halving and end of the</text>
+  <text x="220" y="796" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">UNCOMMON•GOODS mint at block 1,050,000</text>
+  <text x="220" y="814" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">fifth halving (future)</text>
+</svg>
