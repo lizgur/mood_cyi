@@ -71,6 +71,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 17 March | Bitcoin Market starts trading | 2010 |
 | 19 March | [Bitcoin-Qt renamed Bitcoin Core with v0.9.0](/blog/bitcoin-core-name-v0-9-2014) | 2014 |
 | 24 March | [Musk post: buy a Tesla with bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
+| 20 April | [Runes launch at block 840,000, the fourth halving](/blog/runes-launch-halving-2024) | 2024 |
 | 23–26 April | Satoshi's last known emails | 2011 |
 | 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 22 May | Bitcoin Pizza Day | 2010 |
@@ -230,6 +231,10 @@ This is not an annual holiday. On 19 March 2014, Bitcoin Core version 0.9.0 was 
 
 This is not an annual holiday. On 24 March 2021 at 07:02:40 UTC, Elon Musk posted "You can now buy a Tesla with Bitcoin." Tesla's first-quarter 10-Q later said it began accepting bitcoin as payment in specified regions. The post, and the 12 May suspension, are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
 
+### 20 April: Runes launch at block 840,000, the fourth halving (2024)
+
+This is not an annual holiday. On 20 April 2024 at 00:09:27 UTC, Bitcoin block 840,000 carried out the fourth halving and Runes went live. ViaBTC mined it. The launch height, the first etchings, and the fee spike are in [when Runes launched](/blog/runes-launch-halving-2024).
+
 ### 23–26 April: Satoshi's last known emails (2011)
 
 This is not an annual holiday. On 23 April 2011 Satoshi told Mike Hearn he had "moved on to other things"; on 26 April he emailed Gavin Andresen the network alert key. His last public Bitcointalk post was earlier, on [12 December 2010](/blog/satoshi-wikileaks-hornets-nest-2010), and a mailing-list 0.3.19 note followed the next day — so the forum post is not the end of all public communication. The emails, and that distinction, are in [Satoshi's last message](/blog/satoshi-last-message-2011).
@@ -287,7 +292,7 @@ Every 210,000 blocks, the reward miners receive for a new block is cut in half. 
 | 1st | 210,000 | [28 November 2012](/blog/first-bitcoin-halving-2012) | 25 BTC |
 | 2nd | 420,000 | 9 July 2016 | 12.5 BTC |
 | 3rd | 630,000 | 11 May 2020 | 6.25 BTC |
-| 4th | 840,000 | 20 April 2024 | 3.125 BTC |
+| 4th | 840,000 | [20 April 2024](/blog/runes-launch-halving-2024) | 3.125 BTC |
 
 The first of those, at block 210,000, cut the subsidy from 50 BTC to 25 BTC. The full story is in [the first Bitcoin halving](/blog/first-bitcoin-halving-2012).
 

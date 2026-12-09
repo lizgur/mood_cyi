@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 720" role="img" aria-labelledby="bar-title bar-desc">
+  <title id="bar-title">Bar graphic of total fees per block from 839,995 to 840,014: about 1 BTC per block before the halving, 37.63 BTC in block 840,000, then 4.49 to 29.82 BTC per block in the following two hours, against a 3.125 BTC subsidy line, recreated as typography</title>
+  <desc id="bar-desc">Bar graphic of total fees per block from 839,995 to 840,014: about 1 BTC per block before the halving, 37.63 BTC in block 840,000, then 4.49 to 29.82 BTC per block in the following two hours, against a 3.125 BTC subsidy line, recreated as typography</desc>
+  <rect width="860" height="720" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Total fees per block, BTC</text>
+  <text x="430" y="48" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">from 839,995 to 840,014: about 1 BTC per block before the halving, 37.63 BTC in block 840,000</text>
+  <text x="430" y="64" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">then 4.49 to 29.82 BTC per block in the following two hours, against a 3.125 BTC subsidy line</text>
+
+  <rect x="24" y="84" width="196" height="108" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="122" y="110" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">before the halving</text>
+  <text x="122" y="142" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">about 1 BTC</text>
+  <text x="122" y="166" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">per block</text>
+
+  <rect x="232" y="84" width="196" height="108" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="330" y="110" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">block 840,000</text>
+  <text x="330" y="142" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">37.63 BTC</text>
+  <text x="330" y="166" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">ViaBTC, 00:09:27 UTC</text>
+
+  <rect x="440" y="84" width="196" height="108" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="538" y="110" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">following two hours</text>
+  <text x="538" y="142" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">4.49–29.82</text>
+  <text x="538" y="166" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">BTC per block</text>
+
+  <rect x="648" y="84" width="188" height="108" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="742" y="110" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">subsidy line</text>
+  <text x="742" y="142" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">3.125 BTC</text>
+  <text x="742" y="166" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">after the fourth halving</text>
+
+  <!-- chart: 280px = 40 BTC, 7 px per BTC; baseline y=560 -->
+  <text x="48" y="284" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">40</text>
+  <text x="48" y="354" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">30</text>
+  <text x="48" y="424" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">20</text>
+  <text x="48" y="494" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">10</text>
+  <text x="48" y="542" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">3.125</text>
+  <text x="48" y="564" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">0</text>
+  <line x1="56" y1="280" x2="836" y2="280" stroke="#f0f0f0"/>
+  <line x1="56" y1="350" x2="836" y2="350" stroke="#f0f0f0"/>
+  <line x1="56" y1="420" x2="836" y2="420" stroke="#f0f0f0"/>
+  <line x1="56" y1="490" x2="836" y2="490" stroke="#f0f0f0"/>
+  <line x1="56" y1="560" x2="836" y2="560" stroke="#eaeaea" stroke-width="2"/>
+
+  <!-- 839,997: 1.18 BTC -->
+  <rect x="64" y="551.74" width="62" height="8.26" rx="4" fill="#9658F9"/>
+  <text x="95" y="546" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">1.18</text>
+  <text x="95" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">997</text>
+
+  <!-- 839,998: 0.86 BTC -->
+  <rect x="142" y="553.98" width="62" height="6.02" rx="4" fill="#9658F9"/>
+  <text x="173" y="548" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">0.86</text>
+  <text x="173" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">998</text>
+
+  <!-- 839,999: 1.04 BTC -->
+  <rect x="220" y="552.72" width="62" height="7.28" rx="4" fill="#9658F9"/>
+  <text x="251" y="547" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">1.04</text>
+  <text x="251" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">999</text>
+
+  <!-- 840,000: 37.63 BTC -->
+  <rect x="298" y="296.59" width="62" height="263.41" rx="4" fill="#300B6A"/>
+  <text x="329" y="288" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">37.63</text>
+  <text x="329" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">000</text>
+
+  <!-- 840,001: 4.49 BTC -->
+  <rect x="376" y="528.57" width="62" height="31.43" rx="4" fill="#9658F9"/>
+  <text x="407" y="522" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">4.49</text>
+  <text x="407" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">001</text>
+
+  <!-- 840,002: 6.99 BTC -->
+  <rect x="454" y="511.07" width="62" height="48.93" rx="4" fill="#9658F9"/>
+  <text x="485" y="505" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">6.99</text>
+  <text x="485" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">002</text>
+
+  <!-- 840,003: 16.07 BTC -->
+  <rect x="532" y="447.51" width="62" height="112.49" rx="4" fill="#9658F9"/>
+  <text x="563" y="441" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">16.07</text>
+  <text x="563" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">003</text>
+
+  <!-- 840,004: 24.01 BTC -->
+  <rect x="610" y="391.93" width="62" height="168.07" rx="4" fill="#9658F9"/>
+  <text x="641" y="385" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">24.01</text>
+  <text x="641" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">004</text>
+
+  <!-- 840,005: 29.82 BTC -->
+  <rect x="688" y="351.26" width="62" height="208.74" rx="4" fill="#9658F9"/>
+  <text x="719" y="345" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">29.82</text>
+  <text x="719" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">005</text>
+
+  <!-- 840,006: 23.16 BTC -->
+  <rect x="766" y="397.88" width="62" height="162.12" rx="4" fill="#9658F9"/>
+  <text x="797" y="391" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">23.16</text>
+  <text x="797" y="578" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">006</text>
+
+  <line x1="56" y1="538.13" x2="836" y2="538.13" stroke="#5C7515" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="836" y="532" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">3.125 BTC subsidy</text>
+
+  <text x="95" y="598" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">839,997</text>
+  <text x="329" y="598" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#300B6A">840,000</text>
+  <text x="797" y="598" text-anchor="end" font-family="Consolas, ui-monospace, monospace" font-size="10" fill="#666666">840,006</text>
+
+  <text x="430" y="632" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">table values 839,997–840,006, fees rounded to two decimals</text>
+  <text x="430" y="652" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">15 blocks 840,000–840,014 together paid 279.27 BTC, each above 3.125 BTC</text>
+  <text x="430" y="676" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

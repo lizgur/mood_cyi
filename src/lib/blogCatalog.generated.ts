@@ -172,6 +172,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "runes-launch-halving-2024",
+    "date": "2026-12-09",
+    "draft": false
+  },
+  {
     "slug": "satoshi-last-message-2011",
     "date": "2026-11-07",
     "draft": false
