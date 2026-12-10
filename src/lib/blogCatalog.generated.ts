@@ -147,6 +147,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "largest-bitcoin-block-taproot-wizard-2023",
+    "date": "2026-12-10",
+    "draft": false
+  },
+  {
     "slug": "laszlo-hanyecz",
     "date": "2026-11-02",
     "draft": false

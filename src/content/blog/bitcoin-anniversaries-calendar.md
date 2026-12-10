@@ -59,6 +59,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 12 January | First Bitcoin transaction, Satoshi to Hal Finney | 2009 |
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
 | 20 January | [ord 0.4.0 opens inscriptions on mainnet](/blog/ordinals-inscriptions-2023) | 2023 |
+| 1 February | [Taproot Wizard block 774,628](/blog/largest-bitcoin-block-taproot-wizard-2023) | 2023 |
 | 7 February | [Mt. Gox pauses bitcoin withdrawals](/blog/mt-gox-collapse-2014) | 2014 |
 | 8 February | [Tesla 10-K discloses $1.50 billion in bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
@@ -190,6 +191,10 @@ This is not an annual holiday. On 14 January 2016, Joseph Poon and Thaddeus Dryj
 ### 20 January: ord 0.4.0 (2023)
 
 This is not an annual holiday. On 20 January 2023, Casey Rodarmor released ord 0.4.0 and wrote: "Inscriptions are finally ready for Bitcoin mainnet." The tag, the CHANGELOG's 2023-01-19 date, and what followed are in [when Bitcoin Ordinals launched](/blog/ordinals-inscriptions-2023).
+
+### 1 February: the Taproot Wizard block (2023)
+
+This is not an annual holiday. On 1 February 2023 at 20:38:33 UTC, Luxor mined Bitcoin block 774,628: 3,955,272 bytes, 63 transactions. It was the largest block we could find until block 832,849 on 2 March 2024. The sizes, the 4,000,000 weight cap, and the one that beat it are in [the largest Bitcoin block](/blog/largest-bitcoin-block-taproot-wizard-2023).
 
 ### 7 February: Mt. Gox pauses bitcoin withdrawals (2014)
 
