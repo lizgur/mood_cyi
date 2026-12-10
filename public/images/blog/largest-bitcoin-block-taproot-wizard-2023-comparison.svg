@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" role="img" aria-labelledby="cmp-title cmp-desc">
+  <title id="cmp-title">Side-by-side card, recreated as typography: block 774,628 (1 Feb 2023, Luxor, 63 transactions, 3,955,272 bytes, weight 3,992,769) and block 832,849 (2 Mar 2024, MARA Pool, 7 transactions, 3,990,357 bytes, weight 3,993,075)</title>
+  <desc id="cmp-desc">Side-by-side card, recreated as typography: block 774,628 (1 Feb 2023, Luxor, 63 transactions, 3,955,272 bytes, weight 3,992,769) and block 832,849 (2 Mar 2024, MARA Pool, 7 transactions, 3,990,357 bytes, weight 3,993,075)</desc>
+  <rect width="860" height="560" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Block 774,628 and block 832,849</text>
+  <text x="430" y="52" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Side-by-side card, recreated as typography: block 774,628 (1 Feb 2023, Luxor,</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">63 transactions, 3,955,272 bytes, weight 3,992,769) and block 832,849</text>
+  <text x="430" y="84" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">(2 Mar 2024, MARA Pool, 7 transactions, 3,990,357 bytes, weight 3,993,075)</text>
+
+  <rect x="24" y="108" width="396" height="428" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="222" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#9658F9">Block 774,628</text>
+  <text x="222" y="176" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Date</text>
+  <text x="222" y="198" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">1 Feb 2023</text>
+  <text x="222" y="236" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pool</text>
+  <text x="222" y="258" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">Luxor</text>
+  <text x="222" y="296" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Transactions</text>
+  <text x="222" y="318" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">63</text>
+  <text x="222" y="356" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Size</text>
+  <text x="222" y="378" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">3,955,272 bytes</text>
+  <text x="222" y="416" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Weight</text>
+  <text x="222" y="438" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">3,992,769</text>
+  <text x="222" y="506" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+
+  <rect x="440" y="108" width="396" height="428" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="638" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Block 832,849</text>
+  <text x="638" y="176" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Date</text>
+  <text x="638" y="198" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2 Mar 2024</text>
+  <text x="638" y="236" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pool</text>
+  <text x="638" y="258" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">MARA Pool</text>
+  <text x="638" y="296" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Transactions</text>
+  <text x="638" y="318" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">7</text>
+  <text x="638" y="356" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Size</text>
+  <text x="638" y="378" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">3,990,357 bytes</text>
+  <text x="638" y="416" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Weight</text>
+  <text x="638" y="438" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">3,993,075</text>
+  <text x="638" y="506" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
