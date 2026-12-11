@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 880" role="img" aria-labelledby="cb-title cb-desc">
+  <title id="cb-title">Byte map of block 500,000's 75-byte coinbase scriptSig: height 500,000, a 4-byte value, the text '/BTC.COM/', a merged-mining marker and a 32-byte hash, then extra nonce bytes</title>
+  <desc id="cb-desc">Byte map of block 500,000's 75-byte coinbase scriptSig: height 500,000, a 4-byte value, the text '/BTC.COM/', a merged-mining marker and a 32-byte hash, then extra nonce bytes</desc>
+  <rect width="860" height="880" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">75-byte coinbase scriptSig</text>
+  <text x="430" y="54" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">height 500,000, a 4-byte value, the text '/BTC.COM/',</text>
+  <text x="430" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">a merged-mining marker and a 32-byte hash, then extra nonce bytes</text>
+
+  <!-- Card 1: bytes 0–3. Content x=48–200 and x=240–816; baselines y=128, 150, 172 inside y=100–196 -->
+  <rect x="24" y="92" width="812" height="104" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="48" y="128" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">Bytes 0–3</text>
+  <text x="48" y="150" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">push of 3 bytes</text>
+  <text x="240" y="128" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">03 20a107</text>
+  <text x="240" y="154" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">height 500,000</text>
+  <text x="240" y="176" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BIP 34: first item in every coinbase</text>
+
+  <!-- Card 2: bytes 4–8. y=212–316 -->
+  <rect x="24" y="212" width="812" height="104" rx="8" fill="#ffffff" stroke="#eaeaea" stroke-width="2"/>
+  <text x="48" y="248" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Bytes 4–8</text>
+  <text x="48" y="270" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">push of 4 bytes</text>
+  <text x="240" y="248" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">04 6f0a385a</text>
+  <text x="240" y="274" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">a 4-byte value</text>
+  <text x="240" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1513622127 = 18:35:27 UTC</text>
+
+  <!-- Card 3: byte 9. y=332–436 -->
+  <rect x="24" y="332" width="812" height="104" rx="8" fill="#ffffff" stroke="#eaeaea" stroke-width="2"/>
+  <text x="48" y="368" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Byte 9</text>
+  <text x="48" y="390" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 byte</text>
+  <text x="240" y="368" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">63</text>
+  <text x="240" y="394" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">ASCII "c"</text>
+  <text x="240" y="416" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">One byte (ASCII "c")</text>
+
+  <!-- Card 4: bytes 10–18. y=452–556 -->
+  <rect x="24" y="452" width="812" height="104" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="48" y="488" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Bytes 10–18</text>
+  <text x="48" y="510" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">9 bytes</text>
+  <text x="240" y="488" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">2f4254432e434f4d2f</text>
+  <text x="240" y="514" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">/BTC.COM/</text>
+  <text x="240" y="536" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">the pool tag · only readable text</text>
+
+  <!-- Card 5: bytes 19–62. y=572–676 -->
+  <rect x="24" y="572" width="812" height="104" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="48" y="608" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">Bytes 19–62</text>
+  <text x="48" y="630" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">44 bytes</text>
+  <text x="240" y="608" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">fabe6d6d + 32 bytes + 01000000</text>
+  <text x="240" y="634" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">merged-mining marker</text>
+  <text x="240" y="656" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">and a 32-byte hash (bdd0ee86…e0974a)</text>
+
+  <!-- Card 6: bytes 63–74. y=692–796 -->
+  <rect x="24" y="692" width="812" height="104" rx="8" fill="#ffffff" stroke="#eaeaea" stroke-width="2"/>
+  <text x="48" y="728" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Bytes 63–74</text>
+  <text x="48" y="750" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">12 bytes</text>
+  <text x="240" y="728" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">01283da9a172020000000000</text>
+  <text x="240" y="754" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">extra nonce bytes</text>
+  <text x="240" y="776" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">most likely extra-nonce space</text>
+
+  <text x="430" y="836" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">75 bytes in all · recreated as typography</text>
+  <text x="430" y="856" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">block 500,000 coinbase of transaction 2157b554…cc1dd6</text>
+</svg>

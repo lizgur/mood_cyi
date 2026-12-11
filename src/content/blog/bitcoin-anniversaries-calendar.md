@@ -95,6 +95,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 16 December | [Bitcoin-Qt rename merged, PR #3408](/blog/bitcoin-core-name-v0-9-2014) | 2013 |
 | 17 December | CME launches bitcoin futures | 2017 |
 | 18 December | HODL / "I AM HODLING" posted | 2013 |
+| 18 December | [Block 500,000 mined](/blog/bitcoin-block-500000-2017) | 2017 |
 | 30 December | First difficulty adjustment | 2009 |
 | About every four years | Halving (no fixed date) | 2012 |
 
@@ -287,6 +288,10 @@ This is not an annual holiday. On 16 December 2013, pull request #3408, "Rebrand
 ### 18 December: HODL / "I AM HODLING" posted (2013)
 
 This is not an annual holiday. On 18 December 2013 at 10:03 UTC, BitcoinTalk user GameKyuubi posted a thread titled "I AM HODLING" while the bitcoin price was crashing. The misspelling of "hold" became slang for holding bitcoin instead of selling it. The origin, the crash that day, and the later "Hold On for Dear Life" backronym are in [what HODL means](/blog/hodl-meaning-origin-2013).
+
+### 18 December: Bitcoin block 500,000 (2017)
+
+This is not an annual holiday. On 18 December 2017 at 18:35:25 UTC, BTC.com (now CloverPool) mined Bitcoin block 500,000: 2,701 transactions and a 12.5 BTC subsidy. The coinbase, the subsidy schedule, and the CME date coincidence are in [Bitcoin block 500,000](/blog/bitcoin-block-500000-2017).
 
 ### The halvings (moving dates)
 
