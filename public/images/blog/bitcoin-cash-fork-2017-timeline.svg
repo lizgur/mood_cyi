@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 800" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of 1 August 2017 in UTC: 12:20 activation time, 12:37:28 median time past reached by block 478,558, 13:16:14 block 478,558, 13:23:00 BTC-chain block 478,559, 18:12:41 BCH-chain block 478,559</title>
+  <desc id="tl-desc">Timeline of 1 August 2017 in UTC: 12:20 activation time, 12:37:28 median time past reached by block 478,558, 13:16:14 block 478,558, 13:23:00 BTC-chain block 478,559, 18:12:41 BCH-chain block 478,559</desc>
+  <rect width="860" height="800" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Timeline of 1 August 2017 in UTC</text>
+  <text x="430" y="54" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">12:20 activation time, 12:37:28 median time past reached by block 478,558,</text>
+  <text x="430" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">13:16:14 block 478,558, 13:23:00 BTC-chain block 478,559,</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">18:12:41 BCH-chain block 478,559</text>
+
+  <!-- Spine x=196 (194.5–197.5). Left labels x=24, end before x=180. Right labels from x=228. -->
+  <line x1="196" y1="112" x2="196" y2="724" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- 12:20 activation time. Circle 188–204 at y=156. -->
+  <circle cx="196" cy="156" r="8" fill="#9658F9"/>
+  <text x="24" y="152" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12:20</text>
+  <text x="24" y="170" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">UTC</text>
+  <text x="228" y="160" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">activation time</text>
+
+  <!-- 12:37:28 MTP. Circle at y=268. -->
+  <circle cx="196" cy="268" r="8" fill="#9658F9"/>
+  <text x="24" y="264" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12:37:28</text>
+  <text x="24" y="282" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">UTC</text>
+  <text x="228" y="264" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">median time past reached</text>
+  <text x="228" y="282" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">by block 478,558</text>
+
+  <!-- 13:16:14 block 478,558. Circle at y=380. -->
+  <circle cx="196" cy="380" r="8" fill="#5C7515"/>
+  <text x="24" y="376" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">13:16:14</text>
+  <text x="24" y="394" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">UTC</text>
+  <text x="228" y="384" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">block 478,558</text>
+
+  <!-- 13:23:00 BTC-chain block 478,559. Circle at y=492. -->
+  <circle cx="196" cy="492" r="8" fill="#9658F9"/>
+  <text x="24" y="488" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">13:23:00</text>
+  <text x="24" y="506" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">UTC</text>
+  <text x="228" y="496" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BTC-chain block 478,559</text>
+
+  <!-- 18:12:41 BCH-chain block 478,559. Box x=228–836, y=556–668; circle at y=612. -->
+  <circle cx="196" cy="612" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="228" y="556" width="608" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="608" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">18:12:41</text>
+  <text x="24" y="626" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">UTC</text>
+  <text x="532" y="600" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">BCH-chain block 478,559</text>
+  <text x="532" y="624" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">18:12:41 UTC</text>
+
+  <text x="430" y="756" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 August 2017</text>
+  <text x="430" y="776" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

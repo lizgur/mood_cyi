@@ -78,6 +78,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 22 May | Bitcoin Pizza Day | 2010 |
 | 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
 | 18 July | Mt. Gox opens | 2010 |
+| 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
 | 5 October | First dollar rate posted (NewLibertyStandard) | 2009 |
@@ -252,6 +253,10 @@ This is not an annual holiday. On 12 May 2021 at 22:06:14 UTC, Elon Musk posted 
 ### 12 June: Taproot signalling threshold reached, block 687,284 by our count (2021)
 
 This is not an annual holiday. On 12 June 2021, block 687,284, mined by F2Pool at 12:04:00 UTC, was the 1,815th of 2,016 blocks in the period to signal version bit 2 (our count). Formally, the LOCKED_IN state began with the next period at block 687,456 on 13 June 2021. The count, and why some reports give 687,285, are in [when Taproot activated](/blog/taproot-activation-2021).
+
+### 1 August: Bitcoin Cash fork (2017)
+
+This is not an annual holiday. On 1 August 2017, Bitcoin Cash split from Bitcoin. The last shared block is 478,558, timestamped 13:16:14 UTC. The first Bitcoin Cash block, a different 478,559, has the timestamp 18:12:41 UTC. The split point, the five-hour gap, and the coinbase are in [the Bitcoin Cash fork](/blog/bitcoin-cash-fork-2017).
 
 ### 24 August: SegWit activates at block 481,824 (2017)
 
