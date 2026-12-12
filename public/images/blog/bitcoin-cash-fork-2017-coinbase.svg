@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 760" role="img" aria-labelledby="cb-title cb-desc">
+  <title id="cb-title">Byte map of BCH block 478,559's 64-byte coinbase scriptSig: height 478,559, then the text '/ViaBTC/Welcome to the world, Shuya Yang!/', then 17 binary bytes</title>
+  <desc id="cb-desc">Byte map of BCH block 478,559's 64-byte coinbase scriptSig: height 478,559, then the text '/ViaBTC/Welcome to the world, Shuya Yang!/', then 17 binary bytes</desc>
+  <rect width="860" height="760" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">64-byte coinbase scriptSig</text>
+  <text x="430" y="54" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">height 478,559, then the text '/ViaBTC/Welcome to the world, Shuya Yang!/',</text>
+  <text x="430" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">then 17 binary bytes</text>
+
+  <!-- Card 1: bytes 0–3. Box x=24–836, y=96–208. Left labels x=48; hex/labels x=248. -->
+  <rect x="24" y="96" width="812" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="48" y="136" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">Bytes 0–3</text>
+  <text x="48" y="158" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Push of 3 bytes</text>
+  <text x="248" y="136" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">03 5f4d07</text>
+  <text x="248" y="162" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">height 478,559</text>
+  <text x="248" y="186" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">0x074d5f little-endian</text>
+
+  <!-- Card 2: byte 4. y=224–336. -->
+  <rect x="24" y="224" width="812" height="112" rx="8" fill="#ffffff" stroke="#eaeaea" stroke-width="2"/>
+  <text x="48" y="264" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Byte 4</text>
+  <text x="48" y="286" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 byte</text>
+  <text x="248" y="264" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">2a</text>
+  <text x="248" y="290" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Push of the next 42 bytes</text>
+
+  <!-- Card 3: bytes 5–46. y=352–480, taller for the 42-character ASCII. -->
+  <rect x="24" y="352" width="812" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="48" y="392" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Bytes 5–46</text>
+  <text x="48" y="414" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">42 bytes</text>
+  <text x="248" y="392" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">2f5669614254432f…2f</text>
+  <text x="248" y="420" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">/ViaBTC/Welcome to the world, Shuya Yang!/</text>
+  <text x="248" y="446" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">ASCII</text>
+
+  <!-- Card 4: bytes 47–63. y=496–608. -->
+  <rect x="24" y="496" width="812" height="112" rx="8" fill="#ffffff" stroke="#eaeaea" stroke-width="2"/>
+  <text x="48" y="536" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Bytes 47–63</text>
+  <text x="48" y="558" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">17 bytes</text>
+  <text x="248" y="536" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">107101cb0095b9d433e199d8cd30630000</text>
+  <text x="248" y="562" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">17 binary bytes</text>
+
+  <text x="430" y="648" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">64 bytes in all · recreated as typography</text>
+  <text x="430" y="668" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BCH block 478,559 coinbase of transaction 220e50ed…2db8a4</text>
+</svg>
