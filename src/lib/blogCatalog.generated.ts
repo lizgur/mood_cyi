@@ -52,6 +52,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-inflation-bug-cve-2018-17144",
+    "date": "2026-12-13",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-org-domain-2008",
     "date": "2026-11-16",
     "draft": false
