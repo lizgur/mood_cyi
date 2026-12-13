@@ -81,6 +81,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
+| 17 September | [CVE-2018-17144 inflation bug reported](/blog/bitcoin-inflation-bug-cve-2018-17144) | 2018 |
 | 5 October | First dollar rate posted (NewLibertyStandard) | 2009 |
 | 29 October | First public bitcoin ATM, Vancouver | 2013 |
 | 14 November | [Taproot activates at block 709,632](/blog/taproot-activation-2021) | 2021 |
@@ -261,6 +262,10 @@ This is not an annual holiday. On 1 August 2017, Bitcoin Cash split from Bitcoin
 ### 24 August: SegWit activates at block 481,824 (2017)
 
 This is not an annual holiday. On 24 August 2017 at 01:57:37 UTC, SegWit activated at Bitcoin block 481,824, mined by BTCC. Miners had locked it in from block 479,808 on 9 August 2017. The lock-in, the first spends, and the dates are in [when SegWit activated](/blog/segwit-activation-2017).
+
+### 17 September: CVE-2018-17144 inflation bug (2018)
+
+This is not an annual holiday. On 17 September 2018 at 14:57 UTC, a crash bug in Bitcoin Core was reported privately. Matt Corallo identified the inflation risk the same day. Bitcoin Core 0.16.3 shipped the fix the next day. The hour-by-hour account is in [the 2018 Bitcoin inflation bug](/blog/bitcoin-inflation-bug-cve-2018-17144).
 
 ### 29 October: the first public bitcoin ATM (2013)
 
