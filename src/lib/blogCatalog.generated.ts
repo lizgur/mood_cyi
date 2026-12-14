@@ -47,6 +47,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-halving-2016",
+    "date": "2026-12-14",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-history-timeline-2008-2010",
     "date": "2026-10-29",
     "draft": false
