@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 860" role="img" aria-labelledby="tb-title tb-desc">
+  <title id="tb-title">Three-block strip recreated as typography: block 419,999, AntPool, 16:41:53 UTC, 1 transaction, 25 BTC; block 420,000, F2Pool, 16:46:13 UTC, 1,257 transactions, 12.5 BTC + 0.57569681 BTC fees; block 420,001, BTCC, 16:46:27 UTC, 40 transactions, 'Welcome to 12.5 BTC blocks!'</title>
+  <desc id="tb-desc">Three-block strip recreated as typography: block 419,999, AntPool, 16:41:53 UTC, 1 transaction, 25 BTC; block 420,000, F2Pool, 16:46:13 UTC, 1,257 transactions, 12.5 BTC + 0.57569681 BTC fees; block 420,001, BTCC, 16:46:27 UTC, 40 transactions, 'Welcome to 12.5 BTC blocks!'</desc>
+  <rect width="860" height="860" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">419,999 · 420,000 · 420,001</text>
+  <text x="430" y="54" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Three-block strip recreated as typography: block 419,999, AntPool,</text>
+  <text x="430" y="72" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">16:41:53 UTC, 1 transaction, 25 BTC; block 420,000, F2Pool,</text>
+  <text x="430" y="90" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">16:46:13 UTC, 1,257 transactions, 12.5 BTC + 0.57569681 BTC fees;</text>
+  <text x="430" y="108" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 420,001, BTCC, 16:46:27 UTC, 40 transactions, 'Welcome to 12.5 BTC blocks!'</text>
+
+  <!-- Card 1. x=24–284 (260px). Inner text centred at 154. Inner width 220 (x=44–264). -->
+  <rect x="24" y="136" width="260" height="668" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="154" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">Block</text>
+  <text x="154" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">419,999</text>
+  <text x="154" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pool</text>
+  <text x="154" y="294" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">AntPool</text>
+  <text x="154" y="350" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Time</text>
+  <text x="154" y="376" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">16:41:53 UTC</text>
+  <text x="154" y="432" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Transactions</text>
+  <text x="154" y="458" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">1 transaction</text>
+  <text x="154" y="514" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Subsidy</text>
+  <text x="154" y="540" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">25 BTC</text>
+  <text x="154" y="760" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">last 25 BTC block</text>
+
+  <!-- Card 2. x=300–560. Highlight. Inner text centred at 430. Inner x=320–540. -->
+  <rect x="300" y="136" width="260" height="668" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="430" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">Block</text>
+  <text x="430" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">420,000</text>
+  <text x="430" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pool</text>
+  <text x="430" y="294" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">F2Pool</text>
+  <text x="430" y="350" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Time</text>
+  <text x="430" y="376" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">16:46:13 UTC</text>
+  <text x="430" y="432" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Transactions</text>
+  <text x="430" y="458" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">1,257 transactions</text>
+  <text x="430" y="514" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Subsidy</text>
+  <text x="430" y="540" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">12.5 BTC</text>
+  <text x="430" y="572" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">+ 0.57569681 BTC fees</text>
+  <text x="430" y="760" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">first 12.5 BTC block</text>
+
+  <!-- Card 3. x=576–836. Inner text centred at 706. Inner x=596–816. -->
+  <rect x="576" y="136" width="260" height="668" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="706" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">Block</text>
+  <text x="706" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">420,001</text>
+  <text x="706" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pool</text>
+  <text x="706" y="294" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BTCC</text>
+  <text x="706" y="350" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Time</text>
+  <text x="706" y="376" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">16:46:27 UTC</text>
+  <text x="706" y="432" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Transactions</text>
+  <text x="706" y="458" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">40 transactions</text>
+  <text x="706" y="514" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Coinbase text</text>
+  <text x="706" y="540" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Welcome to</text>
+  <text x="706" y="564" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">12.5 BTC blocks!</text>
+  <text x="706" y="760" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">14 seconds later</text>
+
+  <text x="430" y="832" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
