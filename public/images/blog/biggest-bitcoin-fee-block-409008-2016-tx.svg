@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 720" role="img" aria-labelledby="tx-title tx-desc">
+  <title id="tx-title">Transaction diagram recreated as typography: 13 inputs from one address totalling 291.241 BTC on the left, one output of 0.0001 BTC on the right, and 291.2409 BTC labelled 'fee to the miner' falling out of the middle</title>
+  <desc id="tx-desc">Transaction diagram recreated as typography: 13 inputs from one address totalling 291.241 BTC on the left, one output of 0.0001 BTC on the right, and 291.2409 BTC labelled 'fee to the miner' falling out of the middle</desc>
+  <rect width="860" height="720" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">cc455ae8… · block 409,008</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Transaction diagram recreated as typography: 13 inputs from one address</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">totalling 291.241 BTC on the left, one output of 0.0001 BTC on the right,</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">and 291.2409 BTC labelled 'fee to the miner' falling out of the middle</text>
+
+  <!-- Left: 13 inputs. x=24–284 (260px). Centre 154. Inner x=44–264. y=112–392 (280px). -->
+  <rect x="24" y="112" width="260" height="280" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="154" y="156" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">13 inputs</text>
+  <text x="154" y="196" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">from one address</text>
+  <text x="154" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">1QgTYz…</text>
+  <text x="154" y="280" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">totalling</text>
+  <text x="154" y="316" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">291.241 BTC</text>
+  <text x="154" y="356" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">29,124,100,000 sats</text>
+
+  <!-- Labels in the centre column, above the arrow. Baselines y=168, 190, 212 (22px). Last baseline 40px above the arrow at y=252. -->
+  <text x="430" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">1,963 bytes</text>
+  <text x="430" y="190" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">no change output</text>
+  <text x="430" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">26 Apr 2016</text>
+
+  <!-- Arrow left → right. y=252 sits in the 228–280 text gap on both cards. -->
+  <path d="M284 252 H564" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="564,246 576,252 564,258" fill="#300B6A"/>
+
+  <!-- Right: one output. x=576–836 (260px). Centre 706. y=112–392. -->
+  <rect x="576" y="112" width="260" height="280" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="706" y="156" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">1 output</text>
+  <text x="706" y="196" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">still unspent</text>
+  <text x="706" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">sends</text>
+  <text x="706" y="316" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">0.0001 BTC</text>
+  <text x="706" y="356" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">10,000 sats</text>
+
+  <!-- Fee falling out of the middle. Drop from the junction (y=252) to the fee box. -->
+  <path d="M430 252 V400" stroke="#5C7515" stroke-width="2"/>
+  <polygon points="424,400 430,412 436,400" fill="#5C7515"/>
+  <rect x="200" y="428" width="460" height="144" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="430" y="476" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">fee to the miner</text>
+  <text x="430" y="516" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">291.2409 BTC</text>
+  <text x="430" y="548" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">29,124,090,000 sats</text>
+
+  <text x="430" y="688" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
