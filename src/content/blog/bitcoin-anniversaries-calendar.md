@@ -74,6 +74,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 24 March | [Musk post: buy a Tesla with bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 20 April | [Runes launch at block 840,000, the fourth halving](/blog/runes-launch-halving-2024) | 2024 |
 | 23–26 April | Satoshi's last known emails | 2011 |
+| 26 April | [291 BTC fee in block 409,008](/blog/biggest-bitcoin-fee-block-409008-2016) | 2016 |
 | 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 22 May | Bitcoin Pizza Day | 2010 |
 | 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
@@ -246,6 +247,10 @@ This is not an annual holiday. On 20 April 2024 at 00:09:27 UTC, Bitcoin block 8
 ### 23–26 April: Satoshi's last known emails (2011)
 
 This is not an annual holiday. On 23 April 2011 Satoshi told Mike Hearn he had "moved on to other things"; on 26 April he emailed Gavin Andresen the network alert key. His last public Bitcointalk post was earlier, on [12 December 2010](/blog/satoshi-wikileaks-hornets-nest-2010), and a mailing-list 0.3.19 note followed the next day — so the forum post is not the end of all public communication. The emails, and that distinction, are in [Satoshi's last message](/blog/satoshi-last-message-2011).
+
+### 26 April: 291 BTC fee in block 409,008 (2016)
+
+This is not an annual holiday. On 26 April 2016 at 14:15:22 UTC, BitClub mined Bitcoin block 409,008. One transaction in it paid a 291.2409 BTC fee. BitClub later gave 146 BTC to the Bitcoin Foundation. The on-chain facts, the refund offer, and the press discrepancies are in [the 291 BTC fee in block 409,008](/blog/biggest-bitcoin-fee-block-409008-2016).
 
 ### 12 May: vehicle purchases using bitcoin suspended (2021)
 

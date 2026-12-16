@@ -7,6 +7,11 @@ export type BlogCatalogEntry = {
 
 export const blogCatalog: BlogCatalogEntry[] = [
   {
+    "slug": "biggest-bitcoin-fee-block-409008-2016",
+    "date": "2026-12-16",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-1000-dollars-2013",
     "date": "2026-11-23",
     "draft": false

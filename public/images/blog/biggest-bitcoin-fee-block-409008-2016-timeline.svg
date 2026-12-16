@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1000" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline strip: 26 Apr 2016 07:00 UTC first deposit; 13:44 UTC last deposit; 14:15:22 UTC block 409,008; 20:21 UTC BitcoinTalk thread; 12 May 2016 146 BTC to the Bitcoin Foundation; 11 Jul 2016 block reward output spent</title>
+  <desc id="tl-desc">Timeline strip: 26 Apr 2016 07:00 UTC first deposit; 13:44 UTC last deposit; 14:15:22 UTC block 409,008; 20:21 UTC BitcoinTalk thread; 12 May 2016 146 BTC to the Bitcoin Foundation; 11 Jul 2016 block reward output spent</desc>
+  <rect width="860" height="1000" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">26 Apr 2016 · 12 May 2016 · 11 Jul 2016</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Timeline strip: 26 Apr 2016 07:00 UTC first deposit; 13:44 UTC last deposit;</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">14:15:22 UTC block 409,008; 20:21 UTC BitcoinTalk thread;</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">12 May 2016 146 BTC to the Bitcoin Foundation; 11 Jul 2016 block reward output spent</text>
+
+  <!-- Spine x=196. Left labels x=24, end before x=170. Right from x=228. -->
+  <line x1="196" y1="120" x2="196" y2="900" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- 07:00 UTC first deposit. Circle at y=168. -->
+  <circle cx="196" cy="168" r="8" fill="#9658F9"/>
+  <text x="24" y="156" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">07:00 UTC</text>
+  <text x="24" y="180" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">26 Apr 2016</text>
+  <text x="228" y="172" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">first deposit</text>
+
+  <!-- 13:44 UTC last deposit. Circle at y=288. -->
+  <circle cx="196" cy="288" r="8" fill="#9658F9"/>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">13:44 UTC</text>
+  <text x="24" y="300" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">26 Apr 2016</text>
+  <text x="228" y="292" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">last deposit</text>
+
+  <!-- 14:15:22 UTC block 409,008. Highlight box y=368–488; circle at y=428. -->
+  <circle cx="196" cy="428" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="228" y="368" width="608" height="120" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="416" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14:15:22 UTC</text>
+  <text x="24" y="440" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">26 Apr 2016</text>
+  <text x="532" y="416" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">block 409,008</text>
+  <text x="532" y="444" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">291.2409 BTC fee</text>
+
+  <!-- 20:21 UTC BitcoinTalk thread. Circle at y=568. -->
+  <circle cx="196" cy="568" r="8" fill="#9658F9"/>
+  <text x="24" y="556" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20:21 UTC</text>
+  <text x="24" y="580" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">26 Apr 2016</text>
+  <text x="228" y="572" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BitcoinTalk thread</text>
+
+  <!-- 12 May 2016 146 BTC to the Bitcoin Foundation. Circle at y=688. -->
+  <circle cx="196" cy="688" r="8" fill="#5C7515"/>
+  <text x="24" y="676" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12 May</text>
+  <text x="24" y="700" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="228" y="692" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">146 BTC to the Bitcoin Foundation</text>
+
+  <!-- 11 Jul 2016 block reward output spent. Circle at y=808. -->
+  <circle cx="196" cy="808" r="8" fill="#9658F9"/>
+  <text x="24" y="796" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">11 Jul</text>
+  <text x="24" y="820" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2016</text>
+  <text x="228" y="812" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">block reward output spent</text>
+
+  <text x="430" y="952" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
