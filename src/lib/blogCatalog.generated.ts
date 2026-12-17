@@ -207,6 +207,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "proof-of-keys-day-2019",
+    "date": "2026-12-17",
+    "draft": false
+  },
+  {
     "slug": "runes-launch-halving-2024",
     "date": "2026-12-09",
     "draft": false

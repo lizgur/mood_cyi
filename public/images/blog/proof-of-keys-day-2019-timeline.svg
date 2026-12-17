@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1520" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline strip: 3 Jan 2009 Genesis block; 28 Feb 2014 Mt. Gox rehabilitation filing; 8 Dec 2018 sotashi's 'Proof of Trust' post; 9 Dec 2018 Mayer's tweet; 2 Jan 2019 Mayer's HitBTC post; 3 Jan 2019 first Proof of Keys; 14 Jan 2019 QuadrigaCX announces its founder's death; 31 Jan 2019 QuadrigaCX seeks creditor protection; 3 Jan 2020 second Proof of Keys</title>
+  <desc id="tl-desc">Timeline strip: 3 Jan 2009 Genesis block; 28 Feb 2014 Mt. Gox rehabilitation filing; 8 Dec 2018 sotashi's 'Proof of Trust' post; 9 Dec 2018 Mayer's tweet; 2 Jan 2019 Mayer's HitBTC post; 3 Jan 2019 first Proof of Keys; 14 Jan 2019 QuadrigaCX announces its founder's death; 31 Jan 2019 QuadrigaCX seeks creditor protection; 3 Jan 2020 second Proof of Keys</desc>
+  <rect width="860" height="1520" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">3 Jan 2009 · 3 Jan 2019 · 3 Jan 2020</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Timeline strip: 3 Jan 2009 Genesis block; 28 Feb 2014 Mt. Gox rehabilitation filing;</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">8 Dec 2018 sotashi's 'Proof of Trust' post; 9 Dec 2018 Mayer's tweet;</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">2 Jan 2019 Mayer's HitBTC post; 3 Jan 2019 first Proof of Keys;</text>
+  <text x="430" y="104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">14 Jan 2019 QuadrigaCX announces its founder's death;</text>
+  <text x="430" y="122" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">31 Jan 2019 QuadrigaCX seeks creditor protection; 3 Jan 2020 second Proof of Keys</text>
+
+  <!-- Spine x=196. Left labels x=24, end before x=170. Right from x=228. -->
+  <line x1="196" y1="160" x2="196" y2="1420" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- 3 Jan 2009 Genesis block. Circle at y=200. -->
+  <circle cx="196" cy="200" r="8" fill="#9658F9"/>
+  <text x="24" y="188" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">18:15:05 UTC</text>
+  <text x="24" y="212" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">3 Jan 2009</text>
+  <text x="228" y="204" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Genesis block</text>
+
+  <!-- 28 Feb 2014 Mt. Gox rehabilitation filing. Circle at y=340. -->
+  <circle cx="196" cy="340" r="8" fill="#9658F9"/>
+  <text x="24" y="328" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">28 Feb</text>
+  <text x="24" y="352" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2014</text>
+  <text x="228" y="336" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Mt. Gox rehabilitation</text>
+  <text x="228" y="356" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">filing</text>
+
+  <!-- 8 Dec 2018 sotashi's 'Proof of Trust' post. Circle at y=480. -->
+  <circle cx="196" cy="480" r="8" fill="#9658F9"/>
+  <text x="24" y="468" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19:37 UTC</text>
+  <text x="24" y="492" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">8 Dec 2018</text>
+  <text x="228" y="484" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">sotashi's 'Proof of Trust' post</text>
+
+  <!-- 9 Dec 2018 Mayer's tweet. Circle at y=620. -->
+  <circle cx="196" cy="620" r="8" fill="#9658F9"/>
+  <text x="24" y="608" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20:53:47 UTC</text>
+  <text x="24" y="632" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">9 Dec 2018</text>
+  <text x="228" y="624" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Mayer's tweet</text>
+
+  <!-- 2 Jan 2019 Mayer's HitBTC post. Circle at y=760. -->
+  <circle cx="196" cy="760" r="8" fill="#9658F9"/>
+  <text x="24" y="748" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">02:20 UTC</text>
+  <text x="24" y="772" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2 Jan 2019</text>
+  <text x="228" y="764" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Mayer's HitBTC post</text>
+
+  <!-- 3 Jan 2019 first Proof of Keys. Highlight box y=840–960; circle at y=900. -->
+  <circle cx="196" cy="900" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="228" y="840" width="608" height="120" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="888" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">3 Jan</text>
+  <text x="24" y="912" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2019</text>
+  <text x="532" y="888" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">first Proof of Keys</text>
+  <text x="532" y="916" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Bitcoin's 10th birthday</text>
+
+  <!-- 14 Jan 2019 QuadrigaCX announces its founder's death. Circle at y=1040. -->
+  <circle cx="196" cy="1040" r="8" fill="#9658F9"/>
+  <text x="24" y="1028" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14 Jan</text>
+  <text x="24" y="1052" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2019</text>
+  <text x="228" y="1036" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">QuadrigaCX announces</text>
+  <text x="228" y="1056" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">its founder's death</text>
+
+  <!-- 31 Jan 2019 QuadrigaCX seeks creditor protection. Circle at y=1180. -->
+  <circle cx="196" cy="1180" r="8" fill="#9658F9"/>
+  <text x="24" y="1168" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">31 Jan</text>
+  <text x="24" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2019</text>
+  <text x="228" y="1176" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">QuadrigaCX seeks</text>
+  <text x="228" y="1196" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">creditor protection</text>
+
+  <!-- 3 Jan 2020 second Proof of Keys. Circle at y=1320. -->
+  <circle cx="196" cy="1320" r="8" fill="#5C7515"/>
+  <text x="24" y="1308" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">3 Jan</text>
+  <text x="24" y="1332" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2020</text>
+  <text x="228" y="1324" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">second Proof of Keys</text>
+
+  <text x="430" y="1480" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
