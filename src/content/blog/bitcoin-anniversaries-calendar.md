@@ -116,7 +116,7 @@ Read the story of the release in [the Bitcoin Whitepaper anniversary](/blog/bitc
 
 On 3 January 2009, Satoshi mined block 0, the genesis block, and started the network. Inside it is a line of text: "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks," a real front-page headline from that day. It timestamps the block and is often read as a comment on the 2008 banking crisis. We unpack it in [what the Genesis Block message means](/blog/genesis-block-message-chancellor-on-brink).
 
-The same date doubles as **Proof of Keys** day. Its organisers describe it as an annual celebration of the genesis block in which holders withdraw their bitcoin from exchanges and other custodians to wallets they control, in the spirit of "not your keys, not your bitcoin."
+The same date doubles as **[Proof of Keys](/blog/proof-of-keys-day-2019)** day. Its organisers describe it as an annual celebration of the genesis block in which holders withdraw their bitcoin from exchanges and other custodians to wallets they control, in the spirit of "not your keys, not your bitcoin."
 
 *Wear it:* the [MOOD Genesis T-shirt](/products/genesis-t-shirt) carries that exact headline on the chest.
 

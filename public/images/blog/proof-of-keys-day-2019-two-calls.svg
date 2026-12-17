@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" role="img" aria-labelledby="calls-title calls-desc">
+  <title id="calls-title">Two calls to action set side by side as typography: left, sotashi on r/Bitcoin, 8 Dec 2018, '03/Jan/2019 Proof of Trust Event', asking holders to withdraw by 16:00 UTC on 3 Jan 2019; right, Trace Mayer on X, 9 Dec 2018, 'Let's start a new #Bitcoin cultural tradition. An annual Proof of Keys Celebration on Jan 3rd…'</title>
+  <desc id="calls-desc">Two calls to action set side by side as typography: left, sotashi on r/Bitcoin, 8 Dec 2018, '03/Jan/2019 Proof of Trust Event', asking holders to withdraw by 16:00 UTC on 3 Jan 2019; right, Trace Mayer on X, 9 Dec 2018, 'Let's start a new #Bitcoin cultural tradition. An annual Proof of Keys Celebration on Jan 3rd…'</desc>
+  <rect width="860" height="560" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">8 Dec 2018 · 9 Dec 2018</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Two calls to action set side by side as typography: left, sotashi on r/Bitcoin,</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">8 Dec 2018, '03/Jan/2019 Proof of Trust Event', asking holders to withdraw by</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">16:00 UTC on 3 Jan 2019; right, Trace Mayer on X, 9 Dec 2018,</text>
+  <text x="430" y="104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">'Let's start a new #Bitcoin cultural tradition. An annual Proof of Keys Celebration on Jan 3rd…'</text>
+
+  <!-- Left: sotashi. x=24–404 (380px). Centre 214. Inner x=44–384. y=128–488 (360px). -->
+  <rect x="24" y="128" width="380" height="360" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="214" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#9658F9">sotashi</text>
+  <text x="214" y="188" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">r/Bitcoin</text>
+  <text x="214" y="224" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">8 Dec 2018</text>
+  <text x="214" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">03/Jan/2019</text>
+  <text x="214" y="296" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">Proof of Trust Event</text>
+  <text x="214" y="344" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">withdraw by</text>
+  <text x="214" y="376" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">16:00 UTC</text>
+  <text x="214" y="408" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">3 Jan 2019</text>
+  <text x="214" y="456" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">10 years on</text>
+
+  <!-- Right: Mayer. x=456–836 (380px). Centre 646. y=128–488. -->
+  <rect x="456" y="128" width="380" height="360" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="646" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#5C7515">Trace Mayer</text>
+  <text x="646" y="188" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">on X</text>
+  <text x="646" y="224" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">9 Dec 2018</text>
+  <text x="646" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Let's start a new</text>
+  <text x="646" y="292" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">#Bitcoin cultural tradition.</text>
+  <text x="646" y="332" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">An annual Proof of Keys</text>
+  <text x="646" y="356" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Celebration on Jan 3rd…</text>
+  <text x="646" y="408" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">20:53:47 UTC</text>
+  <text x="646" y="456" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Proof of Keys</text>
+
+  <text x="430" y="532" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
