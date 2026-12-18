@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1180" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline strip of the 2019 Lightning Torch: 19 Jan origin (100k sats); 31 Jan 2.51M sat seizure and recovery; 5 Feb Jack Dorsey (2.86M sats) to Elizabeth Stark (2.87M sats); 7 Feb Blockstream Satellite space hop; 3–5 Mar Wales → Iran → Israel → Prague; 13 Apr final 4.29M sat payment to Bitcoin Venezuela</title>
+  <desc id="tl-desc">Timeline strip of the 2019 Lightning Torch: 19 Jan origin (100k sats); 31 Jan 2.51M sat seizure and recovery; 5 Feb Jack Dorsey (2.86M sats) to Elizabeth Stark (2.87M sats); 7 Feb Blockstream Satellite space hop; 3–5 Mar Wales → Iran → Israel → Prague; 13 Apr final 4.29M sat payment to Bitcoin Venezuela</desc>
+  <rect width="860" height="1180" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">19 Jan 2019 · 13 Apr 2019</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Timeline strip of the 2019 Lightning Torch: 19 Jan origin (100k sats);</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">31 Jan 2.51M sat seizure and recovery; 5 Feb Jack Dorsey (2.86M sats)</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">to Elizabeth Stark (2.87M sats); 7 Feb Blockstream Satellite space hop;</text>
+  <text x="430" y="104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">3–5 Mar Wales → Iran → Israel → Prague; 13 Apr final 4.29M sat payment to Bitcoin Venezuela</text>
+
+  <!-- Spine x=196. Left labels x=24, end before x=170. Right from x=228. -->
+  <line x1="196" y1="148" x2="196" y2="1080" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- 19 Jan origin (100k sats). Circle at y=188. -->
+  <circle cx="196" cy="188" r="8" fill="#9658F9"/>
+  <text x="24" y="176" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19:14:22 UTC</text>
+  <text x="24" y="200" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">19 Jan 2019</text>
+  <text x="228" y="180" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">19 Jan origin (100k sats)</text>
+  <text x="228" y="204" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">@hodlonaut</text>
+
+  <!-- 31 Jan 2.51M sat seizure and recovery. Circle at y=348. -->
+  <circle cx="196" cy="348" r="8" fill="#9658F9"/>
+  <text x="24" y="336" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">20:15:29 UTC</text>
+  <text x="24" y="360" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">31 Jan 2019</text>
+  <text x="228" y="340" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">2.51M sat seizure</text>
+  <text x="228" y="364" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">and recovery</text>
+
+  <!-- 5 Feb Jack Dorsey (2.86M sats) to Elizabeth Stark (2.87M sats). Circle at y=508. -->
+  <circle cx="196" cy="508" r="8" fill="#9658F9"/>
+  <text x="24" y="488" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">21:02:13 UTC</text>
+  <text x="24" y="512" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">5 Feb 2019</text>
+  <text x="24" y="536" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">21:06:48 UTC</text>
+  <text x="228" y="496" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Jack Dorsey (2.86M sats)</text>
+  <text x="228" y="520" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">to Elizabeth Stark</text>
+  <text x="228" y="544" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">(2.87M sats)</text>
+
+  <!-- 7 Feb Blockstream Satellite space hop. Circle at y=668. -->
+  <circle cx="196" cy="668" r="8" fill="#9658F9"/>
+  <text x="24" y="656" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">17:54:23 UTC</text>
+  <text x="24" y="680" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">7 Feb 2019</text>
+  <text x="228" y="660" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Blockstream Satellite</text>
+  <text x="228" y="684" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">space hop</text>
+
+  <!-- 3–5 Mar Wales → Iran → Israel → Prague. Circle at y=828. -->
+  <circle cx="196" cy="828" r="8" fill="#9658F9"/>
+  <text x="24" y="816" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">3–5 Mar</text>
+  <text x="24" y="840" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2019</text>
+  <text x="228" y="820" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Wales → Iran → Israel</text>
+  <text x="228" y="844" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">→ Prague</text>
+
+  <!-- 13 Apr final 4.29M sat payment to Bitcoin Venezuela. Highlight box y=940–1060; circle at y=1000. -->
+  <circle cx="196" cy="1000" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="228" y="940" width="608" height="120" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="980" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14:38:51 UTC</text>
+  <text x="24" y="1004" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">13 Apr 2019</text>
+  <text x="532" y="984" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">final 4.29M sat payment</text>
+  <text x="532" y="1012" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">to Bitcoin Venezuela</text>
+  <text x="532" y="1036" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">4,290,000 satoshis</text>
+
+  <text x="430" y="1144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
