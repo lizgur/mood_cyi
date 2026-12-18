@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" role="img" aria-labelledby="origin-title origin-desc">
+  <title id="origin-title">Two-panel typographic card recreating hodlonaut's origin posts on 19 January 2019: left, 19:14:22 UTC 'Some LN fun.. I send 100k sats with tippin.me... How many sats before it breaks?'; right, 19:37:11 UTC 'The chain is in motion. @fartface2000 has received 100k sats'</title>
+  <desc id="origin-desc">Two-panel typographic card recreating hodlonaut's origin posts on 19 January 2019: left, 19:14:22 UTC 'Some LN fun.. I send 100k sats with tippin.me... How many sats before it breaks?'; right, 19:37:11 UTC 'The chain is in motion. @fartface2000 has received 100k sats'</desc>
+  <rect width="860" height="600" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">19 January 2019</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Two-panel typographic card recreating hodlonaut's origin posts on 19 January 2019:</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">left, 19:14:22 UTC 'Some LN fun.. I send 100k sats with tippin.me...</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">How many sats before it breaks?'; right, 19:37:11 UTC</text>
+  <text x="430" y="104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">'The chain is in motion. @fartface2000 has received 100k sats'</text>
+
+  <!-- Left: origin post. x=24–404 (380px). Centre 214. Inner x=44–384. y=128–548 (420px). -->
+  <rect x="24" y="128" width="380" height="420" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="214" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#9658F9">@hodlonaut</text>
+  <text x="214" y="188" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">19 January 2019</text>
+  <text x="214" y="220" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">19:14:22 UTC</text>
+  <text x="214" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Some LN fun..</text>
+  <text x="214" y="308" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">I send 100k sats</text>
+  <text x="214" y="332" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">with tippin.me</text>
+  <text x="214" y="380" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">How many sats</text>
+  <text x="214" y="404" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">before it breaks?</text>
+  <text x="214" y="468" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">100,000 satoshis</text>
+  <text x="214" y="520" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">origin</text>
+
+  <!-- Right: first hop. x=456–836 (380px). Centre 646. y=128–548. -->
+  <rect x="456" y="128" width="380" height="420" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="646" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#5C7515">@hodlonaut</text>
+  <text x="646" y="188" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">19 January 2019</text>
+  <text x="646" y="220" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">19:37:11 UTC</text>
+  <text x="646" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">The chain is in motion.</text>
+  <text x="646" y="308" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">@fartface2000</text>
+  <text x="646" y="332" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">has received 100k sats</text>
+  <text x="646" y="380" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">first hop completed</text>
+  <text x="646" y="412" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">22 minutes and 49 seconds</text>
+  <text x="646" y="436" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">later</text>
+  <text x="646" y="520" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">100,000 satoshis</text>
+
+  <text x="430" y="580" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

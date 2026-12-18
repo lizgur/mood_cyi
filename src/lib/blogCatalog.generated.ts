@@ -192,6 +192,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "lightning-torch-2019",
+    "date": "2026-12-18",
+    "draft": false
+  },
+  {
     "slug": "mt-gox-collapse-2014",
     "date": "2026-12-02",
     "draft": false

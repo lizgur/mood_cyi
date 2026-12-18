@@ -58,6 +58,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 10 January | Spot bitcoin ETFs approved | 2024 |
 | 12 January | First Bitcoin transaction, Satoshi to Hal Finney | 2009 |
 | 14 January | Lightning Network whitepaper draft 0.5.9.2 | 2016 |
+| 19 January | [Lightning Torch relay](/blog/lightning-torch-2019) | 2019 |
 | 20 January | [ord 0.4.0 opens inscriptions on mainnet](/blog/ordinals-inscriptions-2023) | 2023 |
 | 1 February | [Taproot Wizard block 774,628](/blog/largest-bitcoin-block-taproot-wizard-2023) | 2023 |
 | 7 February | [Mt. Gox pauses bitcoin withdrawals](/blog/mt-gox-collapse-2014) | 2014 |
@@ -191,6 +192,10 @@ This is not an annual holiday. On Wednesday 10 January 2024, the SEC approved 11
 ### 14 January: Lightning Network whitepaper draft 0.5.9.2 (2016)
 
 This is not an annual holiday. On 14 January 2016, Joseph Poon and Thaddeus Dryja dated the Lightning Network paper "DRAFT Version 0.5.9.2," the 59-page version almost everyone cites. The first public draft, 0.5, had been posted on 28 February 2015. The versions, what the paper needed from Bitcoin, and the first mainnet payments are in [when the Lightning Network whitepaper was published](/blog/lightning-network-whitepaper-2016).
+
+### 19 January: Lightning Torch relay (2019)
+
+This is not an annual holiday. On 19 January 2019 at 19:14:22 UTC, the Twitter user hodlonaut started a Lightning Network payment relay with 100,000 satoshis. Over 84 days it crossed 56 countries and ended on 13 April 2019 at 14:38:51 UTC, when 4,290,000 satoshis were sent to Bitcoin Venezuela. The origin, the 4.29 million satoshi cap, and the route are in [the Lightning Torch](/blog/lightning-torch-2019).
 
 ### 20 January: ord 0.4.0 (2023)
 
