@@ -77,6 +77,8 @@ after_faq: |
 
 What began as a casual tweet—"How many sats before it breaks?"—turned into the most visible live demonstration of the [Lightning Network](https://moodcyi.com/blog/lightning-network-whitepaper-2016) since its whitepaper was published in January 2016 and [SegWit activated](https://moodcyi.com/blog/segwit-activation-2017) in August 2017. It also ran directly into one of early Lightning's hard-coded software ceilings: 4,294,967,295 millisatoshis, the unsigned 32-bit integer limit inside `lnd` at the time.[^5]
 
+![Plain typographic illustration of a Bitcoin block](/images/metaimage.png)
+
 ## The Lightning Torch at a glance
 
 | Detail | Verified record |
@@ -127,11 +129,11 @@ In early 2019, the dominant Lightning implementation, Lightning Labs' `lnd` (ver
 maxBtcPaymentMSat = lnwire.MilliSatoshi(math.MaxUint32)
 ```
 
-Because `math.MaxUint32` equals $2^32 - 1 = 4,294,967,295$ millisatoshis—and there are 1,000 millisatoshis in a single satoshi—the maximum single payment `lnd` would send or invoice on Bitcoin mainnet was **4,294,967.295 satoshis** (0.04294967295 BTC, our arithmetic).[^5] Separately, the Lightning Network's peer-protocol specification ([BOLT #2](https://github.com/lightning/bolts/blob/master/02-peer-protocol.md)) capped individual channel funding at strictly less than $2^24$ satoshis (16,777,216 satoshis, or 0.16777215 BTC maximum in `lnd`'s `fundingmanager.go`) as a temporary safety limit while implementations were still experimental, before `option_support_large_channel` ("wumbo channels") lifted that ceiling.[^10][^11]
+Because `math.MaxUint32` equals `2^32` - 1 = 4,294,967,295 millisatoshis—and there are 1,000 millisatoshis in a single satoshi—the maximum single payment `lnd` would send or invoice on Bitcoin mainnet was **4,294,967.295 satoshis** (0.04294967295 BTC, our arithmetic).[^5] Separately, the Lightning Network's peer-protocol specification ([BOLT #2](https://github.com/lightning/bolts/blob/master/02-peer-protocol.md)) capped individual channel funding at strictly less than `2^24` satoshis (16,777,216 satoshis, or 0.16777215 BTC maximum in `lnd`'s `fundingmanager.go`) as a temporary safety limit while implementations were still experimental, before `option_support_large_channel` ("wumbo channels") lifted that ceiling.[^10][^11]
 
 Stepping upward in 10,000-satoshi increments from 100,000 satoshis, **4,290,000 satoshis** (4.29 Msats, or 0.0429 BTC) was the highest clean 10,000-satoshi step below 4,294,967 satoshis (our arithmetic). Hodlonaut repeatedly pointed to that ceiling on Twitter—noting on 25 February, 6 March, 8 March, 19 March, and 7 April 2019 that "LN currently has a transaction limit of 4.29 million sats" and that once the Torch reached it, the entire balance would be donated to Bitcoin Venezuela.[^12][^13]
 
-There is a neat piece of arithmetic hidden in the pass count, too. Starting at 100,000 satoshis and adding *exactly* 10,000 satoshis per hop would require **419 passes** to reach 4,290,000 satoshis (our arithmetic: $(4,290,000 - 100,000) / 10,000 = 419$). Yet *Bitcoin Magazine* reported that the Torch reached 4.29 million satoshis in **292 to 293 passes**.[^2][^8] That gap exists because participants were free to add more than the 10,000-satoshi minimum—a "discretionary amount," as *Bitcoin Magazine* put it on 5 February 2019—accelerating the Torch toward the protocol ceiling.[^9]
+There is a neat piece of arithmetic hidden in the pass count, too. Starting at 100,000 satoshis and adding *exactly* 10,000 satoshis per hop would require **419 passes** to reach 4,290,000 satoshis (our arithmetic: (4,290,000 - 100,000) / 10,000 = 419). Yet *Bitcoin Magazine* reported that the Torch reached 4.29 million satoshis in **292 to 293 passes**.[^2][^8] That gap exists because participants were free to add more than the 10,000-satoshi minimum—a "discretionary amount," as *Bitcoin Magazine* put it on 5 February 2019—accelerating the Torch toward the protocol ceiling.[^9]
 
 ## The two breaks—and why the chain did not die
 
