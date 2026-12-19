@@ -79,6 +79,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 22 May | Bitcoin Pizza Day | 2010 |
 | 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
+| 15 July | [1 MB block size limit commit](/blog/bitcoin-1mb-block-size-limit-2010) | 2010 |
 | 18 July | Mt. Gox opens | 2010 |
 | 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
 | 18 August | bitcoin.org registered | 2008 |
@@ -164,6 +165,10 @@ This is not an annual holiday. On 30 December 2009 at 06:11:04 UTC, block 32,256
 ### 17 March: Bitcoin Market starts trading (2010)
 
 This is not an annual holiday. On 17 March 2010 Bitcoin Market began trading — the first order-book exchange, after NewLibertyStandard's one-desk posted rate. Four months later, on 18 July, Mt. Gox opened. Both dates, and who built them, are in [the first Bitcoin exchanges of 2010](/blog/first-bitcoin-exchange-2010).
+
+### 15 July: 1 MB block size limit commit (2010)
+
+This is not an annual holiday. On 15 July 2010 at 00:18:45 UTC, Satoshi Nakamoto added `MAX_BLOCK_SIZE = 1000000` in commit `a30b56e`, at first only as a miner policy. Consensus enforcement after height 79,400 followed on 7 September 2010, and the height gate was removed on 19 September. The three commits, the 1,000,000-byte constant, and the 2017 switch to 4,000,000 weight units are in [why Bitcoin's block size limit is 1 MB](/blog/bitcoin-1mb-block-size-limit-2010).
 
 ### 18 July: Mt. Gox opens (2010)
 
