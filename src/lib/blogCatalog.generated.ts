@@ -17,6 +17,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-1mb-block-size-limit-2010",
+    "date": "2026-12-19",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-anniversaries-calendar",
     "date": "2026-10-31",
     "draft": false

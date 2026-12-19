@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 820" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Three-step code timeline of Satoshi's 2010 block size commits: a30b56e (15 Jul 2010, miner soft cap at 990,000 bytes), 8c9479c (7 Sep 2010, AcceptBlock consensus check for nHeight > 79400), and 172f006 (19 Sep 2010, unconditional CheckBlock rule)</title>
+  <desc id="tl-desc">Three-step code timeline of Satoshi's 2010 block size commits: a30b56e (15 Jul 2010, miner soft cap at 990,000 bytes), 8c9479c (7 Sep 2010, AcceptBlock consensus check for nHeight > 79400), and 172f006 (19 Sep 2010, unconditional CheckBlock rule)</desc>
+  <rect width="860" height="820" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">15 Jul 2010 · 7 Sep 2010 · 19 Sep 2010 · Block 79,400</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Three-step code timeline of Satoshi's 2010 block size commits:</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">a30b56e (15 Jul 2010, miner soft cap at 990,000 bytes),</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">8c9479c (7 Sep 2010, AcceptBlock consensus check for nHeight &gt; 79400),</text>
+  <text x="430" y="104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">and 172f006 (19 Sep 2010, unconditional CheckBlock rule)</text>
+
+  <!-- Spine x=196. Left labels x=24, end before x=170. Right from x=228. -->
+  <line x1="196" y1="148" x2="196" y2="740" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- a30b56e, 15 Jul 2010, miner soft cap at 990,000 bytes. Highlight box y=160–280; circle at y=220. -->
+  <circle cx="196" cy="220" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="228" y="160" width="608" height="120" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="200" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">00:18:45 UTC</text>
+  <text x="24" y="224" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">15 Jul 2010</text>
+  <text x="532" y="200" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">a30b56e</text>
+  <text x="532" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">MAX_BLOCK_SIZE = 1000000</text>
+  <text x="532" y="256" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">miner soft cap at 990,000 bytes</text>
+
+  <!-- 8c9479c, 7 Sep 2010, AcceptBlock consensus check for nHeight > 79400. Circle at y=430. -->
+  <circle cx="196" cy="430" r="8" fill="#9658F9"/>
+  <text x="24" y="410" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">01:12:53 UTC</text>
+  <text x="24" y="434" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">7 Sep 2010</text>
+  <text x="228" y="414" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">8c9479c</text>
+  <text x="228" y="438" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">AcceptBlock consensus check</text>
+  <text x="228" y="462" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">nHeight &gt; 79400</text>
+
+  <!-- 172f006, 19 Sep 2010, unconditional CheckBlock rule. Circle at y=640. -->
+  <circle cx="196" cy="640" r="8" fill="#9658F9"/>
+  <text x="24" y="620" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">21:20:34 UTC</text>
+  <text x="24" y="644" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">19 Sep 2010</text>
+  <text x="228" y="628" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">172f006</text>
+  <text x="228" y="652" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">unconditional CheckBlock rule</text>
+
+  <text x="430" y="784" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
