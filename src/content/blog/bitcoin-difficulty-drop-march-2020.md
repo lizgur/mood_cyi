@@ -61,22 +61,6 @@ Six years on, the March 2020 adjustment remains one of the clearest real-world d
 
 ![Plain typographic illustration of a Bitcoin block](/images/metaimage.png)
 
-## The March 2020 difficulty drop at a glance
-
-| Detail | Verified record |
-| --- | --- |
-| **Reset block** | Block **622,944** — 26 March 2020, 02:51:46 UTC, ViaBTC, 2,012 txs[^1] |
-| **Block hash** | `000000000000000000093ae093fe07468673202890e89514a435c0028610a759`[^1] |
-| **Compact target (`bits`)** | `0x17143b41`[^1] |
-| **Difficulty after** | 13,912,524,048,945.91 (-15.9513%)[^1][^2] |
-| **Previous retarget (new ATH)** | Block **620,928** — 9 March 2020, 11:05:17 UTC, F2Pool, `0x17110119`, 16,552,923,967,337.23 (+6.88%)[^2] |
-| **Last block of epoch** | Block **622,943** — 26 March 2020, 02:51:22 UTC, Bitcoin.com[^1] |
-| **Elapsed epoch time** | **1,439,165** seconds = 16 days, 15 hours, 46 minutes, and 5 seconds (16.66 days) vs 14-day target of 1,209,600 seconds[^1][^2][^13] |
-| **Average interval** | 11.90 min/block across 2,015 intervals[^1][^2][^15] |
-| **Retarget ratio** | `1,209,600 / 1,439,165 = 0.840487`[^1][^2][^13] |
-| **Rank on 26 March 2020** | Second-largest percentage drop (behind -18.03% on 31 October 2011)[^6][^14] |
-| **Rank today** | Fifth-largest all-time[^14] |
-
 ## The exact on-chain numbers behind block 622,944
 
 Every 2,016 blocks, Bitcoin nodes independently recalculate the proof-of-work target using timestamps recorded in the block headers—a mechanism Satoshi Nakamoto built into [Bitcoin v0.1](https://moodcyi.com/blog/bitcoin-v0-1-release-2009) and that fired for the first time at [block 32,256 in December 2009](https://moodcyi.com/blog/first-bitcoin-difficulty-adjustment-2009).[^13]
