@@ -47,6 +47,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-difficulty-drop-march-2020",
+    "date": "2026-12-20",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-dollar-parity-2011",
     "date": "2026-11-30",
     "draft": false

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 860" role="img" aria-labelledby="rk-title rk-desc">
+  <title id="rk-title">Ranked table card of the six largest negative Bitcoin difficulty adjustments in history from July 2021 (-27.94%) through December 2018 (-15.13%), highlighting March 2020 (-15.95%) at fifth all-time</title>
+  <desc id="rk-desc">Ranked table card of the six largest negative Bitcoin difficulty adjustments in history from July 2021 (-27.94%) through December 2018 (-15.13%), highlighting March 2020 (-15.95%) at fifth all-time. Labeled facts, not a scaled chart.</desc>
+  <rect width="860" height="860" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Largest negative Bitcoin difficulty adjustments</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Ranked table card of the six largest negative Bitcoin difficulty</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">adjustments in history from July 2021 (-27.94%) through December 2018 (-15.13%),</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">highlighting March 2020 (-15.95%) at fifth all-time</text>
+  <text x="430" y="108" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">labeled facts, not a scaled chart</text>
+
+  <!-- Row 1. y=124–220. -->
+  <rect x="24" y="124" width="812" height="96" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="48" y="160" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#9658F9">1</text>
+  <text x="88" y="160" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2021-07-03 · block 689,472 · -27.94%</text>
+  <text x="88" y="188" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">14.36T · China mining ban exodus</text>
+
+  <!-- Row 2. y=232–328. -->
+  <rect x="24" y="232" width="812" height="96" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="48" y="268" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#5C7515">2</text>
+  <text x="88" y="268" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2011-10-31 · block 151,200 · -18.03%</text>
+  <text x="88" y="296" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">1.20M · 2011 bear market GPU shutdowns</text>
+
+  <!-- Row 3. y=340–436. -->
+  <rect x="24" y="340" width="812" height="96" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="48" y="376" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">3</text>
+  <text x="88" y="376" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2020-11-03 · block 655,200 · -16.05%</text>
+  <text x="88" y="404" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">16.79T · End of Sichuan wet season (rig migration north)</text>
+
+  <!-- Row 4. y=448–544. -->
+  <rect x="24" y="448" width="812" height="96" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="48" y="484" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#9658F9">4</text>
+  <text x="88" y="484" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2021-05-30 · block 685,440 · -15.97%</text>
+  <text x="88" y="512" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">21.05T · First China mining ban adjustment</text>
+
+  <!-- Row 5 highlighted. y=556–652. -->
+  <rect x="24" y="556" width="812" height="96" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="48" y="592" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">5</text>
+  <text x="88" y="592" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2020-03-26 · block 622,944 · -15.95%</text>
+  <text x="88" y="620" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">13.91T · COVID-19 Black Thursday price crash</text>
+
+  <!-- Row 6. y=664–760. -->
+  <rect x="24" y="664" width="812" height="96" rx="8" fill="#ffffff" stroke="#5C7515" stroke-width="2"/>
+  <text x="48" y="700" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#5C7515">6</text>
+  <text x="88" y="700" font-family="Consolas, ui-monospace, monospace" font-size="14" fill="#300B6A">2018-12-03 · block 552,384 · -15.13%</text>
+  <text x="88" y="728" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">5.65T · 2018 bear market capitulation</text>
+
+  <text x="430" y="828" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
