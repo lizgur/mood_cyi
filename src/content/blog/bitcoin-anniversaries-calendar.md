@@ -73,6 +73,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 17 March | Bitcoin Market starts trading | 2010 |
 | 19 March | [Bitcoin-Qt renamed Bitcoin Core with v0.9.0](/blog/bitcoin-core-name-v0-9-2014) | 2014 |
 | 24 March | [Musk post: buy a Tesla with bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
+| 26 March | [March 2020 difficulty drop (-15.95%)](/blog/bitcoin-difficulty-drop-march-2020) | 2020 |
 | 20 April | [Runes launch at block 840,000, the fourth halving](/blog/runes-launch-halving-2024) | 2024 |
 | 23–26 April | Satoshi's last known emails | 2011 |
 | 26 April | [291 BTC fee in block 409,008](/blog/biggest-bitcoin-fee-block-409008-2016) | 2016 |
@@ -249,6 +250,10 @@ This is not an annual holiday. On 19 March 2014, Bitcoin Core version 0.9.0 was 
 ### 24 March: Musk post: buy a Tesla with bitcoin (2021)
 
 This is not an annual holiday. On 24 March 2021 at 07:02:40 UTC, Elon Musk posted "You can now buy a Tesla with Bitcoin." Tesla's first-quarter 10-Q later said it began accepting bitcoin as payment in specified regions. The post, and the 12 May suspension, are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
+
+### 26 March: March 2020 difficulty drop (2020)
+
+This is not an annual holiday. On 26 March 2020 at 02:51:46 UTC, ViaBTC mined Bitcoin block 622,944 and difficulty fell 15.95% (exact: -15.9513%), from 16,552,923,967,337.23 to 13,912,524,048,945.91. The epoch from block 620,928 had taken 16.66 days. At the time it was the second-largest percentage drop in Bitcoin history; it now ranks fifth. The on-chain numbers and the later ranking are in [the March 2020 difficulty drop](/blog/bitcoin-difficulty-drop-march-2020).
 
 ### 20 April: Runes launch at block 840,000, the fourth halving (2024)
 

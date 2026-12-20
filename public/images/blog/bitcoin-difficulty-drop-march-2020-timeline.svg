@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 820" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline card showing Bitcoin's March 2020 mining squeeze: 9 March record difficulty 16.55T at block 620,928, 12–13 March Black Thursday, and 26 March -15.95% reset at block 622,944</title>
+  <desc id="tl-desc">Timeline card showing Bitcoin's March 2020 mining squeeze: 9 March record difficulty 16.55T at block 620,928, 12–13 March Black Thursday, and 26 March -15.95% reset at block 622,944</desc>
+  <rect width="860" height="820" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="430" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">9 Mar 2020 · 12–13 Mar 2020 · 26 Mar 2020</text>
+  <text x="430" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Timeline card showing Bitcoin's March 2020 mining squeeze:</text>
+  <text x="430" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">9 March record difficulty 16.55T at block 620,928,</text>
+  <text x="430" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">12–13 March Black Thursday,</text>
+  <text x="430" y="104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">and 26 March -15.95% reset at block 622,944</text>
+
+  <!-- Spine x=196. Left labels x=24, end before x=170. Right from x=228. -->
+  <line x1="196" y1="148" x2="196" y2="740" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- 9 March 2020, block 620,928, new ATH. Highlight box y=148–300; circle at y=224. -->
+  <circle cx="196" cy="224" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="228" y="148" width="608" height="152" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="200" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">11:05:17 UTC</text>
+  <text x="24" y="224" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">9 Mar 2020</text>
+  <text x="532" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Block 620,928</text>
+  <text x="532" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">F2Pool · 0x17110119</text>
+  <text x="532" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">16,552,923,967,337.23</text>
+  <text x="532" y="268" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">+6.88% · new ATH · 16.55T</text>
+
+  <!-- 12–13 March 2020 Black Thursday. Circle at y=430. -->
+  <circle cx="196" cy="430" r="8" fill="#9658F9"/>
+  <text x="24" y="406" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12–13 Mar</text>
+  <text x="24" y="430" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2020</text>
+  <text x="228" y="406" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Black Thursday</text>
+  <text x="228" y="430" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">older 16nm ASICs unplug</text>
+  <text x="228" y="454" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">week 1: 12.10 min/block</text>
+  <text x="228" y="478" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">week 2: 12.55 min/block</text>
+
+  <!-- 26 March 2020, block 622,944 reset. Circle at y=640. -->
+  <circle cx="196" cy="640" r="8" fill="#9658F9"/>
+  <text x="24" y="616" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">02:51:46 UTC</text>
+  <text x="24" y="640" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">26 Mar 2020</text>
+  <text x="228" y="612" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Block 622,944 · ViaBTC</text>
+  <text x="228" y="636" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">0x17143b41 · 13,912,524,048,945.91</text>
+  <text x="228" y="660" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">-15.95% · 13.91T</text>
+  <text x="228" y="684" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">1,439,165 s = 16.66 days</text>
+
+  <text x="430" y="784" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
