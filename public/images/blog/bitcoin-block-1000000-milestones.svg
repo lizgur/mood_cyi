@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" role="img" aria-labelledby="ms-title ms-desc">
+  <title id="ms-title">Bar chart of days per 100,000-block leg from Genesis through block 900,000 plus the projected block 1,000,000 in late April to early May 2027, against the 694.44-day target line</title>
+  <desc id="ms-desc">Bar chart of days per 100,000-block leg from Genesis through block 900,000 plus the projected block 1,000,000 in late April to early May 2027, against the 694.44-day target line. Exact days: 724.74, 632.95, 594.82, 656.41, 662.09, 669.23, 693.17, 680.96, 683.10, and about 690 to 699 projected.</desc>
+  <rect width="1000" height="1060" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="28" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Days per 100,000-block leg</text>
+  <text x="500" y="50" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Genesis through block 900,000, plus projected block 1,000,000</text>
+  <text x="500" y="68" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">late April to early May 2027, against the 694.44-day target</text>
+  <text x="500" y="86" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">(100,000 blocks at 10 minutes per block)</text>
+
+  <!-- Summary cards y=104–192. Gap 16. -->
+  <rect x="24" y="104" width="304" height="88" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="136" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">fastest completed leg</text>
+  <text x="176" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">594.82 days</text>
+  <text x="176" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">200,000 to 300,000</text>
+
+  <rect x="348" y="104" width="304" height="88" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="136" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">protocol target</text>
+  <text x="500" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">694.44 days</text>
+  <text x="500" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">10 minutes per block</text>
+
+  <rect x="672" y="104" width="304" height="88" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="824" y="136" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">block 1,000,000</text>
+  <text x="824" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">late Apr–early May 2027</text>
+  <text x="824" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">est. about 690–699 days</text>
+
+  <!-- Plot: bars x=250, scale 520 px = 750 days. Target 694.44 days at x=731.48. Line drawn after rows. -->
+  <text x="731" y="216" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">694.44</text>
+
+  <!-- Row 1. y=224–292. 0 → 100,000 = 724.74 days, width 502.49. -->
+  <text x="24" y="250" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">0 → 100,000</text>
+  <text x="24" y="270" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">29 Dec 2010</text>
+  <rect x="250" y="246" width="502.49" height="24" rx="4" fill="#300B6A"/>
+  <text x="790" y="264" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">724.74</text>
+
+  <!-- Row 2. y=300–368. 100,000 → 200,000 = 632.95, width 438.85. -->
+  <text x="24" y="326" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">100,000 → 200,000</text>
+  <text x="24" y="346" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">22 Sep 2012</text>
+  <rect x="250" y="322" width="438.85" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="340" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">632.95</text>
+
+  <!-- Row 3. y=376–444. 200,000 → 300,000 = 594.82, width 412.41. -->
+  <text x="24" y="402" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">200,000 → 300,000</text>
+  <text x="24" y="422" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">10 May 2014</text>
+  <rect x="250" y="398" width="412.41" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="416" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">594.82</text>
+
+  <!-- Row 4. y=452–520. 300,000 → 400,000 = 656.41, width 455.11. -->
+  <text x="24" y="478" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">300,000 → 400,000</text>
+  <text x="24" y="498" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">25 Feb 2016</text>
+  <rect x="250" y="474" width="455.11" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="492" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">656.41</text>
+
+  <!-- Row 5. y=528–596. 400,000 → 500,000 = 662.09, width 459.05. -->
+  <text x="24" y="554" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">400,000 → 500,000</text>
+  <text x="24" y="574" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">18 Dec 2017</text>
+  <rect x="250" y="550" width="459.05" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="568" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">662.09</text>
+
+  <!-- Row 6. y=604–672. 500,000 → 600,000 = 669.23, width 464.00. -->
+  <text x="24" y="630" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">500,000 → 600,000</text>
+  <text x="24" y="650" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">19 Oct 2019</text>
+  <rect x="250" y="626" width="464.00" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="644" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">669.23</text>
+
+  <!-- Row 7. y=680–748. 600,000 → 700,000 = 693.17, width 480.60. Closest to target. -->
+  <text x="24" y="706" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">600,000 → 700,000</text>
+  <text x="24" y="726" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">11 Sep 2021</text>
+  <rect x="250" y="702" width="480.60" height="24" rx="4" fill="#5C7515"/>
+  <text x="790" y="720" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">693.17</text>
+
+  <!-- Row 8. y=756–824. 700,000 → 800,000 = 680.96, width 472.13. -->
+  <text x="24" y="782" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">700,000 → 800,000</text>
+  <text x="24" y="802" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">24 Jul 2023</text>
+  <rect x="250" y="778" width="472.13" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="796" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">680.96</text>
+
+  <!-- Row 9. y=832–900. 800,000 → 900,000 = 683.10, width 473.62. -->
+  <text x="24" y="858" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">800,000 → 900,000</text>
+  <text x="24" y="878" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">6 Jun 2025</text>
+  <rect x="250" y="854" width="473.62" height="24" rx="4" fill="#9658F9"/>
+  <text x="790" y="872" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">683.10</text>
+
+  <!-- Row 10 highlighted. y=908–976. 900,000 → 1,000,000 projected ~690–699. -->
+  <rect x="16" y="908" width="968" height="68" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="934" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">900,000 → 1,000,000</text>
+  <text x="24" y="954" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">late Apr–early May 2027</text>
+  <rect x="250" y="930" width="481.48" height="24" rx="4" fill="#ffffff" stroke="#5C7515" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="790" y="948" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">~690–699</text>
+
+  <line x1="731.48" y1="222" x2="731.48" y2="968" stroke="#5C7515" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <text x="250" y="1000" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">0</text>
+  <text x="597" y="1000" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">500 days</text>
+  <text x="770" y="1000" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">750</text>
+  <text x="500" y="1028" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">8 of 9 completed legs faster than 694.44 days · first leg 724.74 was the only slower one</text>
+  <text x="500" y="1048" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

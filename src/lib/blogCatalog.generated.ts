@@ -27,6 +27,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-block-1000000",
+    "date": "2026-12-21",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-block-500000-2017",
     "date": "2026-12-11",
     "draft": false
