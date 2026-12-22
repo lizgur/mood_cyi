@@ -157,6 +157,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "first-bitcoin-faucet-gavin-andresen-2010",
+    "date": "2026-12-22",
+    "draft": false
+  },
+  {
     "slug": "first-bitcoin-futures-cboe-cme-2017",
     "date": "2026-11-25",
     "draft": false
