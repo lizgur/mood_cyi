@@ -79,6 +79,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 26 April | [291 BTC fee in block 409,008](/blog/biggest-bitcoin-fee-block-409008-2016) | 2016 |
 | 12 May | [Vehicle purchases using bitcoin suspended](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 22 May | Bitcoin Pizza Day | 2010 |
+| 11 June | [First Bitcoin faucet launched (5 BTC per visitor)](/blog/first-bitcoin-faucet-gavin-andresen-2010) | 2010 |
 | 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
 | 15 July | [1 MB block size limit commit](/blog/bitcoin-1mb-block-size-limit-2010) | 2010 |
 | 18 July | Mt. Gox opens | 2010 |
@@ -270,6 +271,10 @@ This is not an annual holiday. On 26 April 2016 at 14:15:22 UTC, BitClub mined B
 ### 12 May: vehicle purchases using bitcoin suspended (2021)
 
 This is not an annual holiday. On 12 May 2021 at 22:06:14 UTC, Elon Musk posted that "Tesla has suspended vehicle purchases using Bitcoin," citing fossil fuels used in mining. Tesla's 2021 10-K later said it "briefly accepted bitcoin." The dates are in [when Tesla bought bitcoin](/blog/tesla-bitcoin-purchase-2021).
+
+### 11 June: First Bitcoin faucet launched (5 BTC per visitor) (2010)
+
+This is not an annual holiday. On 11 June 2010 at 17:38:45 UTC, Gavin Andresen launched `freebitcoins.appspot.com`, giving away 5 BTC per visitor. The first payout confirmed twenty minutes later in block 60,441. The primary threads, Satoshi's replies, and the on-chain count are in [the first Bitcoin faucet](/blog/first-bitcoin-faucet-gavin-andresen-2010).
 
 ### 12 June: Taproot signalling threshold reached, block 687,284 by our count (2021)
 
