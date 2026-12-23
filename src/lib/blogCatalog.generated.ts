@@ -222,6 +222,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "mt-gox-flash-crash-2011",
+    "date": "2026-12-23",
+    "draft": false
+  },
+  {
     "slug": "ordinals-inscriptions-2023",
     "date": "2026-12-04",
     "draft": false

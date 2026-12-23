@@ -81,6 +81,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 22 May | Bitcoin Pizza Day | 2010 |
 | 11 June | [First Bitcoin faucet launched (5 BTC per visitor)](/blog/first-bitcoin-faucet-gavin-andresen-2010) | 2010 |
 | 12 June | [Taproot signalling threshold reached, block 687,284 by our count](/blog/taproot-activation-2021) | 2021 |
+| 19 June | [Mt. Gox flash crash and 61,016-account leak](/blog/mt-gox-flash-crash-2011) | 2011 |
 | 15 July | [1 MB block size limit commit](/blog/bitcoin-1mb-block-size-limit-2010) | 2010 |
 | 18 July | Mt. Gox opens | 2010 |
 | 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
@@ -279,6 +280,10 @@ This is not an annual holiday. On 11 June 2010 at 17:38:45 UTC, Gavin Andresen l
 ### 12 June: Taproot signalling threshold reached, block 687,284 by our count (2021)
 
 This is not an annual holiday. On 12 June 2021, block 687,284, mined by F2Pool at 12:04:00 UTC, was the 1,815th of 2,016 blocks in the period to signal version bit 2 (our count). Formally, the LOCKED_IN state began with the next period at block 687,456 on 13 June 2021. The count, and why some reports give 687,285, are in [when Taproot activated](/blog/taproot-activation-2021).
+
+### 19 June: Mt. Gox flash crash and 61,016-account leak (2011)
+
+This is not an annual holiday. On 19 June 2011 at about 18:00 UTC a compromised Mt. Gox admin account was used to withdraw about 2,000 BTC; a 61,016-account leak followed, and on 23 June 2011 MagicalTux moved 424,242.42424242 BTC in block 132,749 as a proof of funds. The primary statements, the leak, and the on-chain proof are in [the Mt. Gox flash crash of June 2011](/blog/mt-gox-flash-crash-2011).
 
 ### 1 August: Bitcoin Cash fork (2017)
 
