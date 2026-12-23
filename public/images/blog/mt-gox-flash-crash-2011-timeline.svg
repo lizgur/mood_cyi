@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 920" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the Mt. Gox June 2011 incident from the 19 June 18:00 UTC sell-off through the database leak, the week-long shutdown, the 23 June proof-of-funds transaction, and the 26 June trading restart</title>
+  <desc id="tl-desc">Typographic timeline of the June 2011 Mt. Gox incident: 19 June 2011 about 18:00 UTC, compromised admin account, about 2,000 BTC withdrawn, trades 218869 to 222470 rolled back; 19 to 20 June, 61,016-account database leak; 23 June 06:50:15 UTC, block 132,749 proof of funds, 424,242.42424242 BTC; 26 June 2011, trading resumes.</desc>
+  <rect width="1000" height="920" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Mt. Gox, 19–26 June 2011</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">compromised admin account, database leak, proof of funds, trading restart</text>
+
+  <!-- Summary cards y=84–196. Gap 16. Inner padding 16. -->
+  <rect x="24" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">19 Jun ~18:00 UTC</text>
+  <text x="176" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">admin account</text>
+  <text x="176" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">~2,000 BTC withdrawn</text>
+
+  <rect x="348" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">23 Jun 06:50:15 UTC</text>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">block 132,749</text>
+  <text x="500" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">424,242.42424242 BTC</text>
+
+  <rect x="672" y="84" width="304" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="824" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">26 Jun 2011</text>
+  <text x="824" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">trading resumes</text>
+  <text x="824" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">after a week offline</text>
+
+  <!-- Spine x=220. Left labels end before x=196. Right copy from x=252. -->
+  <line x1="220" y1="228" x2="220" y2="820" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- Step 1. Circle y=280. -->
+  <circle cx="220" cy="280" r="8" fill="#9658F9"/>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19 Jun 2011</text>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">~18:00 UTC</text>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Sunday</text>
+  <text x="252" y="252" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Compromised admin account</text>
+  <text x="252" y="276" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">~2,000 BTC withdrawn</text>
+  <text x="252" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">trades 218869–222470 rolled back</text>
+
+  <!-- Step 2. Circle y=440. -->
+  <circle cx="220" cy="440" r="8" fill="#9658F9"/>
+  <text x="24" y="412" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19–20 Jun</text>
+  <text x="24" y="436" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2011</text>
+  <text x="24" y="456" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">same weekend</text>
+  <text x="252" y="412" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">61,016-account database leak</text>
+  <text x="252" y="436" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">usernames, emails, hashed passwords</text>
+  <text x="252" y="456" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">unsalted MD5, then salted MD5</text>
+
+  <!-- Step 3 highlighted. Circle y=600. Box x=252–976, y=536–664. -->
+  <circle cx="220" cy="600" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="252" y="536" width="724" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="576" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">23 Jun 2011</text>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">06:50:15 UTC</text>
+  <text x="24" y="616" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 132,749</text>
+  <text x="614" y="572" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Proof of funds · 424,242.42424242 BTC</text>
+  <text x="614" y="600" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">txid 3a1b9e33… in block 132,749</text>
+  <text x="614" y="628" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">announced on IRC, then confirmed on-chain</text>
+
+  <!-- Step 4. Circle y=760. -->
+  <circle cx="220" cy="760" r="8" fill="#5C7515"/>
+  <text x="24" y="736" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">26 Jun 2011</text>
+  <text x="24" y="756" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Sunday</text>
+  <text x="24" y="776" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">week later</text>
+  <text x="252" y="736" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Trading resumes</text>
+  <text x="252" y="756" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">after several missed relaunch times</text>
+  <text x="252" y="776" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">forum users see orders filling again</text>
+
+  <text x="500" y="868" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">rollback of trades 218869–222470, then a week offline</text>
+  <text x="500" y="892" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" role="img" aria-labelledby="pof-title pof-desc">
+  <title id="pof-title">Diagram of Bitcoin transaction 3a1b9e33 in block 132,749: nine inputs totaling 442,000 BTC paying 424,242.42424242 BTC to 1eHhgW6vquBYhwMPhQ668HPjxTtpvZGPC and 17,757.57575758 BTC to a second Mt. Gox address, zero fee</title>
+  <desc id="pof-desc">Typographic flow of tx 3a1b9e33 in block 132,749 on 23 June 2011 at 06:50:15 UTC: 9 inputs totaling 442,000 BTC, two outputs of 424,242.42424242 BTC to 1eHhgW6v… and 17,757.57575758 BTC to 1Hzpk4eX…, 0 BTC fee, 1,698 bytes.</desc>
+  <rect width="1100" height="720" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="550" y="32" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">3a1b9e33… · block 132,749</text>
+  <text x="550" y="54" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">23 June 2011, 06:50:15 UTC · 1,698 bytes · 0 BTC fee</text>
+  <text x="550" y="74" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Mt. Gox proof of funds, announced on IRC beforehand</text>
+
+  <!-- Left: 9 inputs. x=40–360 (320px). Centre 200. y=112–472 (360px). -->
+  <rect x="40" y="112" width="320" height="360" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="200" y="156" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">9 inputs</text>
+  <text x="200" y="192" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">from Mt. Gox wallets</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">totalling</text>
+  <text x="200" y="288" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">442,000 BTC</text>
+  <text x="200" y="328" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">44,200,000,000,000 sats</text>
+  <text x="200" y="372" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">442,000.00000000 BTC</text>
+  <text x="200" y="416" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">1,698 bytes</text>
+
+  <!-- Arrow left → split. Horizontal to x=420, then two branches. -->
+  <path d="M360 292 H420" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="420,286 432,292 420,298" fill="#300B6A"/>
+
+  <!-- Right top: output 1. x=460–1060 (600px). y=112–268. -->
+  <rect x="460" y="112" width="600" height="156" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="760" y="148" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">output 1</text>
+  <text x="760" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">424,242.42424242 BTC</text>
+  <text x="760" y="216" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">1eHhgW6vquBYhwMPhQ668HPjxTtpvZGPC</text>
+  <text x="760" y="244" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">announced amount</text>
+
+  <!-- Right bottom: output 2. x=460–1060. y=316–472. -->
+  <rect x="460" y="316" width="600" height="156" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="760" y="352" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">output 2</text>
+  <text x="760" y="388" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="20" fill="#300B6A">17,757.57575758 BTC</text>
+  <text x="760" y="420" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">1Hzpk4eXTbrAfmH2noWrkrgxo6ewH6qncd</text>
+  <text x="760" y="448" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">second Mt. Gox address</text>
+
+  <!-- Branch connectors from the arrow tip to each output card. -->
+  <path d="M432 292 H446 V190 H460" stroke="#300B6A" stroke-width="2" fill="none"/>
+  <polygon points="460,184 472,190 460,196" fill="#300B6A"/>
+  <path d="M432 292 H446 V394 H460" stroke="#300B6A" stroke-width="2" fill="none"/>
+  <polygon points="460,388 472,394 460,400" fill="#300B6A"/>
+
+  <!-- Fee bar: 0 BTC. -->
+  <rect x="40" y="516" width="1020" height="112" rx="8" fill="#f2f2f2" stroke="#5C7515" stroke-width="2"/>
+  <text x="550" y="556" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">miner fee</text>
+  <text x="550" y="592" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">0 BTC</text>
+  <text x="550" y="616" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">outputs sum to the 442,000 BTC of inputs</text>
+
+  <text x="550" y="676" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">proof of control, not a full audit · recreated as typography</text>
+</svg>
