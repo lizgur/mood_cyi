@@ -92,6 +92,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-p2sh-bip-16-2012",
+    "date": "2026-12-24",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-pizza-day-transaction",
     "date": "2026-10-27",
     "draft": false
