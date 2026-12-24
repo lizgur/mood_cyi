@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="ex-title ex-desc">
+  <title id="ex-title">Diagram of block 170,060 exception transaction 6a26d2ec spending 0.004 BTC from 342ftSRCvFHfCeFFBuz4xwbeqnDw6BGUey with a 37-byte 1-of-1 multisig redeemScript and no signature</title>
+  <desc id="ex-desc">Typographic flow of the pre-activation BIP 16 exception: block 170,052 on 7 March 2012 at 15:51:16 UTC, tx 9c08a4d7…, 0.004 BTC to 342ftSRC…; spent in block 170,060 at 16:33:03 UTC, tx 6a26d2ec…, 37-byte 1-of-1 OP_CHECKMULTISIG redeemScript with no signature; hardcoded BIP16 exception in src/kernel/chainparams.cpp.</desc>
+  <rect width="1200" height="720" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="600" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 16 exception · 7 March 2012</text>
+  <text x="600" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">pre-activation P2SH spend, valid then, invalid under BIP 16</text>
+
+  <!-- Stage 1: funding. x=40–360 (320px). Centre 200. y=100–460. -->
+  <rect x="40" y="100" width="320" height="360" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="200" y="140" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#9658F9">block 170,052</text>
+  <text x="200" y="176" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">7 Mar 2012</text>
+  <text x="200" y="200" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">15:51:16 UTC</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">tx 9c08a4d7…</text>
+  <text x="200" y="292" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="22" fill="#300B6A">0.004 BTC</text>
+  <text x="200" y="332" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">to 342ftSRC…</text>
+  <text x="200" y="368" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">OP_HASH160 OP_EQUAL</text>
+  <text x="200" y="412" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">P2SH output, pre-rules</text>
+
+  <!-- Arrow 1 -->
+  <path d="M360 280 H404" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="404,274 416,280 404,286" fill="#300B6A"/>
+
+  <!-- Stage 2: spend. x=440–760. Centre 600. Highlighted. -->
+  <rect x="440" y="100" width="320" height="360" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="600" y="140" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">block 170,060</text>
+  <text x="600" y="176" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">7 Mar 2012</text>
+  <text x="600" y="200" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">16:33:03 UTC</text>
+  <text x="600" y="248" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">tx 6a26d2ec…</text>
+  <text x="600" y="292" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">37-byte redeemScript</text>
+  <text x="600" y="328" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1-of-1 OP_CHECKMULTISIG</text>
+  <text x="600" y="368" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">no signature</text>
+  <text x="600" y="412" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">valid under old rules</text>
+
+  <!-- Arrow 2 -->
+  <path d="M760 280 H804" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="804,274 816,280 804,286" fill="#300B6A"/>
+
+  <!-- Stage 3: hardcoded exception. x=840–1160. Centre 1000. -->
+  <rect x="840" y="100" width="320" height="360" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="1000" y="140" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">hardcoded</text>
+  <text x="1000" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP16 exception</text>
+  <text x="1000" y="228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">src/kernel/</text>
+  <text x="1000" y="252" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">chainparams.cpp</text>
+  <text x="1000" y="304" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">block 170,060</text>
+  <text x="1000" y="336" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">00000000000002dc…</text>
+  <text x="1000" y="380" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">single mainnet exemption</text>
+  <text x="1000" y="416" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">BIP 16 from genesis</text>
+
+  <!-- Bottom note -->
+  <rect x="40" y="500" width="1120" height="128" rx="8" fill="#f2f2f2" stroke="#5C7515" stroke-width="2"/>
+  <text x="600" y="544" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#5C7515">why the carve-out exists</text>
+  <text x="600" y="576" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">HASH160 matched, OP_EQUAL returned true</text>
+  <text x="600" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">under BIP 16 the redeemScript fails immediately because the stack has no signature</text>
+
+  <text x="600" y="676" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">42 minutes between funding and spend · recreated as typography</text>
+</svg>
