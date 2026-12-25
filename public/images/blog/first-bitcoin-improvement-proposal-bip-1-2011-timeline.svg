@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1280" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of BIP 0001 from Amir Taaki's 19 September 2011 BEP 0001 email and Gavin Andresen's BIP rename through 10 November 2011 activation, BIP 2 in 2016, five new editors in 2024, and BIP 3 deployment on 14 January 2026</title>
+  <desc id="tl-desc">Typographic timeline of the Bitcoin Improvement Proposal process: 19 September 2011, 00:31 UTC, BEP 0001 email and 16:57 UTC Gavin Andresen BIP rename; 25 September 2011 moved to BIPs; 10 November 2011 BIP 1 Active; 14 December 2016 BIP 2 Active; April 2024 five new BIP editors; 14 January 2026 BIP 3 deployed.</desc>
+  <rect width="1000" height="1280" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 0001 timeline, 2011–2026</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">from BEP 0001 to BIP 3 · open standards process</text>
+
+  <!-- Summary cards y=84–196. Gap 16. Inner padding 16. -->
+  <rect x="24" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">19 Sep 2011</text>
+  <text x="176" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BEP 0001</text>
+  <text x="176" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">00:31 UTC · Taaki</text>
+
+  <rect x="348" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">10 Nov 2011</text>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 1 Active</text>
+  <text x="500" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">19:35 UTC</text>
+
+  <rect x="672" y="84" width="304" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="824" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">14 Jan 2026</text>
+  <text x="824" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 3 deployed</text>
+  <text x="824" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">Optech #388</text>
+
+  <!-- Spine x=220. Left labels end before x=196. Right copy from x=252. -->
+  <line x1="220" y1="228" x2="220" y2="1188" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- Step 1. Circle y=280. -->
+  <circle cx="220" cy="280" r="8" fill="#9658F9"/>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19 Sep 2011</text>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">00:31 UTC</text>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">BEP 0001</text>
+  <text x="252" y="252" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BEP 0001 posted to mailing list</text>
+  <text x="252" y="276" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Gavin Andresen coins BIP</text>
+  <text x="252" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">16:57 UTC · Bitcoin Improvement Proposal</text>
+
+  <!-- Step 2. Circle y=440. -->
+  <circle cx="220" cy="440" r="8" fill="#9658F9"/>
+  <text x="24" y="412" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">25 Sep 2011</text>
+  <text x="24" y="436" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">03:27 UTC</text>
+  <text x="24" y="456" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">moved</text>
+  <text x="252" y="412" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Moved from BEPs to BIPs</text>
+  <text x="252" y="436" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Amir Taaki adopts the name</text>
+  <text x="252" y="456" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Bitcoin Improvement Proposals</text>
+
+  <!-- Step 3. Circle y=600. -->
+  <circle cx="220" cy="600" r="8" fill="#9658F9"/>
+  <text x="24" y="572" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">10 Nov 2011</text>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">19:35 UTC</text>
+  <text x="24" y="616" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Active</text>
+  <text x="252" y="572" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 1 marked Active</text>
+  <text x="252" y="596" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP Purpose and Guidelines</text>
+  <text x="252" y="616" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">founding editor: Amir Taaki (genjix)</text>
+
+  <!-- Step 4. Circle y=760. -->
+  <circle cx="220" cy="760" r="8" fill="#300B6A"/>
+  <text x="24" y="732" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14 Dec 2016</text>
+  <text x="24" y="756" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">PR #478</text>
+  <text x="24" y="776" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">BIP 2</text>
+  <text x="252" y="732" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 2 Active</text>
+  <text x="252" y="756" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP process, revised</text>
+  <text x="252" y="776" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Luke Dashjr · supersedes BIP 1</text>
+
+  <!-- Step 5. Circle y=920. -->
+  <circle cx="220" cy="920" r="8" fill="#5C7515"/>
+  <text x="24" y="892" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">Apr 2024</text>
+  <text x="24" y="916" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Optech #299</text>
+  <text x="24" y="936" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">24 Apr</text>
+  <text x="252" y="892" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Five new BIP editors</text>
+  <text x="252" y="916" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Bishop, Atack, Erhardt,</text>
+  <text x="252" y="936" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Osuntokun, and Somsen</text>
+
+  <!-- Step 6 highlighted. Circle y=1088. Box x=252–976, y=1024–1152. -->
+  <circle cx="220" cy="1088" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="252" y="1024" width="724" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="1064" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">14 Jan 2026</text>
+  <text x="24" y="1088" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">deployed</text>
+  <text x="24" y="1108" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Optech #388</text>
+  <text x="614" y="1060" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">BIP 3 deployed</text>
+  <text x="614" y="1088" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Updated BIP Process · Mark Erhardt</text>
+  <text x="614" y="1116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">Draft, Complete, Deployed, Closed</text>
+
+  <text x="500" y="1228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Bitcoin open standards process, 2011 to 2026</text>
+  <text x="500" y="1252" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

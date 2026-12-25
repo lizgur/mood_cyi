@@ -89,6 +89,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
 | 17 September | [CVE-2018-17144 inflation bug reported](/blog/bitcoin-inflation-bug-cve-2018-17144) | 2018 |
+| 19 September | [BIP 1 / BIP process proposed (BEP 0001)](/blog/first-bitcoin-improvement-proposal-bip-1-2011) | 2011 |
 | 5 October | First dollar rate posted (NewLibertyStandard) | 2009 |
 | 29 October | First public bitcoin ATM, Vancouver | 2013 |
 | 14 November | [Taproot activates at block 709,632](/blog/taproot-activation-2021) | 2021 |
@@ -301,6 +302,10 @@ This is not an annual holiday. On 24 August 2017 at 01:57:37 UTC, SegWit activat
 ### 17 September: CVE-2018-17144 inflation bug (2018)
 
 This is not an annual holiday. On 17 September 2018 at 14:57 UTC, a crash bug in Bitcoin Core was reported privately. Matt Corallo identified the inflation risk the same day. Bitcoin Core 0.16.3 shipped the fix the next day. The hour-by-hour account is in [the 2018 Bitcoin inflation bug](/blog/bitcoin-inflation-bug-cve-2018-17144).
+
+### 19 September: BIP 1 / BIP process proposed (BEP 0001) (2011)
+
+This is not an annual holiday. On 19 September 2011 at 00:31 UTC, Amir Taaki posted BEP 0001 to the `bitcoin-development` mailing list. Gavin Andresen suggested the name "BIP" later that day at 16:57 UTC. The mailing-list timestamps, the BEP-to-BIP rename, and the later BIP 2 and BIP 3 rewrites are in [how Bitcoin got its improvement proposal process](/blog/first-bitcoin-improvement-proposal-bip-1-2011).
 
 ### 29 October: the first public bitcoin ATM (2013)
 
