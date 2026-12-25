@@ -177,6 +177,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "first-bitcoin-improvement-proposal-bip-1-2011",
+    "date": "2026-12-25",
+    "draft": false
+  },
+  {
     "slug": "first-bitcoin-mining-pool-slush-2010",
     "date": "2026-11-14",
     "draft": false
