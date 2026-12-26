@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1560" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of the 2013 Cyprus banking crisis and Bitcoin milestones from 16 March 2013 through 6 April 2015</title>
+  <desc id="tl-desc">Typographic timeline: 16 March 2013 Eurogroup 6.75 percent / 9.9 percent levy and block 226,075; 18 March FinCEN FIN-2013-G001; 19 March parliament 36-19-0 rejection; 25 March revised bail-in; 28 March banks reopen with 300 EUR per day cap and block 228,347; 30 July 47.5 percent Bank of Cyprus conversion; 27 November UNIC 1 BTC tuition; 6 April 2015 controls lifted.</desc>
+  <rect width="1000" height="1560" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Cyprus 2013 and Bitcoin's first macro surge</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">16 March 2013 to 6 April 2015 · bail-in, capital controls, first 1 billion market cap</text>
+
+  <!-- Summary cards y=84–196. Gap 16. Inner padding 16. -->
+  <rect x="24" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">16 Mar 2013</text>
+  <text x="176" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">6.75% / 9.9%</text>
+  <text x="176" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Eurogroup levy · block 226,075</text>
+
+  <rect x="348" y="84" width="304" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">28 Mar 2013</text>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">1 billion cap</text>
+  <text x="500" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">block 228,347 · 300 EUR/day</text>
+
+  <rect x="672" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="824" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">6 Apr 2015</text>
+  <text x="824" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Controls lifted</text>
+  <text x="824" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">two years after reopening</text>
+
+  <!-- Spine x=220. Left labels end before x=196. Right copy from x=252. -->
+  <line x1="220" y1="228" x2="220" y2="1468" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- Step 1. Circle y=280. -->
+  <circle cx="220" cy="280" r="8" fill="#9658F9"/>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">16 Mar 2013</text>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Eurogroup</text>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 226,075</text>
+  <text x="252" y="252" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">6.75% / 9.9% levy proposed</text>
+  <text x="252" y="276" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">10 billion EUR rescue package</text>
+  <text x="252" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">block 226,075 at 00:08:17 UTC</text>
+
+  <!-- Step 2. Circle y=430. -->
+  <circle cx="220" cy="430" r="8" fill="#9658F9"/>
+  <text x="24" y="402" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">18 Mar 2013</text>
+  <text x="24" y="426" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">FinCEN</text>
+  <text x="24" y="446" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">guidance</text>
+  <text x="252" y="402" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">FIN-2013-G001 issued</text>
+  <text x="252" y="426" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">virtual-currency user is not an MSB</text>
+  <text x="252" y="446" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">regulatory clarity for US buyers</text>
+
+  <!-- Step 3. Circle y=580. -->
+  <circle cx="220" cy="580" r="8" fill="#9658F9"/>
+  <text x="24" y="552" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19 Mar 2013</text>
+  <text x="24" y="576" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Parliament</text>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">36–19–0</text>
+  <text x="252" y="552" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Levy rejected 36 against, 19 abstentions</text>
+  <text x="252" y="576" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">zero votes in favour</text>
+  <text x="252" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Bitcoin jumps from 47 that day</text>
+
+  <!-- Step 4. Circle y=730. -->
+  <circle cx="220" cy="730" r="8" fill="#300B6A"/>
+  <text x="24" y="702" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">25 Mar 2013</text>
+  <text x="24" y="726" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Eurogroup</text>
+  <text x="24" y="746" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">revised</text>
+  <text x="252" y="702" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Revised bail-in deal</text>
+  <text x="252" y="726" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">insured deposits fully protected</text>
+  <text x="252" y="746" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Laiki wound down; Bank of Cyprus recap</text>
+
+  <!-- Step 5 highlighted. Circle y=900. Box x=252–976, y=836–964. -->
+  <circle cx="220" cy="900" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="252" y="836" width="724" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="876" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">28 Mar 2013</text>
+  <text x="24" y="900" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">05:15 GMT</text>
+  <text x="24" y="920" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 228,347</text>
+  <text x="614" y="872" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Banks reopen · 300 EUR/day cap</text>
+  <text x="614" y="900" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">1 billion market cap · 91.251 × 10,958,700 BTC</text>
+  <text x="614" y="928" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">minutes after block 228,347 at 04:57:22 UTC</text>
+
+  <!-- Step 6. Circle y=1070. -->
+  <circle cx="220" cy="1070" r="8" fill="#5C7515"/>
+  <text x="24" y="1042" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">30 Jul 2013</text>
+  <text x="24" y="1066" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Bank of Cyprus</text>
+  <text x="24" y="1086" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">47.5%</text>
+  <text x="252" y="1042" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Final conversion fixed at 47.5%</text>
+  <text x="252" y="1066" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">uninsured deposits into ordinary shares</text>
+  <text x="252" y="1086" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Central Bank of Cyprus announcement</text>
+
+  <!-- Step 7. Circle y=1220. -->
+  <circle cx="220" cy="1220" r="8" fill="#9658F9"/>
+  <text x="24" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">21–27 Nov 2013</text>
+  <text x="24" y="1216" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">UNIC</text>
+  <text x="24" y="1236" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">1 BTC</text>
+  <text x="252" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">University of Nicosia Bitcoin tuition</text>
+  <text x="252" y="1216" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">first accredited university to accept it</text>
+  <text x="252" y="1236" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 BTC paid on 27 November 2013</text>
+
+  <!-- Step 8. Circle y=1370. -->
+  <circle cx="220" cy="1370" r="8" fill="#300B6A"/>
+  <text x="24" y="1342" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">6 Apr 2015</text>
+  <text x="24" y="1366" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">lifted</text>
+  <text x="24" y="1386" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">two years</text>
+  <text x="252" y="1342" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Capital controls fully lifted</text>
+  <text x="252" y="1366" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">more than two years after reopening</text>
+  <text x="252" y="1386" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Eurozone's first capital-control episode ends</text>
+
+  <text x="500" y="1508" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Cyprus bail-in and Bitcoin's first macro surge, 2013 to 2015</text>
+  <text x="500" y="1532" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

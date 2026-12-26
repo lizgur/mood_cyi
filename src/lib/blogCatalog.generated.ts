@@ -137,6 +137,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "cyprus-banking-crisis-bitcoin-2013",
+    "date": "2026-12-26",
+    "draft": false
+  },
+  {
     "slug": "dorian-nakamoto-newsweek-2014",
     "date": "2026-12-03",
     "draft": false
