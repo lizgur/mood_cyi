@@ -74,6 +74,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 19 March | [Bitcoin-Qt renamed Bitcoin Core with v0.9.0](/blog/bitcoin-core-name-v0-9-2014) | 2014 |
 | 24 March | [Musk post: buy a Tesla with bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 26 March | [March 2020 difficulty drop (-15.95%)](/blog/bitcoin-difficulty-drop-march-2020) | 2020 |
+| 28 March | [Cyprus bail-in and Bitcoin's first 1 billion market cap](/blog/cyprus-banking-crisis-bitcoin-2013) | 2013 |
 | 1 April | [BIP 16 (P2SH) activates at block 173,805](/blog/bitcoin-p2sh-bip-16-2012) | 2012 |
 | 20 April | [Runes launch at block 840,000, the fourth halving](/blog/runes-launch-halving-2024) | 2024 |
 | 23–26 April | Satoshi's last known emails | 2011 |
@@ -258,6 +259,10 @@ This is not an annual holiday. On 24 March 2021 at 07:02:40 UTC, Elon Musk poste
 ### 26 March: March 2020 difficulty drop (2020)
 
 This is not an annual holiday. On 26 March 2020 at 02:51:46 UTC, ViaBTC mined Bitcoin block 622,944 and difficulty fell 15.95% (exact: -15.9513%), from 16,552,923,967,337.23 to 13,912,524,048,945.91. The epoch from block 620,928 had taken 16.66 days. At the time it was the second-largest percentage drop in Bitcoin history; it now ranks fifth. The on-chain numbers and the later ranking are in [the March 2020 difficulty drop](/blog/bitcoin-difficulty-drop-march-2020).
+
+### 28 March: Cyprus bail-in and Bitcoin's first 1 billion market cap (2013)
+
+This is not an annual holiday. On 28 March 2013 at 05:15 GMT, Bitcoin crossed 1 billion in market value (91.251 USD × 10,958,700 BTC) minutes after block 228,347, hours before Cypriot banks reopened under the Eurozone's first capital controls (300 EUR per day). The 16 March 6.75% / 9.9% levy, the 19 March 36–19–0 parliamentary rejection, the 25 March bail-in, and the 10 April 266 USD peak are in [the 2013 Cyprus banking crisis and Bitcoin's first macro surge](/blog/cyprus-banking-crisis-bitcoin-2013).
 
 ### 1 April: BIP 16 (P2SH) activates at block 173,805 (2012)
 

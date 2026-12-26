@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" role="img" aria-labelledby="cat-title cat-desc">
+  <title id="cat-title">Four concurrent catalysts behind Bitcoin's March–April 2013 surge</title>
+  <desc id="cat-desc">Typographic four-card diagram: (1) Cyprus macro narrative of bail-in and Eurozone capital controls; (2) FinCEN FIN-2013-G001 on 18 March 2013; (3) November 2012 first halving from 50 to 25 BTC per block; (4) March 2013 chain fork recovery days earlier.</desc>
+  <rect width="1000" height="780" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Four concurrent catalysts, March–April 2013</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Cyprus was the macro narrative, not the only driver</text>
+
+  <!-- Card 1 -->
+  <rect x="24" y="88" width="464" height="268" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="256" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">1</text>
+  <text x="256" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Cyprus macro narrative</text>
+  <text x="256" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">bail-in + Eurozone capital controls</text>
+  <text x="256" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">16 Mar levy · 25 Mar revised deal</text>
+  <text x="256" y="264" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">28 Mar banks reopen · 300 EUR/day</text>
+  <text x="256" y="312" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">global narrative, not local wires</text>
+
+  <!-- Card 2 -->
+  <rect x="512" y="88" width="464" height="268" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="744" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">2</text>
+  <text x="744" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">FinCEN FIN-2013-G001</text>
+  <text x="744" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">18 Mar 2013 regulatory clarity</text>
+  <text x="744" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">a user of virtual currency</text>
+  <text x="744" y="264" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">is not an MSB under FinCEN rules</text>
+  <text x="744" y="312" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">one day before the 19 Mar vote</text>
+
+  <!-- Card 3 -->
+  <rect x="24" y="380" width="464" height="268" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="256" y="420" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">3</text>
+  <text x="256" y="460" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">November 2012 first halving</text>
+  <text x="256" y="496" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">50 to 25 BTC per block</text>
+  <text x="256" y="532" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">new daily issuance cut in half</text>
+  <text x="256" y="556" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">uptrend already in place into 2013</text>
+  <text x="256" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">supply tightening before Cyprus</text>
+
+  <!-- Card 4 highlighted -->
+  <rect x="512" y="380" width="464" height="268" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="744" y="420" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">4</text>
+  <text x="744" y="460" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">March 2013 chain fork recovery</text>
+  <text x="744" y="496" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">rapid coordinated resolution</text>
+  <text x="744" y="532" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">11–12 Mar Berkeley DB fork</text>
+  <text x="744" y="556" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">days before the Eurogroup announcement</text>
+  <text x="744" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">user funds not lost</text>
+
+  <text x="500" y="692" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">layered together in the same three-week window</text>
+  <text x="500" y="716" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+  <text x="500" y="748" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Cyprus · FinCEN · first halving · chain-fork recovery</text>
+</svg>
