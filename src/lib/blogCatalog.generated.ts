@@ -147,6 +147,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "el-salvador-bitcoin-legal-tender-2021",
+    "date": "2026-12-27",
+    "draft": false
+  },
+  {
     "slug": "find-genesis-block-pizza-transaction-explorer",
     "date": "2026-11-01",
     "draft": false

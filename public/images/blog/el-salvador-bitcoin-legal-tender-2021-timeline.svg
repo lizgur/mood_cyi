@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1420" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline of El Salvador's Bitcoin Law from the 2019 El Zonte Bitcoin Beach project through Decree No. 57 in June 2021, the 7 September 2021 launch, and the January 2025 Decree No. 199 amendment</title>
+  <desc id="tl-desc">Typographic timeline: 2019 Bitcoin Beach in El Zonte; 5 June 2021 Miami announcement; 8 to 9 June 2021 Decree No. 57 passed 62 of 84; 31 August 2021 Decree No. 137 and 150 million USD Fidebitcoin; 7 September 2021 law in force at block 699,435; 29 January 2025 Decree No. 199 passed 55 to 2; 26 February 2025 IMF EFF.</desc>
+  <rect width="1000" height="1420" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">El Salvador Bitcoin Law, 2019 to 2025</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Bitcoin Beach to Decree No. 57, Bitcoin Day, and the IMF reform</text>
+
+  <!-- Summary cards y=84–196. Gap 16. Inner padding 16. -->
+  <rect x="24" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">8–9 Jun 2021</text>
+  <text x="176" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">62 of 84</text>
+  <text x="176" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Decree No. 57 · block 686,917</text>
+
+  <rect x="348" y="84" width="304" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">7 Sep 2021</text>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Law in force</text>
+  <text x="500" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">block 699,435 · 550 BTC</text>
+
+  <rect x="672" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="824" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">29 Jan 2025</text>
+  <text x="824" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">55–2</text>
+  <text x="824" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Decree No. 199 · IMF EFF</text>
+
+  <!-- Spine x=220. Left labels end before x=196. Right copy from x=252. -->
+  <line x1="220" y1="228" x2="220" y2="1328" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- Step 1. Circle y=280. -->
+  <circle cx="220" cy="280" r="8" fill="#9658F9"/>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">2019</text>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">El Zonte</text>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Bitcoin Beach</text>
+  <text x="252" y="252" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Bitcoin Beach in El Zonte, La Libertad</text>
+  <text x="252" y="276" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Mike Peterson and Roman Martinez</text>
+  <text x="252" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">grassroots circular-economy precursor</text>
+
+  <!-- Step 2. Circle y=430. -->
+  <circle cx="220" cy="430" r="8" fill="#9658F9"/>
+  <text x="24" y="402" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">5 Jun 2021</text>
+  <text x="24" y="426" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Miami</text>
+  <text x="24" y="446" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Bitcoin 2021</text>
+  <text x="252" y="402" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Bukele announcement at Bitcoin 2021</text>
+  <text x="252" y="426" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">recorded video with Jack Mallers</text>
+  <text x="252" y="446" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">bill to make Bitcoin legal tender</text>
+
+  <!-- Step 3. Circle y=580. -->
+  <circle cx="220" cy="580" r="8" fill="#9658F9"/>
+  <text x="24" y="552" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">8–9 Jun 2021</text>
+  <text x="24" y="576" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Decree 57</text>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">62 of 84</text>
+  <text x="252" y="552" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Legislative Decree No. 57 passed 62 of 84</text>
+  <text x="252" y="576" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Diario Oficial No. 110, Vol. 431</text>
+  <text x="252" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">block 686,917 at 2021-06-09T05:59:59Z</text>
+
+  <!-- Step 4. Circle y=730. -->
+  <circle cx="220" cy="730" r="8" fill="#300B6A"/>
+  <text x="24" y="702" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">31 Aug 2021</text>
+  <text x="24" y="726" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Decree 137</text>
+  <text x="24" y="746" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Fidebitcoin</text>
+  <text x="252" y="702" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Legislative Decree No. 137 (Fidebitcoin)</text>
+  <text x="252" y="726" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">150 million USD trust at BANDESAL</text>
+  <text x="252" y="746" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">funds the 30 USD Chivo sign-up bonus</text>
+
+  <!-- Step 5 highlighted. Circle y=900. Box x=252–976, y=836–964. -->
+  <circle cx="220" cy="900" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="252" y="836" width="724" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="876" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">7 Sep 2021</text>
+  <text x="24" y="900" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Bitcoin Day</text>
+  <text x="24" y="920" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 699,435</text>
+  <text x="614" y="872" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Law in force · blocks 699,434 and 699,435</text>
+  <text x="614" y="900" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">400 BTC + 150 BTC = 550 BTC · Chivo 30 USD bonus</text>
+  <text x="614" y="928" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">BTC near 46,930 USD · first block after midnight CST</text>
+
+  <!-- Step 6. Circle y=1070. -->
+  <circle cx="220" cy="1070" r="8" fill="#5C7515"/>
+  <text x="24" y="1042" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">29 Jan 2025</text>
+  <text x="24" y="1066" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Decree 199</text>
+  <text x="24" y="1086" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">55–2</text>
+  <text x="252" y="1042" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Legislative Decree No. 199 passed 55–2</text>
+  <text x="252" y="1066" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">published 30 Jan 2025 · effective 30 Apr 2025</text>
+  <text x="252" y="1086" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">private acceptance voluntary · taxes in USD only</text>
+
+  <!-- Step 7. Circle y=1220. -->
+  <circle cx="220" cy="1220" r="8" fill="#300B6A"/>
+  <text x="24" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">26 Feb 2025</text>
+  <text x="24" y="1216" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">IMF EFF</text>
+  <text x="24" y="1236" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">1.4 billion</text>
+  <text x="252" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">IMF Executive Board approves 40-month EFF</text>
+  <text x="252" y="1216" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">1.4 billion USD (SDR 1,033.9 million)</text>
+  <text x="252" y="1236" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">staff-level agreement 18 December 2024</text>
+
+  <text x="500" y="1368" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">El Salvador Bitcoin Law, 2019 to 2025</text>
+  <text x="500" y="1392" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
