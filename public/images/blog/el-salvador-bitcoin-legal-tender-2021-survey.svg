@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" role="img" aria-labelledby="survey-title survey-desc">
+  <title id="survey-title">Key findings from the 2022–2023 NBER and Science survey of 1,800 Salvadoran households showing Chivo Wallet download rates, post-bonus retention, and merchant conversion to US dollars</title>
+  <desc id="survey-desc">Typographic four-card summary of NBER Working Paper 29968 / Science (1,800 households): fewer than 60 percent downloaded Chivo; 20 percent kept using it after the 30 USD bonus; 20 percent of firms accepted Bitcoin; 88 percent of firms with Bitcoin sales converted them to US dollars.</desc>
+  <rect width="1000" height="780" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">NBER / Science 1,800-household survey, 2022–2023</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Alvarez, Argente, and Van Patten · WP 29968 / Science</text>
+
+  <!-- Card 1: Chivo download share -->
+  <rect x="24" y="88" width="464" height="268" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="256" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">Chivo download share</text>
+  <text x="256" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">fewer than 60%</text>
+  <text x="256" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">of citizens with internet-capable phones</text>
+  <text x="256" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">40% of all downloads in September 2021</text>
+  <text x="256" y="264" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">virtually no new downloads in early 2022</text>
+  <text x="256" y="312" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">75% would not have downloaded without the 30 USD bonus</text>
+
+  <!-- Card 2: post-bonus retention -->
+  <rect x="512" y="88" width="464" height="268" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="744" y="128" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">Post-bonus retention</text>
+  <text x="744" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">20% kept using Chivo</text>
+  <text x="744" y="204" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">after spending the 30 USD bonus</text>
+  <text x="744" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">60.66% reported not using it afterward</text>
+  <text x="744" y="264" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">39.34% said yes</text>
+  <text x="744" y="312" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">steep drop-off after the subsidy</text>
+
+  <!-- Card 3: firm acceptance -->
+  <rect x="24" y="380" width="464" height="268" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="256" y="420" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">Firm acceptance</text>
+  <text x="256" y="460" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">20% of firms</text>
+  <text x="256" y="496" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">accepted Bitcoin (mostly larger businesses)</text>
+  <text x="256" y="532" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">11.4% reported positive Bitcoin sales</text>
+  <text x="256" y="556" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">5% of citizens paid taxes in Bitcoin</text>
+  <text x="256" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">despite Article 7's mandate</text>
+
+  <!-- Card 4 highlighted: conversion to USD -->
+  <rect x="512" y="380" width="464" height="268" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="744" y="420" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">Conversion to USD</text>
+  <text x="744" y="460" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">88% converted to USD</text>
+  <text x="744" y="496" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">of firms with Bitcoin sales</text>
+  <text x="744" y="532" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">71% to dollars and then cash</text>
+  <text x="744" y="556" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">17% kept as digital dollars · 12% kept Bitcoin</text>
+  <text x="744" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">cash and the dollar still dominated</text>
+
+  <text x="500" y="692" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">face-to-face interviews with 1,800 Salvadoran households</text>
+  <text x="500" y="716" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+  <text x="500" y="748" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">downloads · retention · firm acceptance · conversion to USD</text>
+</svg>
