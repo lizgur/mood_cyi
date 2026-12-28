@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1420" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline from the 2 October 2013 Silk Road shutdown and 173,991 BTC federal seizures through all four US Marshals Service Bitcoin auctions between June 2014 and November 2015</title>
+  <desc id="tl-desc">Typographic timeline: 30 September 2013 SDNY complaint; 2 October 2013 shutdown and about 29,655 BTC server seizure; 24 to 25 October 2013 144,336 BTC hardware seizure, combined 173,991 BTC; 27 June 2014 Auction No. 1, 29,656.51306529 BTC, Tim Draper; 4 December 2014 Auction No. 2, 50,000 BTC; 5 March 2015 Auction No. 3, 50,000 BTC; 5 November 2015 Auction No. 4, 44,341 BTC.</desc>
+  <rect width="1000" height="1420" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Silk Road seizures and USMS auctions, 2013 to 2015</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">173,991 BTC seized · four Marshals auctions · Tim Draper won Auction No. 1</text>
+
+  <!-- Summary cards y=84–196. Gap 16. Inner padding 16. -->
+  <rect x="24" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">2 Oct 2013</text>
+  <text x="176" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">~29,655 BTC</text>
+  <text x="176" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">server wallets · block 261,267</text>
+
+  <rect x="348" y="84" width="304" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">27 Jun 2014</text>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Auction No. 1</text>
+  <text x="500" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">Tim Draper · 10 blocks</text>
+
+  <rect x="672" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="824" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">2014–2015</text>
+  <text x="824" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">4 auctions</text>
+  <text x="824" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">~174,000 BTC sold</text>
+
+  <!-- Spine x=220. Left labels end before x=196. Right copy from x=252. -->
+  <line x1="220" y1="228" x2="220" y2="1328" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- Step 1. Circle y=280. -->
+  <circle cx="220" cy="280" r="8" fill="#9658F9"/>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">30 Sep 2013</text>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">SDNY</text>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">complaint</text>
+  <text x="252" y="252" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">SDNY civil forfeiture complaint filed</text>
+  <text x="252" y="276" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Silk Road website and associated Bitcoin</text>
+  <text x="252" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Manhattan federal court</text>
+
+  <!-- Step 2. Circle y=430. -->
+  <circle cx="220" cy="430" r="8" fill="#9658F9"/>
+  <text x="24" y="402" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">2 Oct 2013</text>
+  <text x="24" y="426" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Shutdown</text>
+  <text x="24" y="446" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 261,267</text>
+  <text x="252" y="402" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Silk Road seized and shut down</text>
+  <text x="252" y="426" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">~29,655 BTC from 6 server wallets</text>
+  <text x="252" y="446" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Ross Ulbricht arrested · 2013-10-02T11:50:05Z</text>
+
+  <!-- Step 3. Circle y=580. -->
+  <circle cx="220" cy="580" r="8" fill="#9658F9"/>
+  <text x="24" y="552" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24–25 Oct</text>
+  <text x="24" y="576" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">2013</text>
+  <text x="24" y="596" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 265,997</text>
+  <text x="252" y="552" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">144,336 BTC seized from Ulbricht hardware</text>
+  <text x="252" y="576" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">combined federal holding: 173,991 BTC</text>
+  <text x="252" y="596" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">2013-10-25T15:46:52Z</text>
+
+  <!-- Step 4 highlighted. Circle y=730. Box x=252–976, y=666–794. -->
+  <circle cx="220" cy="730" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="252" y="666" width="724" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="706" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">27 Jun 2014</text>
+  <text x="24" y="730" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Auction 1</text>
+  <text x="24" y="750" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 308,087</text>
+  <text x="614" y="702" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Auction No. 1 · 29,656.51306529 BTC</text>
+  <text x="614" y="730" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">9 × 3,000 + 1 × 2,656.51306529 · Tim Draper</text>
+  <text x="614" y="758" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">45 bidders / 63 bids · all 10 blocks</text>
+
+  <!-- Step 5. Circle y=900. -->
+  <circle cx="220" cy="900" r="8" fill="#9658F9"/>
+  <text x="24" y="872" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">4 Dec 2014</text>
+  <text x="24" y="896" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Auction 2</text>
+  <text x="24" y="916" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">50,000 BTC</text>
+  <text x="252" y="872" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Auction No. 2: 50,000 BTC</text>
+  <text x="252" y="896" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">SecondMarket 48,000 BTC · Tim Draper 2,000 BTC</text>
+  <text x="252" y="916" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">11 bidders / 27 bids</text>
+
+  <!-- Step 6. Circle y=1070. -->
+  <circle cx="220" cy="1070" r="8" fill="#5C7515"/>
+  <text x="24" y="1042" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">5 Mar 2015</text>
+  <text x="24" y="1066" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Auction 3</text>
+  <text x="24" y="1086" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">50,000 BTC</text>
+  <text x="252" y="1042" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Auction No. 3: 50,000 BTC</text>
+  <text x="252" y="1066" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">three undisclosed winners</text>
+  <text x="252" y="1086" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">14 bidders / 34 bids</text>
+
+  <!-- Step 7. Circle y=1220. -->
+  <circle cx="220" cy="1220" r="8" fill="#300B6A"/>
+  <text x="24" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">5 Nov 2015</text>
+  <text x="24" y="1216" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">Auction 4</text>
+  <text x="24" y="1236" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">block 382,154</text>
+  <text x="252" y="1192" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Auction No. 4: 44,341 BTC</text>
+  <text x="252" y="1216" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">four undisclosed winners</text>
+  <text x="252" y="1236" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">11 bidders · 2015-11-05T11:52:10Z</text>
+
+  <text x="500" y="1368" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Silk Road seizures and USMS auctions, 2013 to 2015</text>
+  <text x="500" y="1392" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
