@@ -287,6 +287,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "silk-road-bitcoin-auction-2014",
+    "date": "2026-12-28",
+    "draft": false
+  },
+  {
     "slug": "spot-bitcoin-etf-approval-2024",
     "date": "2026-11-28",
     "draft": false
