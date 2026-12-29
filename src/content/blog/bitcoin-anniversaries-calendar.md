@@ -91,6 +91,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
 | 7 September | [El Salvador Bitcoin Law: Bitcoin as legal tender](/blog/el-salvador-bitcoin-legal-tender-2021) | 2021 |
+| 10 September | [BIP 39 assigned, standardizing 12- and 24-word seed phrases](/blog/bitcoin-seed-phrase-bip-39-2013) | 2013 |
 | 17 September | [CVE-2018-17144 inflation bug reported](/blog/bitcoin-inflation-bug-cve-2018-17144) | 2018 |
 | 19 September | [BIP 1 / BIP process proposed (BEP 0001)](/blog/first-bitcoin-improvement-proposal-bip-1-2011) | 2011 |
 | 5 October | First dollar rate posted (NewLibertyStandard) | 2009 |
@@ -313,6 +314,10 @@ This is not an annual holiday. On 24 August 2017 at 01:57:37 UTC, SegWit activat
 ### 7 September: El Salvador Bitcoin Law (2021)
 
 This is not an annual holiday. On 7 September 2021, El Salvador's Legislative Decree No. 57 entered into force, making Bitcoin legal tender alongside the US dollar. The law had passed 62 of 84 votes on 8 June 2021 and was published in Diario Oficial No. 110 on 9 June. The timeline, Chivo Wallet rollout, and 2025 IMF reform are in [El Salvador's Bitcoin Law](/blog/el-salvador-bitcoin-legal-tender-2021).
+
+### 10 September: BIP 39 assigned (2013)
+
+This is not an annual holiday. On 10 September 2013, Marek Palatinus, Pavol Rusnak, Aaron Voisine, and Sean Bowe were assigned BIP 39 (*Mnemonic code for generating deterministic keys*), standardizing 12- and 24-word recovery phrases. The encoding, 2,048-word list, and PBKDF2 seed derivation are in [BIP 39 explained](/blog/bitcoin-seed-phrase-bip-39-2013).
 
 ### 17 September: CVE-2018-17144 inflation bug (2018)
 
