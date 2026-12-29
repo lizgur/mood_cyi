@@ -102,6 +102,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-seed-phrase-bip-39-2013",
+    "date": "2026-12-29",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-v0-1-release-2009",
     "date": "2026-11-10",
     "draft": false

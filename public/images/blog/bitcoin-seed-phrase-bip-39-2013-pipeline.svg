@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1480" role="img" aria-labelledby="pipe-title pipe-desc">
+  <title id="pipe-title">Diagram showing the BIP 39 pipeline from 128 or 256 bits of random entropy through SHA-256 checksum, 11-bit word indices, and 2,048 rounds of PBKDF2-HMAC-SHA512 into a 512-bit binary wallet seed</title>
+  <desc id="pipe-desc">Typographic BIP 39 pipeline: 128 to 256 bits of entropy; SHA-256 checksum of ENT/32 bits; 11-bit indices into the 2,048-word list; 12 to 24 word mnemonic; PBKDF2-HMAC-SHA512 with 2,048 rounds and salt mnemonic plus optional passphrase; 512-bit seed; BIP 32.</desc>
+  <rect width="1000" height="1480" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="40" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 39 pipeline, entropy to BIP 32 seed</text>
+  <text x="500" y="64" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">128–256 bits · 2,048-word list · PBKDF2-HMAC-SHA512</text>
+
+  <!-- Stage 1 -->
+  <rect x="120" y="96" width="760" height="128" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="132" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">1 · entropy</text>
+  <text x="500" y="164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">128–256 bits entropy</text>
+  <text x="500" y="196" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">computer-generated randomness · multiples of 32 bits</text>
+
+  <path d="M500 224 V248" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,248 500,260 506,248" fill="#300B6A"/>
+
+  <!-- Stage 2 -->
+  <rect x="120" y="260" width="760" height="128" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="296" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">2 · checksum</text>
+  <text x="500" y="328" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">SHA-256 checksum (ENT/32 bits)</text>
+  <text x="500" y="360" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">4 bits for 128 · 8 bits for 256 · appended to ENT</text>
+
+  <path d="M500 388 V412" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,412 500,424 506,412" fill="#300B6A"/>
+
+  <!-- Stage 3 -->
+  <rect x="120" y="424" width="760" height="128" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="460" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">3 · indices</text>
+  <text x="500" y="492" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">11-bit indices into the 2,048-word list</text>
+  <text x="500" y="524" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">each chunk maps 0 to 2047 · abandon to zoo</text>
+
+  <path d="M500 552 V576" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,576 500,588 506,576" fill="#300B6A"/>
+
+  <!-- Stage 4 highlighted -->
+  <rect x="120" y="588" width="760" height="144" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="628" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">4 · mnemonic</text>
+  <text x="500" y="664" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">12–24 word mnemonic</text>
+  <text x="500" y="696" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">12, 15, 18, 21, or 24 words · human-readable backup</text>
+
+  <path d="M500 732 V756" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,756 500,768 506,756" fill="#300B6A"/>
+
+  <!-- Stage 5 -->
+  <rect x="120" y="768" width="760" height="160" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="808" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">5 · stretch</text>
+  <text x="500" y="844" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">PBKDF2-HMAC-SHA512, 2,048 rounds</text>
+  <text x="500" y="876" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">salt "mnemonic" + optional passphrase</text>
+  <text x="500" y="900" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">UTF-8 NFKD · password is the mnemonic sentence</text>
+
+  <path d="M500 928 V952" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,952 500,964 506,952" fill="#300B6A"/>
+
+  <!-- Stage 6 -->
+  <rect x="120" y="964" width="760" height="128" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="1000" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">6 · seed</text>
+  <text x="500" y="1032" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">512-bit seed</text>
+  <text x="500" y="1064" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">64-byte binary output · every passphrase is valid</text>
+
+  <path d="M500 1092 V1116" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1116 500,1128 506,1116" fill="#300B6A"/>
+
+  <!-- Stage 7 -->
+  <rect x="120" y="1128" width="760" height="128" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="1164" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">7 · HD tree</text>
+  <text x="500" y="1196" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 32</text>
+  <text x="500" y="1228" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">master extended private key and every child key</text>
+
+  <text x="500" y="1328" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">BIP 39 · assigned 10 September 2013</text>
+  <text x="500" y="1356" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Palatinus, Rusnak, Voisine, Bowe</text>
+  <text x="500" y="1408" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BIP 39 encoding and seed derivation</text>
+  <text x="500" y="1432" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>

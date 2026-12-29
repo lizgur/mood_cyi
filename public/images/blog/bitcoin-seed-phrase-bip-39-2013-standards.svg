@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1320" role="img" aria-labelledby="std-title std-desc">
+  <title id="std-title">Timeline of Bitcoin wallet standards from BIP 32 (2012) and BIP 39 (2013) through BIP 44, BIP 49, BIP 84, BIP 86, SLIP-0039, and BIP 380 output script descriptors</title>
+  <desc id="std-desc">Typographic timeline of companion wallet standards: BIP 32 in 2012, BIP 39 in 2013, BIP 43 and BIP 44 in 2014, BIP 49 in 2016, SLIP-0039 and BIP 84 in 2017, BIP 86 and BIP 380 in 2021.</desc>
+  <rect width="1000" height="1320" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="36" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Wallet standards timeline, 2012 to 2021</text>
+  <text x="500" y="58" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BIP 32 · BIP 39 · BIP 43/44 · BIP 49 · SLIP-0039 · BIP 84 · BIP 86 · BIP 380</text>
+
+  <!-- Summary cards y=84–196. Gap 16. Inner padding 16. -->
+  <rect x="24" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="176" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">11 Feb 2012</text>
+  <text x="176" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 32</text>
+  <text x="176" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">HD wallet key trees</text>
+
+  <rect x="348" y="84" width="304" height="112" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">10 Sep 2013</text>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 39</text>
+  <text x="500" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">12–24 word mnemonics</text>
+
+  <rect x="672" y="84" width="304" height="112" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="824" y="116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">2021</text>
+  <text x="824" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 86 · BIP 380</text>
+  <text x="824" y="168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Taproot · descriptors</text>
+
+  <!-- Spine x=220. Left labels end before x=196. Right copy from x=252. -->
+  <line x1="220" y1="228" x2="220" y2="1188" stroke="#eaeaea" stroke-width="3"/>
+
+  <!-- Step 1. Circle y=280. -->
+  <circle cx="220" cy="280" r="8" fill="#9658F9"/>
+  <text x="24" y="252" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">11 Feb 2012</text>
+  <text x="24" y="276" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">BIP 32</text>
+  <text x="24" y="296" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Wuille</text>
+  <text x="252" y="252" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Hierarchical Deterministic wallets</text>
+  <text x="252" y="276" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">one master seed derives the key tree</text>
+  <text x="252" y="296" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pieter Wuille</text>
+
+  <!-- Step 2 highlighted. Circle y=430. Box x=252–976, y=366–494. -->
+  <circle cx="220" cy="430" r="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <rect x="252" y="366" width="724" height="128" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="24" y="406" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">10 Sep 2013</text>
+  <text x="24" y="430" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">BIP 39</text>
+  <text x="24" y="450" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">assigned</text>
+  <text x="614" y="402" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Mnemonic code for generating deterministic keys</text>
+  <text x="614" y="430" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">12–24 word phrases · PBKDF2 seed derivation</text>
+  <text x="614" y="458" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">Palatinus, Rusnak, Voisine, Bowe</text>
+
+  <!-- Step 3. Circle y=590. -->
+  <circle cx="220" cy="590" r="8" fill="#9658F9"/>
+  <text x="24" y="562" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">24 Apr 2014</text>
+  <text x="24" y="586" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">BIP 43/44</text>
+  <text x="24" y="606" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">purpose</text>
+  <text x="252" y="562" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 43 purpose field and BIP 44 accounts</text>
+  <text x="252" y="586" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">legacy P2PKH hierarchy m/44'/0'/0'</text>
+  <text x="252" y="606" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Palatinus, Rusnak</text>
+
+  <!-- Step 4. Circle y=740. -->
+  <circle cx="220" cy="740" r="8" fill="#300B6A"/>
+  <text x="24" y="712" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">19 May 2016</text>
+  <text x="24" y="736" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">BIP 49</text>
+  <text x="24" y="756" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">nested</text>
+  <text x="252" y="712" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Nested SegWit P2WPKH-in-P2SH</text>
+  <text x="252" y="736" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">accounts at m/49'/0'/0'</text>
+  <text x="252" y="756" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Daniel Weigl</text>
+
+  <!-- Step 5. Circle y=890. -->
+  <circle cx="220" cy="890" r="8" fill="#5C7515"/>
+  <text x="24" y="862" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">2017</text>
+  <text x="24" y="886" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">SLIP / 84</text>
+  <text x="24" y="906" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Dec</text>
+  <text x="252" y="862" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">SLIP-0039 (18 Dec) and BIP 84 (28 Dec)</text>
+  <text x="252" y="886" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">Shamir sharing · native SegWit bc1q accounts</text>
+  <text x="252" y="906" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/84'/0'/0' · SatoshiLabs and Pavol Rusnak</text>
+
+  <!-- Step 6. Circle y=1040. -->
+  <circle cx="220" cy="1040" r="8" fill="#300B6A"/>
+  <text x="24" y="1012" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">Jun 2021</text>
+  <text x="24" y="1036" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#000000">86 / 380</text>
+  <text x="24" y="1056" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#666666">Taproot</text>
+  <text x="252" y="1012" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">BIP 86 (22 Jun) and BIP 380 (27 Jun)</text>
+  <text x="252" y="1036" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#000000">single-key Taproot bc1p · output script descriptors</text>
+  <text x="252" y="1056" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Ava Chow · Pieter Wuille and Ava Chow</text>
+
+  <!-- Step 7 spacing ends spine at 1188. Footer. -->
+  <text x="500" y="1248" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Companion wallet standards on top of BIP 32 and BIP 39</text>
+  <text x="500" y="1272" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
