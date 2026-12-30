@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1320" role="img" aria-labelledby="sign-title sign-desc">
+  <title id="sign-title">Diagram of the original Trezor signing flow: a computer prepares a transaction, the user confirms it on the device screen with a button, and only the signed transaction returns to the computer</title>
+  <desc id="sign-desc">Typographic signing flow: the computer requests the master public key and creates an unsigned transaction; the device displays a summary and the user confirms with a hardware button; only the signed transaction returns for broadcast. Private keys stay on the device.</desc>
+  <rect width="1000" height="1320" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="44" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Original Trezor signing flow</text>
+  <text x="500" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">two buttons · one OLED · keys stay on the device</text>
+
+  <!-- Step 1 -->
+  <rect x="120" y="104" width="760" height="192" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">1 · computer prepares</text>
+  <text x="500" y="184" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Unsigned transaction</text>
+  <text x="500" y="220" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">computer requests the master public key</text>
+  <text x="500" y="248" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">to display addresses and balances</text>
+  <text x="500" y="276" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">then creates an unsigned transaction and passes it over</text>
+
+  <path d="M500 296 V324" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,324 500,336 506,324" fill="#300B6A"/>
+
+  <!-- Step 2 highlighted -->
+  <rect x="120" y="336" width="760" height="208" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="380" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">2 · confirm on the device</text>
+  <text x="500" y="424" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Screen and hardware button</text>
+  <text x="500" y="460" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">device displays a summary on its own screen</text>
+  <text x="500" y="488" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">user confirms with a hardware button</text>
+  <text x="500" y="516" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">signing happens on the dedicated device</text>
+
+  <path d="M500 544 V572" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,572 500,584 506,572" fill="#300B6A"/>
+
+  <!-- Step 3 -->
+  <rect x="120" y="584" width="760" height="192" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="624" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">3 · signed transaction returns</text>
+  <text x="500" y="664" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Broadcast only the signature</text>
+  <text x="500" y="700" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">only the signed transaction returns to the computer</text>
+  <text x="500" y="728" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">the computer broadcasts it to the network</text>
+  <text x="500" y="756" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">private keys never leave the device</text>
+
+  <path d="M500 776 V804" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,804 500,816 506,804" fill="#300B6A"/>
+
+  <!-- PIN note from the draft -->
+  <rect x="120" y="816" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="856" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">PIN on the device screen</text>
+  <text x="500" y="896" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Scrambled number pad</text>
+  <text x="500" y="928" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">device shows the pad · computer shows question marks</text>
+  <text x="500" y="956" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">a keylogger on the computer would not learn the PIN</text>
+
+  <text x="500" y="1088" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Described by Palatinus on Bitcointalk, 5 November 2012</text>
+  <text x="500" y="1116" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">open-source hardware and software · driver-free USB</text>
+  <text x="500" y="1168" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Original Trezor transaction flow</text>
+  <text x="500" y="1192" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
