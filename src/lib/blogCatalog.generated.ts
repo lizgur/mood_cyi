@@ -192,6 +192,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "first-bitcoin-hardware-wallet-trezor-2014",
+    "date": "2026-12-30",
+    "draft": false
+  },
+  {
     "slug": "first-bitcoin-improvement-proposal-bip-1-2011",
     "date": "2026-12-25",
     "draft": false

@@ -87,6 +87,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 27 June | [First US Marshals Service Bitcoin auction: 29,656.51 BTC seized from Silk Road won by Tim Draper](/blog/silk-road-bitcoin-auction-2014) | 2014 |
 | 15 July | [1 MB block size limit commit](/blog/bitcoin-1mb-block-size-limit-2010) | 2010 |
 | 18 July | Mt. Gox opens | 2010 |
+| 29 July | [Official launch of the original Trezor hardware wallet](/blog/first-bitcoin-hardware-wallet-trezor-2014) | 2014 |
 | 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
@@ -302,6 +303,10 @@ This is not an annual holiday. On 19 June 2011 at about 18:00 UTC a compromised 
 ### 27 June: First US Marshals Service Bitcoin auction (2014)
 
 This is not an annual holiday. On 27 June 2014, the United States Marshals Service held the first sovereign government auction of Bitcoin, selling 29,656.51 BTC seized from Silk Road. Tim Draper won all ten blocks. The timeline, on-chain data, and all four auctions are in [the Silk Road shutdown and the first US Marshals Bitcoin auction](/blog/silk-road-bitcoin-auction-2014).
+
+### 29 July: official launch of the original Trezor hardware wallet (2014)
+
+This is not an annual holiday. On 29 July 2014, Trezor marks the official launch of the original device now called Trezor Model One. Marek Palatinus and Pavol Rusnak had announced the project on Bitcointalk on 5 November 2012; preorders opened on 14 June 2013, and the first aluminium Metallic units shipped in May 2014. Other hardware projects were announced before or alongside it. The dates, and why "first" needs a qualification, are in [the original Trezor hardware wallet](/blog/first-bitcoin-hardware-wallet-trezor-2014).
 
 ### 1 August: Bitcoin Cash fork (2017)
 

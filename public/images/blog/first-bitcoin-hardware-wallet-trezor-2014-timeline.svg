@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1480" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline from Trezor's Bitcointalk announcement on 5 November 2012 through June 2013 preorders, May 2014 Metallic shipments, the July 2014 launch, and Trezor Model T in 2018</title>
+  <desc id="tl-desc">Typographic timeline: 5 November 2012 Bitcointalk announcement; 14 June 2013 preorders; 8 to 9 May 2014 Metallic shipments; 29 July 2014 official launch of the original Trezor; 26 February 2018 Trezor Model T.</desc>
+  <rect width="1000" height="1480" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="44" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Trezor timeline, 2012 to 2018</text>
+  <text x="500" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Bitcointalk · preorders · Metallic shipments · launch · Model T</text>
+
+  <!-- 5 Nov 2012 -->
+  <rect x="120" y="104" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">5 November 2012</text>
+  <text x="500" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Bitcointalk announcement</text>
+  <text x="500" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Palatinus and Rusnak · hardware wallet project</text>
+  <text x="500" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">block 206,502 · 00:21:21 UTC</text>
+
+  <path d="M500 280 V308" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,308 500,320 506,308" fill="#300B6A"/>
+
+  <!-- 14 Jun 2013 -->
+  <rect x="120" y="320" width="760" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="360" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">14 June 2013</text>
+  <text x="500" y="396" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Preorders open</text>
+  <text x="500" y="428" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Classic 1 BTC · Metallic 3 BTC</text>
+  <text x="500" y="456" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BitcoinTrezor.com · after Kickstarter is abandoned</text>
+
+  <path d="M500 496 V524" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,524 500,536 506,524" fill="#300B6A"/>
+
+  <!-- May 2014 -->
+  <rect x="120" y="536" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="576" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">8–9 May 2014</text>
+  <text x="500" y="612" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Metallic shipments</text>
+  <text x="500" y="644" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">first aluminium units ship to preorder customers</text>
+  <text x="500" y="672" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">limited Metallic edition · first customer deliveries</text>
+
+  <path d="M500 712 V740" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,740 500,752 506,740" fill="#300B6A"/>
+
+  <!-- 29 Jul 2014 highlighted -->
+  <rect x="120" y="752" width="760" height="192" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="796" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">29 July 2014</text>
+  <text x="500" y="836" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Official launch</text>
+  <text x="500" y="868" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">original Trezor · later called Model One</text>
+  <text x="500" y="896" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">block 312,929 · 00:25:07 UTC</text>
+
+  <path d="M500 944 V972" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,972 500,984 506,972" fill="#300B6A"/>
+
+  <!-- 26 Feb 2018 -->
+  <rect x="120" y="984" width="760" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="1024" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">26 February 2018</text>
+  <text x="500" y="1060" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Trezor Model T</text>
+  <text x="500" y="1092" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">touchscreen · passphrase entry and privacy features</text>
+  <text x="500" y="1120" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">prototype unveiled in 2016 · released 26 February 2018</text>
+
+  <text x="500" y="1256" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Original Trezor · announced 2012 · launched 2014</text>
+  <text x="500" y="1284" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Palatinus and Rusnak · SatoshiLabs</text>
+  <text x="500" y="1336" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Verified dates from the public record</text>
+  <text x="500" y="1360" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
