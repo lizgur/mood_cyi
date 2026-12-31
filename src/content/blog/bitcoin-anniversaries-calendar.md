@@ -65,6 +65,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 8 February | [Tesla 10-K discloses $1.50 billion in bitcoin](/blog/tesla-bitcoin-purchase-2021) | 2021 |
 | 9 February | Bitcoin first hits $1 on Mt. Gox | 2011 |
 | 11 February | [Satoshi's P2P Foundation post](/blog/satoshi-p2p-foundation-post-2009) | 2009 |
+| 11 February | [Pieter Wuille creates BIP 32 (HD wallets)](/blog/bitcoin-hd-wallets-bip-32-2012) | 2012 |
 | 25 February | [Mt. Gox website closed](/blog/mt-gox-collapse-2014) | 2014 |
 | 28 February | Lightning Network paper draft 0.5 posted | 2015 |
 | 28 February | [Mt. Gox files for civil rehabilitation](/blog/mt-gox-collapse-2014) | 2014 |
@@ -231,6 +232,10 @@ This is not an annual holiday. On 8 February 2021, Tesla's Form 10-K said it had
 ### 9 February: bitcoin first hits $1 on Mt. Gox (2011)
 
 This is not an annual holiday. On 9 February 2011 at 19:54 UTC, bitcoin first traded at $1.00 on Mt. Gox. The Parity Party thread, the Slashdot story the next day, and the slide back under $1 are in [when bitcoin first hit $1](/blog/bitcoin-dollar-parity-2011).
+
+### 11 February: Pieter Wuille creates BIP 32 (HD wallets) (2012)
+
+This is not an annual holiday. On 11 February 2012, Pieter Wuille created BIP 32, Hierarchical Deterministic Wallets, now marked Deployed in the official BIP repository. It derives a tree of keys from one seed so one backup covers every address, and selected branches can be shared without the ability to spend. Hardened derivation was added in April 2013. The specification and later adoption are in [BIP 32 explained](/blog/bitcoin-hd-wallets-bip-32-2012).
 
 ### 25 February: Mt. Gox website closed (2014)
 

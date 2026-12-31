@@ -77,6 +77,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-hd-wallets-bip-32-2012",
+    "date": "2026-12-31",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-history-timeline-2008-2010",
     "date": "2026-10-29",
     "draft": false

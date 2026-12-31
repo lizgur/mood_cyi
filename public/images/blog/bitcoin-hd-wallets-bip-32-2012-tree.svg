@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1140" role="img" aria-labelledby="tree-title tree-desc">
+  <title id="tree-title">Diagram of a BIP 32 key tree growing from one seed into a master key, separate accounts, and receiving and change address chains</title>
+  <desc id="tree-desc">Typographic BIP 32 key tree: one seed; a master extended key from HMAC-SHA512 with the text Bitcoin seed; hardened accounts starting at account 0; each account splits into an external chain for receiving addresses and an internal chain for change.</desc>
+  <rect width="1000" height="1140" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="48" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 32 key tree</text>
+  <text x="500" y="74" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">one seed · master key · accounts · receiving and change</text>
+
+  <!-- Seed -->
+  <rect x="280" y="108" width="440" height="100" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="142" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">1 · seed</text>
+  <text x="500" y="174" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">One seed</text>
+  <text x="500" y="198" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">128 to 512 bits · 256 bits advised</text>
+
+  <path d="M500 208 V236" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,236 500,248 506,236" fill="#300B6A"/>
+
+  <!-- Master key highlighted -->
+  <rect x="210" y="248" width="580" height="144" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="284" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">2 · master key</text>
+  <text x="500" y="320" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Master extended key</text>
+  <text x="500" y="348" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">HMAC-SHA512 with the text "Bitcoin seed"</text>
+  <text x="500" y="372" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">256-bit private key + 256-bit chain code · m and M</text>
+
+  <!-- Split to accounts -->
+  <path d="M500 392 V420" stroke="#300B6A" stroke-width="2"/>
+  <path d="M268 420 H732" stroke="#300B6A" stroke-width="2"/>
+  <path d="M268 420 V440" stroke="#300B6A" stroke-width="2"/>
+  <path d="M732 420 V440" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="262,440 268,452 274,440" fill="#300B6A"/>
+  <polygon points="726,440 732,452 738,440" fill="#300B6A"/>
+
+  <!-- Account 0 -->
+  <rect x="56" y="452" width="424" height="120" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="268" y="488" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">3 · account</text>
+  <text x="268" y="524" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Account 0</text>
+  <text x="268" y="552" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/0' · hardened</text>
+
+  <!-- Account 1 -->
+  <rect x="520" y="452" width="424" height="120" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="732" y="488" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">3 · account</text>
+  <text x="732" y="524" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Account 1</text>
+  <text x="732" y="552" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/1' · hardened</text>
+
+  <!-- Split account 0 to chains -->
+  <path d="M268 572 V596" stroke="#300B6A" stroke-width="2"/>
+  <path d="M146 596 H381" stroke="#300B6A" stroke-width="2"/>
+  <path d="M146 596 V616" stroke="#300B6A" stroke-width="2"/>
+  <path d="M381 596 V616" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="140,616 146,628 152,616" fill="#300B6A"/>
+  <polygon points="375,616 381,628 387,616" fill="#300B6A"/>
+
+  <!-- Split account 1 to chains -->
+  <path d="M732 572 V596" stroke="#300B6A" stroke-width="2"/>
+  <path d="M610 596 H845" stroke="#300B6A" stroke-width="2"/>
+  <path d="M610 596 V616" stroke="#300B6A" stroke-width="2"/>
+  <path d="M845 596 V616" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="604,616 610,628 616,616" fill="#300B6A"/>
+  <polygon points="839,616 845,628 851,616" fill="#300B6A"/>
+
+  <!-- External / receiving, account 0 -->
+  <rect x="36" y="628" width="220" height="144" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="146" y="664" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">4 · external</text>
+  <text x="146" y="696" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Receiving</text>
+  <text x="146" y="720" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">external chain</text>
+  <text x="146" y="744" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/0'/0/k</text>
+
+  <!-- Internal / change, account 0 -->
+  <rect x="271" y="628" width="220" height="144" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="381" y="664" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">4 · internal</text>
+  <text x="381" y="696" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Change</text>
+  <text x="381" y="720" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">internal chain</text>
+  <text x="381" y="744" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/0'/1/k</text>
+
+  <!-- External / receiving, account 1 -->
+  <rect x="500" y="628" width="220" height="144" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="610" y="664" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">4 · external</text>
+  <text x="610" y="696" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Receiving</text>
+  <text x="610" y="720" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">external chain</text>
+  <text x="610" y="744" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/1'/0/k</text>
+
+  <!-- Internal / change, account 1 -->
+  <rect x="735" y="628" width="220" height="144" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="845" y="664" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">4 · internal</text>
+  <text x="845" y="696" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="15" fill="#300B6A">Change</text>
+  <text x="845" y="720" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">internal chain</text>
+  <text x="845" y="744" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">m/1'/1/k</text>
+
+  <text x="500" y="832" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">k is the address index on each chain</text>
+  <text x="500" y="856" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">hardened accounts keep a leaked account key from revealing the master</text>
+
+  <text x="500" y="980" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">BIP 32 default wallet layout</text>
+  <text x="500" y="1008" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Pieter Wuille · Hierarchical Deterministic Wallets · assigned 11 February 2012</text>
+  <text x="500" y="1060" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Seed, master key, accounts, receiving and change chains</text>
+  <text x="500" y="1084" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
