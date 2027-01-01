@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2140" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline from SegWit signalling in November 2016 through BIP 148 in March 2017, the New York Agreement in May, SegWit activation on 24 August 2017, and the suspension of SegWit2x in November</title>
+  <desc id="tl-desc">Typographic timeline: 25 February 2017 Shaolin Fry UASF post; 12 March 2017 BIP 148 SegWit flag-day draft; 23 May 2017 New York Agreement; 23 July 2017 BIP 91 active at block 477,120; 1 August 2017 BIP 148 enforcement at block 478,484 and a separate Bitcoin Cash fork after block 478,558; 9 August 2017 SegWit locked in at block 479,808; 24 August 2017 SegWit active at block 481,824; 8 November 2017 SegWit2x suspended.</desc>
+  <rect width="1000" height="2140" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="44" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">BIP 148 timeline, 2017</text>
+  <text x="500" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Fry UASF · BIP 148 · New York Agreement · BIP 91 · 1 August · SegWit · SegWit2x</text>
+
+  <!-- 25 Feb 2017 -->
+  <rect x="120" y="104" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="144" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">25 February 2017</text>
+  <text x="500" y="180" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Fry UASF post</text>
+  <text x="500" y="212" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Shaolin Fry · Bitcoin-development mailing list</text>
+  <text x="500" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Moving towards user activated soft fork activation</text>
+
+  <path d="M500 280 V308" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,308 500,320 506,308" fill="#300B6A"/>
+
+  <!-- 12 Mar 2017 -->
+  <rect x="120" y="320" width="760" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="360" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">12 March 2017</text>
+  <text x="500" y="396" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 148</text>
+  <text x="500" y="428" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Shaolin Fry · SegWit flag-day draft</text>
+  <text x="500" y="456" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">initially named 1 October 2017 · assigned 2017-03-12</text>
+
+  <path d="M500 496 V524" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,524 500,536 506,524" fill="#300B6A"/>
+
+  <!-- 23 May 2017 -->
+  <rect x="120" y="536" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="576" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">23 May 2017</text>
+  <text x="500" y="612" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">New York Agreement</text>
+  <text x="500" y="644" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Digital Currency Group · Consensus 2017</text>
+  <text x="500" y="672" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">SegWit at 80% on bit 4 plus a 2 MB hard fork</text>
+
+  <path d="M500 712 V740" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,740 500,752 506,740" fill="#300B6A"/>
+
+  <!-- 23 Jul 2017 -->
+  <rect x="120" y="752" width="760" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="792" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">23 July 2017</text>
+  <text x="500" y="828" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 91 active</text>
+  <text x="500" y="860" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">James Hilliard · block 477,120</text>
+  <text x="500" y="888" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">04:46:31 UTC · mandatory bit-1 signalling begins</text>
+
+  <path d="M500 928 V956" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,956 500,968 506,956" fill="#300B6A"/>
+
+  <!-- 1 Aug 2017 highlighted -->
+  <rect x="120" y="968" width="760" height="208" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="1008" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">1 August 2017</text>
+  <text x="500" y="1044" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 148 enforcement</text>
+  <text x="500" y="1076" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">block 478,484 · 00:49:33 UTC · median time past</text>
+  <text x="500" y="1108" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">separate Bitcoin Cash fork after block 478,558</text>
+
+  <path d="M500 1176 V1204" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1204 500,1216 506,1204" fill="#300B6A"/>
+
+  <!-- 9 Aug 2017 -->
+  <rect x="120" y="1216" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="1256" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">9 August 2017</text>
+  <text x="500" y="1292" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">SegWit locked in</text>
+  <text x="500" y="1324" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">block 479,808 · 12:36:50 UTC</text>
+  <text x="500" y="1352" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BIP 148 mandatory signalling ends at lock-in</text>
+
+  <path d="M500 1392 V1420" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1420 500,1432 506,1420" fill="#300B6A"/>
+
+  <!-- 24 Aug 2017 -->
+  <rect x="120" y="1432" width="760" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="1472" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">24 August 2017</text>
+  <text x="500" y="1508" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">SegWit active</text>
+  <text x="500" y="1540" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">block 481,824 · 01:57:37 UTC</text>
+  <text x="500" y="1568" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1,866 transactions · existing BIP 9 deployment</text>
+
+  <path d="M500 1608 V1636" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1636 500,1648 506,1636" fill="#300B6A"/>
+
+  <!-- 8 Nov 2017 -->
+  <rect x="120" y="1648" width="760" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="1688" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">8 November 2017</text>
+  <text x="500" y="1724" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">SegWit2x suspended</text>
+  <text x="500" y="1756" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Mike Belshe and five co-signers · 16:58 UTC</text>
+  <text x="500" y="1784" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">2 MB hard fork from the New York Agreement not taken up</text>
+
+  <text x="500" y="1908" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">BIP 148 · UASF · BIP 91 · SegWit · Bitcoin Cash UAHF · SegWit2x</text>
+  <text x="500" y="1936" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Shaolin Fry · James Hilliard · Digital Currency Group · Mike Belshe</text>
+  <text x="500" y="1988" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Verified dates from the public record</text>
+  <text x="500" y="2012" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
