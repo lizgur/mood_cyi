@@ -112,6 +112,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitcoin-uasf-bip-148-2017",
+    "date": "2027-01-01",
+    "draft": false
+  },
+  {
     "slug": "bitcoin-v0-1-release-2009",
     "date": "2026-11-10",
     "draft": false

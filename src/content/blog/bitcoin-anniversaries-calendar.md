@@ -90,6 +90,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 18 July | Mt. Gox opens | 2010 |
 | 29 July | [Official launch of the original Trezor hardware wallet](/blog/first-bitcoin-hardware-wallet-trezor-2014) | 2014 |
 | 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
+| 1 August | [BIP 148 UASF enforcement begins (block 478,484)](/blog/bitcoin-uasf-bip-148-2017) | 2017 |
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
 | 7 September | [El Salvador Bitcoin Law: Bitcoin as legal tender](/blog/el-salvador-bitcoin-legal-tender-2021) | 2021 |
@@ -316,6 +317,10 @@ This is not an annual holiday. On 29 July 2014, Trezor marks the official launch
 ### 1 August: Bitcoin Cash fork (2017)
 
 This is not an annual holiday. On 1 August 2017, Bitcoin Cash split from Bitcoin. The last shared block is 478,558, timestamped 13:16:14 UTC. The first Bitcoin Cash block, a different 478,559, has the timestamp 18:12:41 UTC. The split point, the five-hour gap, and the coinbase are in [the Bitcoin Cash fork](/blog/bitcoin-cash-fork-2017).
+
+### 1 August: BIP 148 UASF enforcement begins (block 478,484) (2017)
+
+This is not an annual holiday. On 1 August 2017, BIP 148 nodes began requiring blocks to signal for SegWit, based on median time past. The first block the UASF client applied it to was 478,484, timestamped 00:49:33 UTC. Bitcoin Cash was a separate hard fork the same day, splitting after the last common block 478,558. The signalling requirement, BIP 91, and SegWit lock-in are in [Bitcoin's 2017 UASF](/blog/bitcoin-uasf-bip-148-2017).
 
 ### 24 August: SegWit activates at block 481,824 (2017)
 

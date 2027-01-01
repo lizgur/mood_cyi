@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1020" role="img" aria-labelledby="cmp-title cmp-desc">
+  <title id="cmp-title">Diagram comparing BIP 148, which users enforced from a fixed date, with BIP 91, which miners activated through their own signalling</title>
+  <desc id="cmp-desc">Typographic comparison of four 2017 proposals: BIP 148, a user-activated soft fork from 1 August 2017; BIP 91, a miner-activated soft fork after 269 of 336 blocks on bit 4; BIP 149, a withdrawn fallback UASF after 15 November 2017; and Bitcoin Cash, a separate user-activated hard fork from 1 August 2017 12:20 UTC.</desc>
+  <rect width="1000" height="1020" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="40" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">2017 activation proposals</text>
+  <text x="500" y="66" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">BIP 148 · BIP 91 · BIP 149 · Bitcoin Cash UAHF</text>
+
+  <!-- BIP 148 highlighted -->
+  <rect x="36" y="96" width="448" height="340" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="260" y="136" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">UASF</text>
+  <text x="260" y="172" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 148</text>
+  <text x="260" y="216" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">Who started enforcement</text>
+  <text x="260" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Users running BIP 148 clients</text>
+  <text x="260" y="280" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">Trigger</text>
+  <text x="260" y="304" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Date: 1 August 2017</text>
+  <text x="260" y="344" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">Result</text>
+  <text x="260" y="368" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Applied from 1 August until lock-in</text>
+  <text x="260" y="392" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#300B6A">no main-chain block failed its test</text>
+
+  <!-- BIP 91 -->
+  <rect x="516" y="96" width="448" height="340" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="740" y="136" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">MASF</text>
+  <text x="740" y="172" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 91</text>
+  <text x="740" y="216" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Who started enforcement</text>
+  <text x="740" y="240" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Nodes enforcing BIP 91</text>
+  <text x="740" y="264" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">mainly miners</text>
+  <text x="740" y="304" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Trigger</text>
+  <text x="740" y="328" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">269 of 336 blocks on bit 4</text>
+  <text x="740" y="368" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Result</text>
+  <text x="740" y="392" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Enforced bit 1 from block 477,120</text>
+
+  <!-- BIP 149 -->
+  <rect x="36" y="460" width="448" height="340" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="260" y="500" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">fallback UASF</text>
+  <text x="260" y="536" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">BIP 149</text>
+  <text x="260" y="580" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Who started enforcement</text>
+  <text x="260" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">A fallback UASF</text>
+  <text x="260" y="644" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Trigger</text>
+  <text x="260" y="668" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">After 15 November 2017</text>
+  <text x="260" y="708" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Result</text>
+  <text x="260" y="732" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Not needed; withdrawn</text>
+
+  <!-- Bitcoin Cash UAHF -->
+  <rect x="516" y="460" width="448" height="340" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="740" y="500" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">UAHF</text>
+  <text x="740" y="536" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Bitcoin Cash</text>
+  <text x="740" y="580" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Who started enforcement</text>
+  <text x="740" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Users and miners running</text>
+  <text x="740" y="628" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">new hard-fork software</text>
+  <text x="740" y="668" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Trigger</text>
+  <text x="740" y="692" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">1 August 2017 12:20 UTC</text>
+  <text x="740" y="732" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Result</text>
+  <text x="740" y="756" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">Separate chain from block 478,559</text>
+
+  <text x="500" y="860" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">BIP 148, BIP 91, BIP 149 and Bitcoin Cash UAHF</text>
+  <text x="500" y="888" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Shaolin Fry · James Hilliard · comparison table in the public record</text>
+  <text x="500" y="932" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Who started enforcement, trigger and result</text>
+  <text x="500" y="956" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
