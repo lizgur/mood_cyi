@@ -91,6 +91,7 @@ Today is 31 October, so the calendar starts here. Every date below has a source,
 | 29 July | [Official launch of the original Trezor hardware wallet](/blog/first-bitcoin-hardware-wallet-trezor-2014) | 2014 |
 | 1 August | [Bitcoin Cash split after block 478,558](/blog/bitcoin-cash-fork-2017) | 2017 |
 | 1 August | [BIP 148 UASF enforcement begins (block 478,484)](/blog/bitcoin-uasf-bip-148-2017) | 2017 |
+| 2 August | [Bitfinex hack: about 119,756 BTC stolen](/blog/bitfinex-hack-2016) | 2016 |
 | 18 August | bitcoin.org registered | 2008 |
 | 24 August | [SegWit activates at block 481,824](/blog/segwit-activation-2017) | 2017 |
 | 7 September | [El Salvador Bitcoin Law: Bitcoin as legal tender](/blog/el-salvador-bitcoin-legal-tender-2021) | 2021 |
@@ -321,6 +322,10 @@ This is not an annual holiday. On 1 August 2017, Bitcoin Cash split from Bitcoin
 ### 1 August: BIP 148 UASF enforcement begins (block 478,484) (2017)
 
 This is not an annual holiday. On 1 August 2017, BIP 148 nodes began requiring blocks to signal for SegWit, based on median time past. The first block the UASF client applied it to was 478,484, timestamped 00:49:33 UTC. Bitcoin Cash was a separate hard fork the same day, splitting after the last common block 478,558. The signalling requirement, BIP 91, and SegWit lock-in are in [Bitcoin's 2017 UASF](/blog/bitcoin-uasf-bip-148-2017).
+
+### 2 August: Bitfinex hack: about 119,756 BTC stolen (2016)
+
+This is not an annual holiday. On 2 August 2016, about 119,756 BTC were stolen from Bitfinex. Traced theft transactions sit in blocks 423,297 to 423,317. On 6 August 2016 Bitfinex applied a 36.067% generalized loss across all accounts and assets and credited customers with BFX tokens. The theft, the tokens, and the 2022 seizure are in [the 2016 Bitfinex hack](/blog/bitfinex-hack-2016).
 
 ### 24 August: SegWit activates at block 481,824 (2017)
 

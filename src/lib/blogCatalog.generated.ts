@@ -147,6 +147,11 @@ export const blogCatalog: BlogCatalogEntry[] = [
     "draft": false
   },
   {
+    "slug": "bitfinex-hack-2016",
+    "date": "2027-01-02",
+    "draft": false
+  },
+  {
     "slug": "china-bitcoin-ban-december-2013",
     "date": "2026-11-24",
     "draft": false

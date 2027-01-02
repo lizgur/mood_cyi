@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2280" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Timeline from Bitfinex's BitGo multisignature launch in June 2015 through the August 2016 theft, BFX redemption in April 2017, the February 2022 seizure, and the April 2025 court ruling</title>
+  <desc id="tl-desc">Typographic timeline: 2 August 2016 theft in blocks 423,297 to 423,317, about 119,756 BTC (Bitfinex figure); 6 August 2016 36.067% generalized loss and BFX tokens; 3 April 2017 all BFX redeemed; 1 February 2022 94,643.29837084 BTC seized; 8 February 2022 arrests announced; 3 August 2023 guilty pleas; November 2024 sentencing; 4 April 2025 court awards Bitfinex zero restitution and directs disposal through third-party forfeiture.</desc>
+  <rect width="1000" height="2280" rx="12" fill="#ffffff" stroke="#eaeaea"/>
+  <text x="500" y="44" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="16" fill="#300B6A">Bitfinex hack timeline, 2016 to 2025</text>
+  <text x="500" y="70" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">2 August 2016 · BFX · seizure · arrests · pleas · sentencing · zero restitution</text>
+
+  <!-- 2 Aug 2016 highlighted -->
+  <rect x="80" y="100" width="840" height="208" rx="8" fill="#BDFF07" stroke="#5C7515" stroke-width="2"/>
+  <text x="500" y="140" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#5C7515">2 August 2016</text>
+  <text x="500" y="176" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Theft</text>
+  <text x="500" y="208" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">blocks 423,297 to 423,317</text>
+  <text x="500" y="236" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">about 119,756 BTC (Bitfinex figure)</text>
+  <text x="500" y="260" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#5C7515">Bitfinex halts trading</text>
+
+  <path d="M500 308 V336" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,336 500,348 506,336" fill="#300B6A"/>
+
+  <!-- 6 Aug 2016 -->
+  <rect x="80" y="348" width="840" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="388" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">6 August 2016</text>
+  <text x="500" y="424" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Generalized loss and BFX</text>
+  <text x="500" y="456" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">36.067% across all accounts and assets</text>
+  <text x="500" y="484" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">customers credited with BFX tokens</text>
+
+  <path d="M500 524 V552" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,552 500,564 506,552" fill="#300B6A"/>
+
+  <!-- 3 Apr 2017 -->
+  <rect x="80" y="564" width="840" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="604" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">3 April 2017</text>
+  <text x="500" y="640" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">All BFX redeemed</text>
+  <text x="500" y="672" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">100% of outstanding BFX tokens</text>
+  <text x="500" y="700" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">1 USD each, then destroyed</text>
+
+  <path d="M500 740 V768" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,768 500,780 506,768" fill="#300B6A"/>
+
+  <!-- 1 Feb 2022 -->
+  <rect x="80" y="780" width="840" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="820" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">1 February 2022</text>
+  <text x="500" y="856" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">94,643.29837084 BTC seized</text>
+  <text x="500" y="888" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">23 transactions (UTC)</text>
+  <text x="500" y="916" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">moved into US government custody</text>
+
+  <path d="M500 956 V984" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,984 500,996 506,984" fill="#300B6A"/>
+
+  <!-- 8 Feb 2022 -->
+  <rect x="80" y="996" width="840" height="176" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="1036" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">8 February 2022</text>
+  <text x="500" y="1072" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Arrests announced</text>
+  <text x="500" y="1104" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Manhattan</text>
+  <text x="500" y="1132" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Ilya Lichtenstein and Heather Morgan</text>
+
+  <path d="M500 1172 V1200" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1200 500,1212 506,1200" fill="#300B6A"/>
+
+  <!-- 3 Aug 2023 -->
+  <rect x="80" y="1212" width="840" height="176" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="1252" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">3 August 2023</text>
+  <text x="500" y="1288" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Guilty pleas</text>
+  <text x="500" y="1320" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Lichtenstein and Morgan</text>
+  <text x="500" y="1348" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">money laundering conspiracy</text>
+
+  <path d="M500 1388 V1416" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1416 500,1428 506,1416" fill="#300B6A"/>
+
+  <!-- Nov 2024 -->
+  <rect x="80" y="1428" width="840" height="208" rx="8" fill="#ffffff" stroke="#300B6A" stroke-width="2"/>
+  <text x="500" y="1468" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#300B6A">November 2024</text>
+  <text x="500" y="1504" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Sentencing</text>
+  <text x="500" y="1536" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Lichtenstein, 60 months (14 November 2024)</text>
+  <text x="500" y="1564" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Morgan, 18 months (18 November 2024)</text>
+  <text x="500" y="1588" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">federal prison</text>
+
+  <path d="M500 1636 V1664" stroke="#300B6A" stroke-width="2"/>
+  <polygon points="494,1664 500,1676 506,1664" fill="#300B6A"/>
+
+  <!-- 4 Apr 2025 -->
+  <rect x="80" y="1676" width="840" height="220" rx="8" fill="#ffffff" stroke="#9658F9" stroke-width="2"/>
+  <text x="500" y="1716" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11" fill="#9658F9">4 April 2025</text>
+  <text x="500" y="1752" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="18" fill="#300B6A">Zero restitution</text>
+  <text x="500" y="1784" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#666666">Judge Colleen Kollar-Kotelly</text>
+  <text x="500" y="1812" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">court awards Bitfinex zero restitution</text>
+  <text x="500" y="1836" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">disposal through third-party forfeiture</text>
+
+  <text x="500" y="1976" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="13" fill="#300B6A">2 August 2016 · BFX · 1 February 2022 · arrests · pleas · sentencing · 4 April 2025</text>
+  <text x="500" y="2004" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Bitfinex · US Department of Justice · United States District Court</text>
+  <text x="500" y="2028" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Ilya Lichtenstein · Heather Morgan · Judge Colleen Kollar-Kotelly</text>
+  <text x="500" y="2072" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">Verified dates from the public record</text>
+  <text x="500" y="2096" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="12" fill="#666666">recreated as typography</text>
+</svg>
